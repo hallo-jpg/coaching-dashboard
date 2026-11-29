@@ -4,6 +4,46 @@
 
 ---
 
+## 29. November 2026 – KW48 Retro 🟢 + KW49 geplant (Block 2 VO2max Woche 1)
+
+**KW48 Retro:** 🟢 Kern 3/3 · Lauf 8,1 km (Grenze 12,7, Mo-Lauf ersatzlos entfallen) · längster 4,3 km ·
+Kadenz Easy 173 · Kraft 1/2 (Kraft A Di ausgelassen, „macht gerade keinen Spaß") · keine Beschwerden.
+TSS 216/210. LIT-Disziplin ✅ (178–180W, IF 0,59/0,60). Polarisation Rad+Lauf LIT 91 / Grauzone 3 / HIT 6.
+HRV stabil 43–55. CTL 41,3 → 39,8. Auffällig positiv: **Sa 25min bei 6:32/km mit Ø HF 162** (vier Wochen
+vorher 7:07/km bei HF 168) – ein kurzer Lauf, keine Diagnose, aber passt zum Trend. Test siehe eigener
+Eintrag oben. Lernpunkt: absolute Watt/Pace in Zeile 1 jeder All-Out-Description.
+
+**KW49 geplant:** Mo Ruhetag (T+1) · Di 🏃 Easy 30 (**nur früh**) · Mi 🎯 HIT_EB 4×4 @ 340W + ⛽ ·
+Do LIT 1h + Kraft A · Fr 🎯 Lauf-VO2max 4×3min · Sa 🎯 LIT 3h30 + ⛽ · So Longrun 48min + Kraft B.
+**ICU 385 TSS** statt 420 aus dem Saisonplan. Lauf 16,2 km (Grenze 16,7). CTL-Prognose 39,8 → 41,8.
+
+**Entscheidungen:** (1) **Stefan kann Di nur früh** → Rad-Qualität von Di auf Mi verschoben, der kurze
+Easy-Lauf bekommt den engen Früh-Slot. Eine VO2max-Einheit gehört nicht in einen Vor-der-Arbeit-Slot.
+(2) Mo bleibt Ruhetag (T+1 nach dem Test), dafür ist Do ein lockerer Radtag statt Ruhetag – trennt die
+beiden Qualitätstage Mi und Fr. (3) **385 statt 420 TSS**: das Lauf-Budget (Basis 15,2 km → Grenze 16,7)
+lässt nur drei Läufe zu; Rad-Stunden stumpf aufzufüllen bringt in Woche 1 eines VO2max-Blocks nichts.
+Rad:Lauf landet dadurch bei ~74:26 statt 60:40 – bekannter Effekt der km-Grenze, zieht ab KW50 zurück.
+(4) 4×4 mit **5min Pause** statt der 4min aus dem Protokoll – in KW50/51 werden die Pausen kürzer, nicht die
+Intervalle härter. (5) **Schwellen-Beobachtung 3/3 läuft aus:** Block 2 hat keine Schwellenläufe mehr, der
+5-km-Test KW01 setzt die Werte sauberer. (6) Sa von 3h auf 3h30 verlängert (+17 TSS, CTL-Träger).
+(7) KW52-Stub angelegt (~240, Übergang Weihnachten, mit Südtirol-Hinweis).
+
+**Checks:** kein Deload-Signal (TSB −5,7 · ACWR 1,14 · Readiness 82 🟢) · Check A: nächster Test KW01/27,
+> 21 Tage → keine Ankündigung · Check B: keine neuen Power-PRs (331W/441W sind die frischen Referenzen) ·
+Check C: keine Lauf-PRs (1,5 km 8:10 · 5 km 30:46 · 10 km 1:05:08 unverändert). Gewicht 93,2 kg (Ø 30d) vs.
+Profil 93,6 → Δ 0,4 kg, kein Update.
+
+**⚠️ Offen, bei der KW50-Planung ansprechen:** Kraft-Format. Stefan hat am 26.11. gesagt, die Lust auf
+Oberkörper A/B ist weg und er könnte sich eher **Lauf-Athletik** vorstellen (KW47 1/2, KW48 1/2). KW49 ist
+bewusst unverändert mit A/B geplant – nichts eigenmächtig umgebaut. Das gehört besprochen, bevor es dritte
+Woche in Folge halb ausfällt.
+
+**Angelegte Events:** 162008696 (Di Easy) · 162008699 (Mi HIT_EB) + 162008701 (⛽) · 162008750 (Do LIT) ·
+162008751 (Do Kraft A) · 162008752 (Fr Lauf-VO2max) · 162009073 (Sa LIT 3h30) + ⛽ · 162008851 (So Longrun) ·
+162008853 (So Kraft B). Alle über `workout_steps`, Struktur per `get_planned_events` geprüft.
+
+---
+
 ## 29. November 2026 – FTP-Test KW48 ausgewertet · FTP 310W gesetzt
 
 **Ergebnis:** 10min **331W** (XCadey) × 0,90 = **298W** → **FTP bleibt 300W** (Δ 0,7 %, innerhalb der Messstreuung).
