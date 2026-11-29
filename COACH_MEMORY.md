@@ -212,7 +212,7 @@ schreiben. Schnellere Easy-Pace unter dem Cap nie als Fehler bewerten – sie is
 Urlaubstage im Plan als 🏖️ / „optional Easy“ ohne TSS-Soll, kein Kern. Entschieden mit Stefan: KW52 als 4. Belastungswoche
 bis Sa 26.12. (der Urlaub ist die Entlastung) · FTP #2 + 5km → KW05 (Sa 6./So 7.2.) · KW01 Wiedereinstieg ab Do 7.1. ohne
 Qualität · Block 3 360/430/490 (ACWR ≤ 1,3). **Anwenden:** Nach dem Urlaub Lauf-km gegen das tatsächlich Gelaufene richten;
-Langlauf zählt als Bonus-Volumen, nicht als Laufkilometer.
+Langlauf zählt als Bonus-Volumen, nicht als Laufkilometer. Band kommt mit → Kraft L (Band) optional. Mo–Mi 21.–23.12. Arbeitstage.
 
 ### 🔬 Tests nur am Wochenende (Stefan, 1.10.2026)
 Der KW40-Test am Donnerstag nach der Arbeit: 3min gut (441W), die 10min nach 2min abgebrochen – „mental zu
@@ -531,8 +531,6 @@ intervals.icu → **COROS** (Pace 3, DURA). Regeln daraus:
 
 ## 8. Offene Punkte (nur hier führen)
 
-- **🏖️ Urlaub-Details für die KW51-Planung (29.11.2026):** Arbeitet Stefan Mo–Mi 21.–23.12.? (Slot Di-HIT, Mi-Lauf) ·
-  Nimmt er ein Widerstandsband mit (Kraft im Urlaub)? Danach diesen Punkt löschen.
 - **🎮 Flache Strecke in MyWhoosh – Frage an Stefan (29.11.2026):** Für Tests und alle Einheiten mit exaktem
   Wattziel braucht es eine ebene Strecke (die freie Fahrt simuliert das Profil, s. Abschnitt 6). Offen: bietet
   MyWhoosh eine flache Route oder einen Modus ohne Geländesimulation? Vor dem Test KW05/27 klären und in die
