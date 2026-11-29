@@ -1,7 +1,7 @@
 # Coach-Memory – gelernte Regeln & Korrekturen
 
 *Führende Quelle für alles, was der Coach über Stefan gelernt hat und das nicht aus den Daten ableitbar ist.*
-*Gilt in jeder Session – lokal wie in der Claude-App. Stand: 15. November 2026.*
+*Gilt in jeder Session – lokal wie in der Claude-App. Stand: 29. November 2026.*
 
 **Pflegeregel:** Ein Thema = ein Eintrag. Neue Erkenntnis **ersetzt** den bestehenden Eintrag, statt einen
 zweiten danebenzustellen. Die Vorgeschichte (wer hat wann was korrigiert) gehört in `COACHING_AKTE.md`,
@@ -45,7 +45,7 @@ HF-Obergrenzen in Rennplänen nie unter 185.
 - **HF-Zonen dort (LTHR 185):** Z1 ≤156 · Z2 157–165 · Z3 166–174 · Z4 175–184 · Z5 185–189 · Z6 190–195 · Z7 196–205.
 
 ### Lauf-Schwellenpace: beobachten statt sofort neu setzen (Stefan, 8.11.2026)
-Schwelle-Intervalle am 6.11. liefen 6:10–6:20 @ HF 175–177, RPE 5–6 – Stefan hält 6:28 für zu niedrig. Entscheidung: 6:28/LTHR 185 vorerst behalten, KW46–48 die Schwellenläufe beobachten (Pace/HF/RPE je Intervall); bleibt es zu leicht, **leicht nach oben** korrigieren, bis der echte Test (5 km KW01/27) die Werte setzt. Start der Intervalle trotzdem nicht schneller als Plan.
+Schwelle-Intervalle am 6.11. liefen 6:10–6:20 @ HF 175–177, RPE 5–6 – Stefan hält 6:28 für zu niedrig. Entscheidung: 6:28/LTHR 185 vorerst behalten, KW46–48 die Schwellenläufe beobachten (Pace/HF/RPE je Intervall); bleibt es zu leicht, **leicht nach oben** korrigieren, bis der echte Test (5 km KW05/27) die Werte setzt. Start der Intervalle trotzdem nicht schneller als Plan.
 
 ### Rennpace nie aus einem Intervalllauf mit Confoundern ableiten
 Vor dem Seelauf leitete der Coach aus 3×7min (mit Trabpausen, ACWR 1,7, TSB −15, 2 Tage nach 5,5h Rad) 6:50/km
@@ -112,7 +112,7 @@ ausgeheilt.
   und HF 158–164). Damit ist der Arbeitsbereich 165–170 ausgereizt.
 - **Stand 15.11.2026 (Stefan):** **165 läuft automatisch**, darüber braucht es noch etwas Konzentration – geht aber.
   Im Training seit 2.11. konstant 169–171, auch im Longrun über 51min und in der Schwelle (170–172 bei 6:11–6:25).
-  Offen: Wettkampfstress (5-km-Test KW01, Ziel ≥ 165).
+  Offen: Wettkampfstress (5-km-Test KW05, Ziel ≥ 165).
 - **Stand 25.11.2026 (Stefan): 173 spm ohne darauf zu achten** (Easy 30min, 7:00/km, HF Ø 160) – die Kadenz ist
   im lockeren Lauf automatisiert. Nicht mehr in jedem Check-in nach Kadenz-Fokus fragen; nur noch auf Drift achten
   (längere Läufe, Ermüdung, Tempo/Wettkampf).
@@ -207,6 +207,13 @@ langsamer Pace geplant, aber gegen eine km-Grenze gerechnet → 1,2 km drüber.
 km-Grenze die Distanz mit Stefans echter Easy-Pace (~7:05–7:10) rechnen und die km-Obergrenze in den Workout-Text
 schreiben. Schnellere Easy-Pace unter dem Cap nie als Fehler bewerten – sie ist ein aerober Fortschritt.
 
+### 🏖️ Urlaub Südtirol So 27.12.2026 – Mi 6.1.2027 (fix, Stefan 29.11.2026)
+**Kein Rad.** Laufen ggf., Langlauf vielleicht – **beides nicht einplanen** (Stefan: „lass uns damit nicht unbedingt planen“).
+Urlaubstage im Plan als 🏖️ / „optional Easy“ ohne TSS-Soll, kein Kern. Entschieden mit Stefan: KW52 als 4. Belastungswoche
+bis Sa 26.12. (der Urlaub ist die Entlastung) · FTP #2 + 5km → KW05 (Sa 6./So 7.2.) · KW01 Wiedereinstieg ab Do 7.1. ohne
+Qualität · Block 3 360/430/490 (ACWR ≤ 1,3). **Anwenden:** Nach dem Urlaub Lauf-km gegen das tatsächlich Gelaufene richten;
+Langlauf zählt als Bonus-Volumen, nicht als Laufkilometer.
+
 ### 🔬 Tests nur am Wochenende (Stefan, 1.10.2026)
 Der KW40-Test am Donnerstag nach der Arbeit: 3min gut (441W), die 10min nach 2min abgebrochen – „mental zu
 zehrend unter der Woche". Alle künftigen Tests (FTP, 5km, 10km-Benchmark) liegen auf **Sa oder So**. Die
@@ -235,7 +242,7 @@ Economy limitiert Radfahrer beim Laufeinstieg). Der Unterschied liegt im **Hebel
 **Anwenden – diese Größenordnungen nennen, nicht pauschal „es ist das Volumen":**
 Lauf-Volumen 18 → 28–32 km/Woche ≈ **−4,5 bis −7,5 min** auf 10 km (6:31 → 5:45–6:05) · Gewicht 93,6 → 90 kg
 ≈ −1 bis −1,5 min · Kraft/Plyometrie auf die Ökonomie ≈ 1–2 min *zusätzlich* · **Kadenz 140 → 173 ist schon
-eingelöst, aber in keinem Ergebnis gemessen** – die 1:05:08 lief er mit 154 spm, der 5-km-Test KW01 zeigt den
+eingelöst, aber in keinem Ergebnis gemessen** – die 1:05:08 lief er mit 154 spm, der 5-km-Test KW05 zeigt den
 Gewinn zum ersten Mal. Dieses Argument zieht bei ihm, weil es seine Arbeit anerkennt statt sie zu relativieren.
 Zusatz: Die Studien „Krafttraining verbessert die Laufökonomie" stammen fast alle von Läufern mit 40–80 km/Woche,
 bei denen das Volumen ausgereizt ist – auf Stefan bei 18 km/Woche nur eingeschränkt übertragbar.
@@ -404,7 +411,7 @@ des Tages (Stefan, 16.11.). Umgesetzt KW47 Sa LIT 3h.
 ### Zwei Radleistungsquellen – nie gegeneinander rechnen
 Outdoor = Tarmac + XCadey · Indoor = Aeroad auf Tacx (Rollenleistung). Realistisch 5–15% Versatz
 (Antriebsstrang, Rollen-Toleranz ±3%, Sitzposition). Fortschritt immer Quelle gegen sich selbst.
-**FTP 310W seit 29.11.2026** (Test KW48: 10min 331W gemessen, aber unterpaced → Modellwert 310W, oberes Ende des Erwartungsbereichs 303–310W, Stefans Wahl; Bestätigung im Test KW01/27 mit 10min ≥ 344W). **Offset Rolle ÷ XCadey = 1,00 –
+**FTP 310W seit 29.11.2026** (Test KW48: 10min 331W gemessen, aber unterpaced → Modellwert 310W, oberes Ende des Erwartungsbereichs 303–310W, Stefans Wahl; Bestätigung im Test KW05/27 mit 10min ≥ 344W). **Offset Rolle ÷ XCadey = 1,00 –
 Frage geschlossen (29.11.2026):** über 1/2/3/5/10/20min und über alle Segmente desselben Tests liegen die beiden
 Dateien innerhalb ±0,6 % (Gesamt-Ø 214,0 vs. 213,3W). Nur unter 150W liest die Rolle ~5 % höher, ab 180W ≤1,5 %.
 → Indoor-Zielwatt = XCadey-Zielwatt, keine Umrechnung, keine Doppelkorridore, **keine Parallelaufzeichnung mehr
@@ -517,26 +524,22 @@ intervals.icu → **COROS** (Pace 3, DURA). Regeln daraus:
 | **Infekt-Muster** | keins erkennbar → nur strukturelle Prävention (Entlastungswochen, HRV-Gate, Reise-/Schlafregel, Fueling, Alkohol), Protokoll in `planung/langfristplan.md` |
 | **Wade/Nacken** | beschwerdefrei ist der Standard (28.9.2026, s. Abschnitt 2) · kein Wellness-Feld · Stefan meldet sich selbst · keine Abbruchregeln in Plänen |
 | **Rad:Lauf-Split** | dynamisch: Okt 70:30 → Nov 65:35 → ab Dez 60:40. Argument, das gezogen hat: die 7. Radstunde bringt fast nichts, die 3,5. Laufstunde entscheidet über sub-60 · **2027 (Stefan, 23.10.2026):** Laufen bleibt trotz Étape ein eigenes Entwicklungsziel („Spaß am Laufen“) – KW10–17 ~65:35 mit 3 Läufen, erst ab der Spezifik KW18 auf ~75:25 mit 2–3 Läufen und 1 Qualität. Nicht ab März auf „Erhalt“ zurückfahren |
-| **HF-160-Check** | gestrichen (Stefan, 26.10.2026) – das Dashboard-Chart „Pace bei HF 160“ wertet jeden Easy-Lauf aus, viele Punkte schlagen einen Einzeltest. Echte Lauf-Tests = 5km (KW01) und 10km (KW09) all-out am Wochenende. Nicht wieder als eigene Einheit einplanen |
+| **HF-160-Check** | gestrichen (Stefan, 26.10.2026) – das Dashboard-Chart „Pace bei HF 160“ wertet jeden Easy-Lauf aus, viele Punkte schlagen einen Einzeltest. Echte Lauf-Tests = 5km (KW05) und 10km (KW09) all-out am Wochenende. Nicht wieder als eigene Einheit einplanen |
 | **Rampe** | Ausgangslage ~3,2h/Woche → 9–10h. Die Rampe (+10–15%/Woche, jede 4. Woche −45%) ist wichtiger als der Zielwert |
 
 ---
 
 ## 8. Offene Punkte (nur hier führen)
 
-- **🏔️ Urlaub Südtirol 27.12.2026–6.1.2027 – geplant, noch nicht fix (Stefan, 12.11.2026):** **kein Rad**, nur Laufen und, wenn es sich
-  ergibt, Langlauf. Kollidiert mit dem FTP-Test KW01 (9./10.1. = 3 Tage nach 11 Tagen ohne Rad → zu tiefer Wert).
-  Vorschlag offen: FTP #2 auf das Ende der Entlastung KW05 (So 7.2.), 5 km ebenfalls KW05 (Sa 6.2.) oder in KW01 lassen.
-  Stefan: „vermerken, bei der konkreten Planung weiterdenken" → bei der Planung von KW51/52 aktiv ansprechen
-  (Urlaub fix? Tests verschieben?). Langlauf als aerobes Volumen einplanen, Laufbudget (+10 %) gilt trotzdem.
+- **🏖️ Urlaub-Details für die KW51-Planung (29.11.2026):** Arbeitet Stefan Mo–Mi 21.–23.12.? (Slot Di-HIT, Mi-Lauf) ·
+  Nimmt er ein Widerstandsband mit (Kraft im Urlaub)? Danach diesen Punkt löschen.
 - **🎮 Flache Strecke in MyWhoosh – Frage an Stefan (29.11.2026):** Für Tests und alle Einheiten mit exaktem
   Wattziel braucht es eine ebene Strecke (die freie Fahrt simuliert das Profil, s. Abschnitt 6). Offen: bietet
-  MyWhoosh eine flache Route oder einen Modus ohne Geländesimulation? Vor dem Test KW01/27 klären und in die
+  MyWhoosh eine flache Route oder einen Modus ohne Geländesimulation? Vor dem Test KW05/27 klären und in die
   Description schreiben. **Nicht selbst entscheiden** – Ausstattungsfrage (Abschnitt 5).
 - **🔬 Nachtest KW49 erledigt – Stefan will nicht (29.11.2026):** Vorschlag war, nur die 10min am Sa 5.12. zu
   wiederholen. Stefan: nein, nächste Woche kein Test mehr; FTP als Modellwert setzen und im nächsten Test
-  bestätigen. Umgesetzt mit **310W** (Coach-Vorschlag war 305W, Stefan wollte das obere Ende). Nicht wieder aufmachen – die Bestätigung läuft über KW01/27 bzw. KW05,
-  siehe Urlaubs-Punkt oben.
+  bestätigen. Umgesetzt mit **310W** (Coach-Vorschlag war 305W, Stefan wollte das obere Ende). Nicht wieder aufmachen – die Bestätigung läuft über den Test KW05/27 (So 7.2.).
 - **ERG + Korridor:** Hält die Rolle bei einem Wattbereich den Mittelwert oder rampt sie über das Intervall
   hoch? Stefan schaut bei der ersten ERG-Einheit aufs Display. Rampt sie → Indoor-Einheiten auf feste Zielwerte,
   outdoor bleibt Korridor.

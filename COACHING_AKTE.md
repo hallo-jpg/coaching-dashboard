@@ -4,6 +4,22 @@
 
 ---
 
+## 29. November 2026 – Urlaub Südtirol 27.12.–6.1. fix · Umplanung Jahreswechsel
+
+**Stefan:** Urlaub 27.12.–6.1. ist fix. Laufen ggf., Langlauf vielleicht – nicht damit planen. „Gibt es Probleme? Nimm mich mit.“
+**Probleme benannt:** (1) FTP #2 + 5km in KW01 lägen 3 Tage nach 11 Tagen ohne Rad → Wert zu tief, Bestätigung der 310W wertlos.
+(2) Block 3 mit 470/490/510 direkt nach dem Urlaub = ACWR ~1,7. (3) CTL-Saisonziel 60–68 nicht mehr erreichbar.
+**Entscheidungen Stefan (alle drei mit Zustimmung, `periodisierung.md` geändert):**
+(1) Tests → **KW05**: 5km Sa 6.2., FTP #2 So 7.2. (Ende Entlastung). (2) **KW52 voll belasten bis Sa 26.12.** (Coach-Vorschlag war
+Mo–Mi Block, dann frei – Stefan wollte mehr) → 4. Belastungswoche ~410, der Urlaub übernimmt die Entlastung. (3) **Wiedereinstieg**:
+KW01 ~235 (ab Do 7.1., keine Qualität) · Block 3 **360 / 430 / 490** · KW05 ~260 inkl. Tests.
+**Rechnung CTL:** ~50 Ende KW52 → ×e^(−11/42) ≈ 0,77 → ~39 ohne, ~42 mit Urlaubsläufen · KW02 360 vs. chronisch ~280 = ACWR 1,29 ·
+Block 3 Ø ~65/Tag → **~50 Ende Januar** (in der Rückfrage hatte der Coach ~55 genannt – nachgerechnet sind es ~50). Saisonziel CTL wird verfehlt,
+FTP-/Lauf-/Kadenzziel bleiben erreichbar.
+**Dateien:** `kw52.md` neu (Stub), `kw53.md` + `kw1.md` angelegt (Dateiname `kw1`, nicht `kw01` – der Parser baut den Pfad aus der Zahl),
+`periodisierung.md`, `langfristplan.md`, `profil.md`, `fortschritt.md`, `CLAUDE.md`, `COACH_MEMORY.md` (Abschnitt 3 + 8), `kw49.md`/`kw51.md` Ausblick.
+**Offen für KW51-Planung:** Arbeit Mo–Mi 21.–23.12.? · Band mit in den Urlaub?
+
 ## 29. November 2026 – Kraft-Format: Hybrid entschieden, Klimmzug gestrichen
 
 **Entscheidung Stefan:** **Hybrid** – 1× **Kraft L (Lauf-Athletik)** + 1× **Kraft O (Oberkörper)** statt 2× A/B.

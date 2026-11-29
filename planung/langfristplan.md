@@ -286,7 +286,7 @@ Radvolumen auf Erhalt (1–2×/Woche, weniger Sätze) herunterfahren.
 |---|---|---|---|
 | ~~🔬 Frühjahrstest 2026~~ | ~~KW21~~ | — | gestrichen 03.05.2026 (Krankheitspause KW16) |
 | 🔬 **Herbsttest 2026 (Baseline)** | **KW40** | Do 1.10.2026 ✅ | **300W** (10min geschätzt) · Offset Tacx ÷ XCadey ≈ 1,0 |
-| 🔬 **Wintertest 2027** | **KW01** | Sa 9./So 10.1.2027 | nach 11 Wochen Aufbau · zusammen mit 5km-Zeitfahren |
+| 🔬 **Wintertest 2027** | **KW05** | Sa 6./So 7.2.2027 | Ende der Entlastung · zusammen mit 5km-Zeitfahren · aus KW01 verschoben (Urlaub 27.12.–6.1., Stefan 29.11.2026) |
 | 🔬 **Abschlusstest Winter** | **KW09** | Sa 6./So 7.3.2027 | Bilanz Winterblock · zusammen mit 10km-Benchmark |
 
 **Testprotokoll:** Sentiero 3+10min · **indoor auf der Rolle mit dem S-Works** · FTP = XCadey-10min-Avg × 0,90 · Bedingungen bei jedem Test identisch halten

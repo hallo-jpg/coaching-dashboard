@@ -15,7 +15,7 @@ Der Winter ist der einzige Abschnitt im Jahr, in dem das gleichzeitig geht — i
 | **10 km Laufen** | 1:05:08 · 6:31/km | **sub-60:00 · 5:59/km** |
 | **Laufvolumen** | ~6,5 km/Woche (Schnitt 2026) | **28–32 km/Woche** gehalten |
 | **Laufkadenz** | 140 gewohnt / 154 im Wettkampf | **165–170 stabil im Training** |
-| **CTL** | 23,3 | **60–68** (Peak Ende Januar) |
+| **CTL** | 23,3 | ~~60–68~~ **~50 Ende Januar, ~55–58 Ende Februar** (nach 11 Tagen Urlaub ohne Rad, Stand 29.11.) |
 | **Wochenvolumen** | ~3,2h (letzte 4 Wochen) | **9–10h** |
 | **Prozess** | 4 Wochen Ausfall 2026 durch Infekte | **≤1 ungeplant verlorene Woche pro Quartal** |
 
@@ -28,15 +28,17 @@ Der Winter ist der einzige Abschnitt im Jahr, in dem das gleichzeitig geht — i
 | **Entlastung** | KW44 | 26.10.–1.11. | −40% · Kadenz-Easy | ~194 | 70:30 |
 | **Block 1 · Schwelle** | KW45–47 | 2.–22.11. | Rad SwSp/KA · 1× Lauf-Schwelle · Longrun wächst | 340 / 370 / 400 | 65:35 |
 | **Entlastung** | KW48 | 23.–29.11. | −50% · 🔬 FTP-Test So 29.11. (vorgezogen) | ~200 | 65:35 |
-| **Block 2 · VO2max** | KW49–51 | 30.11.–20.12. | Rad HIT_EB/IE · Lauf-Intervalle · 9–10h erreicht | 420 / 440 / 460 | 60:40 |
-| **Übergang** | KW52–53 | 21.12.–3.1. | Weihnachten · reduziert, flexibel, **bewusst geplant** | ~240 / ~240 | frei |
-| **Standort** | KW01/27 | 4.–10.1. | 🔬 FTP-Test #2 + 🔬 5km-Zeitfahren (Sa/So) | ~330 | 60:40 |
-| **Block 3 · Volumen-Peak** | KW02–04 | 11.–31.1. | höchstes Volumen des Winters · CTL-Peak | 470 / 490 / 510 | 60:40 |
-| **Entlastung** | KW05 | 1.–7.2. | −45% | ~280 | 60:40 |
+| **Block 2 · VO2max** | KW49–52 | 30.11.–26.12. | Rad HIT_EB/IE · Lauf-Intervalle · 9–10h erreicht · **KW52 = 4. Belastungswoche bis Sa 26.12.** (Stefan, 29.11.) | 420 / 440 / 460 / ~410 | 60:40 |
+| **Urlaub Südtirol** | KW53 | 27.12.–3.1. | 🏖️ So 27.12.–Mi 6.1. · **kein Rad**, Laufen optional, Langlauf Bonus – nichts eingeplant · ersetzt die Entlastung | ~0 | frei |
+| **Wiedereinstieg** | KW01/27 | 4.–10.1. | Mo–Mi noch Urlaub · ab Do Rolle locker · keine Qualität · **kein Test** (→ KW05) | ~235 | 60:40 |
+| **Block 3 · Volumen-Peak** | KW02–04 | 11.–31.1. | höchstes Volumen des Winters · Rampe nach dem Urlaub (ACWR ≤ 1,3) | 360 / 430 / 490 | 60:40 |
+| **Entlastung + Tests** | KW05 | 1.–7.2. | −45% · 🔬 5km-Zeitfahren Sa 6.2. · 🔬 FTP-Test #2 So 7.2. | ~260 | 60:40 |
 | **Block 4 · Spezifik** | KW06–08 | 8.–28.2. | Rad Over-Under/Schwelle · Lauf 10km-Renntempo | 490 / 510 / 500 | 60:40 |
 | **Abschluss** | KW09 | 1.–7.3. | 🔬 FTP-Test #3 + 🏁 10km-Benchmark (Sa/So) → Frühjahrsplan | ~350 | 60:40 |
 
 **Ziel-TSS = intervals.icu-Load** (angepasst 14.10.2026 mit Stefans Zustimmung): Die ursprünglichen Werte waren grobe rTSS-Schätzungen und lagen ~20 % unter dem, was intervals.icu für dieselben Einheiten berechnet (KW42: 241 geplant → 294 ICU). Ab KW45 ×1,2, ab Block 3 durch das Zeitbudget gedeckelt (9–10h × ~0,8–0,85 TSS/min ≈ 470–510). Gegenprobe CTL: ~70 TSS/Tag im Januar → CTL 60–68 passt. Gesteuert wird weiter über +10–15 % gegenüber der ICU-Load der Vorwoche.
+
+**Urlaub Südtirol 27.12.–6.1. (fix seit 29.11.2026, Stefans Zustimmung zu allen drei Änderungen):** (1) KW52 wird eine 4. Belastungswoche statt Übergang – die 11 Tage ohne Rad sind die Entlastung. (2) FTP #2 + 5km von KW01 nach KW05 (Ende Entlastung). (3) Block 3 startet niedriger: Rechnung CTL ~50 Ende KW52 → ~39–42 nach dem Urlaub (×e^(−11/42) ≈ 0,77, je nach Urlaubsläufen) · chronische Wochenlast ~280 → KW02 mit 360 = ACWR ~1,3, darüber zu steil · Block 3 mit Ø ~65 TSS/Tag hebt die CTL in 3 Wochen um ~10 → **~50 Ende Januar** statt 60–68. Das Saisonziel CTL wird damit verfehlt; FTP-, Lauf- und Kadenzziel bleiben erreichbar, der Étape-Aufbau ab März läuft unverändert.
 
 **Rhythmus:** 3 Belastungswochen : 1 Entlastungswoche. Die Entlastungswoche ist −40–50% TSS, keine Qualität — nicht „etwas weniger". Sie ist der Grund, warum der Block hält.
 
@@ -79,7 +81,7 @@ Von 6,5 auf 30 km/Woche ist eine Vervierfachung. Sie hält nur mit harten Obergr
 |---|---|
 | Rampe KW41–43 | LIT-Volumen aufbauen · SwSp ab KW42 (3×10 → 3×12, Stefan 1.10.) · keine HIT |
 | Block 1 KW45–47 | SwSp 3×15 → 4×15 · KA (55rpm) progressiv · 1× lange LIT am WE |
-| Block 2 KW49–51 | HIT_EB 4×4 → 4×6 · HIT_IE 30/30 · LIT-Volumen halten |
+| Block 2 KW49–52 | HIT_EB 4×4 → 4×6 · HIT_IE 30/30 · LIT-Volumen halten · KW52 als 4. Woche vor dem Urlaub |
 | Block 3 KW02–04 | Volumen-Peak · SwSp + KA · lange Einheiten 3–3,5h |
 | Block 4 KW06–08 | Over-Under · MIT 4×16 · Schwellenausdauer |
 
@@ -93,8 +95,8 @@ Von 6,5 auf 30 km/Woche ist eine Vervierfachung. Sie hält nur mit harten Obergr
 |---|---|---|
 | 🔬 FTP #1 (Baseline) | **KW40** · Do 1.10. ✅ | **300W** (3min 441W gemessen, 10min geschätzt) · Offset Tacx ÷ XCadey ≈ 1,0 |
 | 🔬 FTP #1b | **KW48** · So 29.11. ✅ | 10min **331W** gefahren, aber unterpaced (letzte 2min 390W) → **FTP 310W** gesetzt (Erwartungsbereich 303–310W, oberes Ende; Stefan 29.11.: nicht nachtesten, in KW01 bestätigen). Offset Rolle ÷ XCadey = 1,00 bestätigt |
-| 🔬 5km-Zeitfahren | **KW01/27** · Sa 9. oder So 10.1. | Zwischenstand Laufen · Ziel <28:30 |
-| 🔬 FTP #2 | **KW01/27** · Sa 9. oder So 10.1. | nach 11 Wochen Aufbau · zeigt den Effekt von Block 2 gegenüber KW48 |
+| 🔬 5km-Zeitfahren | **KW05/27** · Sa 6.2. | Zwischenstand Laufen · Ziel <28:30 · verschoben aus KW01 wegen Urlaub (Stefan, 29.11.) |
+| 🔬 FTP #2 | **KW05/27** · So 7.2. | bestätigt die 310W (10min ≥ 344W) · Ende der Entlastung, nach Block 2 + Block 3 · verschoben aus KW01: 3 Tage nach 11 Tagen ohne Rad wäre der Wert zu tief ausgefallen (Stefan, 29.11.) |
 | 🔬 FTP #3 | **KW09/27** · Sa 6. oder So 7.3. | Abschluss Winter · Ziel +8–12% über Baseline → ~325–335W |
 | 🏁 10km-Benchmark | **KW09/27** | Ziel sub-60 · **als eigener Zeitlauf auf Standardstrecke** (kein Lauf-Event geplant) |
 | 📈 Pace bei HF 160 | **laufend** | kein eigener Test mehr (Stefan, 26.10.2026) – Dashboard-Chart wertet jeden Easy-Lauf aus (HF 157–163, ab Min 10, ohne Pendelläufe) |

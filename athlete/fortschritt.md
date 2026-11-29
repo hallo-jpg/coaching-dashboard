@@ -15,7 +15,7 @@
 | 04.04.2026 | 305W | 3,47 | 88 kg | Sentiero metabolisches Modell | 4iiii – historisch |
 | 01.10.2026 | 300W | 3,21 | 93,6 kg | 3+10 Rolle/XCadey · 10min geschätzt | Baseline Winter 26/27 (Referenz für das Winterziel +8–12 %) · 3min 441W gemessen · 10min nach 2:01 @ 328W abgebrochen (mental, Arbeitstag) → Stefan: 333W wären drin gewesen → 333 × 0,90 = 300W · Ausnahme, kein vollwertiger Test |
 
-| **29.11.2026** | **310W** | **3,31** | **93,6 kg** | **3+10 Rolle/XCadey · 10min unterpaced, Modellwert** | **Aktiver Referenzwert** · 10min 331W gemessen (= FTP 298W), Erwartungsbereich aus drei Rechenwegen 337–345W ⇒ 303–310W → **oberes Ende 310W gesetzt** (Stefans Wahl, auch als Motivation) · kein Nachtest, Bestätigung im Test KW01/27 mit 10min ≥ 344W · +3,3 % über Baseline |
+| **29.11.2026** | **310W** | **3,31** | **93,6 kg** | **3+10 Rolle/XCadey · 10min unterpaced, Modellwert** | **Aktiver Referenzwert** · 10min 331W gemessen (= FTP 298W), Erwartungsbereich aus drei Rechenwegen 337–345W ⇒ 303–310W → **oberes Ende 310W gesetzt** (Stefans Wahl, auch als Motivation) · kein Nachtest, Bestätigung im Test KW05/27 mit 10min ≥ 344W · +3,3 % über Baseline |
 
 ## Historischer Vergleich
 
@@ -43,10 +43,10 @@
 
 ## Nächster FTP-Test
 
-**Testfenster:** So 29.11.2026 (KW48) ✅ gefahren – 10min 331W unterpaced → **FTP 310W gesetzt** (Modellwert, Stefan 29.11.: kein Nachtest nächste Woche) · **nächster Test KW01/27** (4.–10.1.2027) – FTP-Test #2 + 5km-Zeitfahren, Kollision mit dem Südtirol-Urlaub offen (COACH_MEMORY 8) · **am Wochenende** (Stefan, 1.10.2026: keine Tests mehr an Arbeitstagen, mental zu zehrend).
+**Testfenster:** So 29.11.2026 (KW48) ✅ gefahren – 10min 331W unterpaced → **FTP 310W gesetzt** (Modellwert, Stefan 29.11.: kein Nachtest nächste Woche) · **nächster Test KW05/27** (So 7.2.2027, 5km Sa 6.2.) – FTP-Test #2 + 5km-Zeitfahren, aus KW01 verschoben wegen Urlaub Südtirol 27.12.–6.1. (Stefan, 29.11.) · **am Wochenende** (Stefan, 1.10.2026: keine Tests mehr an Arbeitstagen, mental zu zehrend).
 **Methode:** Sentiero 3+10min · Tarmac mit XCadey auf der Rolle, kein ERG · XCadey → DURA, **nur diese eine Datei** (Offset Rolle ÷ XCadey = 1,00, am 29.11.2026 über sechs Dauern bestätigt) · **Pacing-Vorgabe mit absoluten Watt in Zeile 1 der Description** – ohne Zahl im Kopf wurde beide Male falsch gepaced.
 **Baseline:** 300W (1.10.2026) · Winterziel +8–12 % → **~325–335W** bis KW09/27 · **Stand KW48: 310W = +3,3 %** nach 8 Wochen – aber als Modellwert, nicht gemessen. Die verbleibenden +5–8 % müssen aus Block 2 (VO2max), Block 3 (Volumen) und Block 4 (Spezifik) kommen.
-**Zu bestätigen in KW01/27:** 10min ≥ **344W** (= 310 ÷ 0,90). Pacing-Vorgabe: min 1–2 bei 340W, min 3–7 bei 345W, ab min 8 alles · HF ab min 4 bei 180+ · **flache MyWhoosh-Strecke** (ruhiger zu fahren, s.u.).
+**Zu bestätigen in KW05/27:** 10min ≥ **344W** (= 310 ÷ 0,90). Pacing-Vorgabe: min 1–2 bei 340W, min 3–7 bei 345W, ab min 8 alles · HF ab min 4 bei 180+ · **flache MyWhoosh-Strecke** (ruhiger zu fahren, s.u.).
 
 **KW40-Baseline (1.10.2026) – Details:** Warmfahr-Stufen XCadey 147/174/205/237W · 3min All-Out **441W** (30s-Abschnitte 448·445·431·437·435·451 – sehr gleichmäßig) · 10min abgebrochen nach 2:01 @ 328W (HF 180), max HF 199 · Offset Tacx ÷ XCadey: Stufen 1,03–1,05, 3min 1,01, 10-min-Versuch 0,99, Ausfahren 0,99 → **Faktor 1,0** · Tacx-Aufzeichnung in intervals.icu gelöscht (DURA bleibt).
 
@@ -64,7 +64,7 @@ Warmfahr-Stufen XCadey 137/177/207/236W (HF 123/137/146/156).
   P10 = 441 − W' × 0,00389; mit W' 25–27 kJ (April-Messung 28,1 kJ, auf XCadey skaliert) → **336–344W**.
   (3) Quercheck 4iiii: 10min 352W (4.4.2026) × 0,957 (Verhältnis der 3min-Werte XCadey/4iiii, 441/461) → **337W**.
   → Erwartungsbereich **337–345W ⇒ FTP 303–310W** (3,26–3,33 W/kg). **Gesetzt: 310W** – Stefans Entscheidung
-  vom 29.11.: oberes Ende, kein Nachtest, Bestätigung in KW01/27 („das wird sich beim nächsten Test bestätigen").
+  vom 29.11.: oberes Ende, kein Nachtest, Bestätigung in KW05/27 („das wird sich beim nächsten Test bestätigen").
   Der Coach hatte 305W (Mitte) vorgeschlagen. **Was bei 310W im Auge zu behalten ist:** die SwSp 3×20 @ 275W aus
   KW47 liefen bei RPE 7-8-8 und +11 bpm Drift – mit FTP 310 sind das 88,7 %, also das untere Ende des
   Sweetspot-Bands; mit 305 wären es 90,2 %. Und HIT_EB 4×4 bei 112 % bedeutet 347W statt 342W. Wenn die ersten
@@ -78,7 +78,7 @@ Warmfahr-Stufen XCadey 137/177/207/236W (HF 123/137/146/156).
 - **ℹ️ eFTP 295W in intervals.icu – kein Widerspruch:** Die eFTP ist eine Schätzung aus der tatsächlich gefahrenen
   Power-Kurve, und die enthält bisher keinen sauber gepacten 10min-Wert (331W unterpaced ⇒ 10min-Äquivalent einer
   eFTP von 295 wären 328W). Sie zieht erst nach, wenn ein echter All-Out in der Kurve steht – spätestens im Test
-  KW01/27. **Nicht als Gegenbeweis zur gesetzten FTP 310W lesen** und nicht ungefragt darauf zurückstellen.
+  KW05/27. **Nicht als Gegenbeweis zur gesetzten FTP 310W lesen** und nicht ungefragt darauf zurückstellen.
 - **🎮 MyWhoosh-Gelände (Stefans Beobachtung) – Handhabung, nicht Messfehler:** Die freie Fahrt ist bei MyWhoosh
   nicht flach, die Rolle simuliert das Streckenprofil, und Stefan musste schalten, obwohl er konstante Watt treten
   wollte. Belegt: 53 Hm über die Einheit, max. ±1,1 % Steigung, im 10min-Versuch erste Hälfte −5,2 m / zweite
@@ -109,7 +109,7 @@ Warmfahr-Stufen XCadey 137/177/207/236W (HF 123/137/146/156).
 | Dauer | Bestwert (W) | Datum | FTP-Proxy | Notiz |
 |---|---|---|---|---|
 | 3min | **441W** | 01.10.2026 | – (anaerob, kein FTP-Proxy) | Baseline KW40 · XCadey/Rolle |
-| 10min | **331W** | 29.11.2026 | 298W (nicht gesetzt) | Erster 10min-Wert auf dem neuen Setup · KW48-Test (verbliebene Datei = Rolle; XCadey las 331,2 vs. 330,9W) · **unterpaced** (letzte 2min 390W) → untere Schranke · FTP stattdessen auf 310W gesetzt (Modellwert), Zielwert KW01/27 ≥ 344W |
+| 10min | **331W** | 29.11.2026 | 298W (nicht gesetzt) | Erster 10min-Wert auf dem neuen Setup · KW48-Test (verbliebene Datei = Rolle; XCadey las 331,2 vs. 330,9W) · **unterpaced** (letzte 2min 390W) → untere Schranke · FTP stattdessen auf 310W gesetzt (Modellwert), Zielwert KW05/27 ≥ 344W |
 | 20min | – | – | – | noch kein echter 20min-Versuch (29.11. bestes 20min-Fenster 240W, enthält Pausen) |
 
 *Historisch (4iiii, nicht mit XCadey vergleichbar): 3min 461W / 10min 352W (04.04.2026) · 20min 341W (21.04.2025).*
@@ -154,4 +154,4 @@ untere Schranke; mit einem gleichmäßigen 10min von 340W ergäbe dieselbe Rechn
 | 01.10.2026 | **~287W** | **~27,8 kJ** | 441W | (333W geschätzt) | **300W** (XCadey · 10min geschätzt) |
 
 *CP = (352×600 − 461×180) / 420 = 305W · W' = (461−305) × 180 = 28.080 J*
-*1.10.2026: CP = (333×600 − 441×180) / 420 = 287W · W' = (441−333) × 180 × 600 / 420 = 27,8 kJ – rechnerisch, weil der 10min-Wert geschätzt ist. Nächster Eintrag nach KW01/27.*
+*1.10.2026: CP = (333×600 − 441×180) / 420 = 287W · W' = (441−333) × 180 × 600 / 420 = 27,8 kJ – rechnerisch, weil der 10min-Wert geschätzt ist. Nächster Eintrag nach KW05/27.*

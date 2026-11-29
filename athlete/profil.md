@@ -10,18 +10,19 @@
 | **Verletzung** | **keine** – Planung geht von beschwerdefrei aus (Stefan, 28.9.2026) · Randnotiz: Halswirbel (Unfall 28.6.) ausgeheilt · Wade/Soleus (MTSS-Verdacht 8/2026) wieder völlig okay |
 | **Freigabe** | Laufen ✅ · Radfahren ✅ |
 | **Trainingsfokus** | **Dual: FTP + Laufleistung** · 9–10h/Woche · Rad:Lauf wandert von 70:30 (Okt) auf 60:40 (Dez–Feb) |
-| **CTL** | 23,3 (21.9.) · Winterziel 60–68 bis Ende Januar |
+| **CTL** | 23,3 (21.9.) · Winterziel 60–68 bis Ende Januar → nach dem Urlaub realistisch ~50 Ende Januar (29.11.) |
+| **Urlaub** | 🏖️ **Südtirol So 27.12.2026 – Mi 6.1.2027** · kein Rad · Laufen/Langlauf optional, nicht eingeplant |
 | **Zeitrahmen** | werktags max. 90min (Ausnahme bis 2h), vor oder nach der Arbeit · Wochenende trägt die langen Einheiten · Wochenplanung rollierend 1–2 Wochen im Voraus |
-| **Nächster Fixpunkt** | 🔬 FTP-Test #2 + 5km-Zeitfahren **KW01/27** – bestätigt dort die am 29.11. gesetzten 310W (10min ≥ 344W) – **am Wochenende** (Stefan, 1.10.2026: keine Tests mehr an Arbeitstagen) |
+| **Nächster Fixpunkt** | 🔬 FTP-Test #2 + 5km-Zeitfahren **KW05/27** – bestätigt dort die am 29.11. gesetzten 310W (10min ≥ 344W) – **am Wochenende** (Stefan, 1.10.2026: keine Tests mehr an Arbeitstagen) |
 | **Beschwerden** | Stefan meldet sich selbst, wie bei jeder Verletzung · keine Abbruchregeln in die Pläne schreiben |
 
-**FTP 310W seit 29.11.2026** (Test KW48: 10min 331W gemessen = unterpaced → FTP 298W; aus drei Rechenwegen abgeleiteter Erwartungsbereich 337–345W ⇒ 303–310W, gesetzt wurde das **obere Ende 310W** – Entscheidung Stefan, 29.11.: nicht nachtesten, Wert jetzt setzen (auch für die Motivation) und im Test KW01/27 bestätigen. Rechenwege in `fortschritt.md`) → **Rad-Zonen trainingsleitend.** Offset Rolle ÷ XCadey = **1,00** (29.11. über sechs Dauern bestätigt, ±0,6 %) → Indoor-Zielwatt = XCadey-Zielwatt, keine Umrechnung. Die 305W vom 4iiii (4.4.2026) sind historisch.
+**FTP 310W seit 29.11.2026** (Test KW48: 10min 331W gemessen = unterpaced → FTP 298W; aus drei Rechenwegen abgeleiteter Erwartungsbereich 337–345W ⇒ 303–310W, gesetzt wurde das **obere Ende 310W** – Entscheidung Stefan, 29.11.: nicht nachtesten, Wert jetzt setzen (auch für die Motivation) und im Test KW05/27 bestätigen. Rechenwege in `fortschritt.md`) → **Rad-Zonen trainingsleitend.** Offset Rolle ÷ XCadey = **1,00** (29.11. über sechs Dauern bestätigt, ±0,6 %) → Indoor-Zielwatt = XCadey-Zielwatt, keine Umrechnung. Die 305W vom 4iiii (4.4.2026) sind historisch.
 
 ## Basisdaten
 
 | Parameter | Wert | Anmerkung |
 |---|---|---|
-| **FTP** | **310W** | gesetzt 29.11.2026 (Test KW48) · 10min **331W gemessen**, aber unterpaced (letzte 2min 390W) → nicht 0,90 × 331 = 298W, sondern oberes Ende des Erwartungsbereichs 303–310W (Stefans Wahl) · **im Test KW01/27 zu bestätigen: 10min ≥ 344W** · 3min-Referenz 441W (1.10.) |
+| **FTP** | **310W** | gesetzt 29.11.2026 (Test KW48) · 10min **331W gemessen**, aber unterpaced (letzte 2min 390W) → nicht 0,90 × 331 = 298W, sondern oberes Ende des Erwartungsbereichs 303–310W (Stefans Wahl) · **im Test KW05/27 zu bestätigen: 10min ≥ 344W** · 3min-Referenz 441W (1.10.) |
 | **Gewicht** | **93,6 kg** | Ø der Messungen der letzten 30 Tage aus intervals.icu (letzte: 94,0 am 20.09.2026) · wird vom Coach automatisch gepflegt · vorher 91 kg (1. Juni 2026) · **Stefans Einordnung 21.9.2026: in Ordnung, ggf. Richtung 90 kg, darunter nicht** — kein Coach-Ziel, kein Ernährungsprogramm |
 | **Größe** | 190 cm | |
 | **W/kg** | 3,31 | bei 310W / 93,6kg |
@@ -64,11 +65,11 @@ Saisonplan → `planung/periodisierung.md`
 | ~~Rosenheimer Radmarathon~~ ⚠️ | 2026-06-28 | nach 45,8km Unfall, abgebrochen | – |
 | ~~Karlsfelder Seelauf~~ ✅ | 2026-09-20 | 10km Lauf | **Ergebnis 1:05:08 / 6:31 pro km** |
 | 🏔️ **L'Étape du Tour de France 2027** – **A-Event 2027** | **2027-07-11** (So, KW27) | Rad-Marathon Alpen · Cluses → Les Saisies · **154 km / ~4.850 Hm** · 5 Anstiege: Colombière 15,9 km @ 7 % · Croix Fry 7,2 km @ 5,5 % · Forclaz de Queige 5,1 km @ 8,2 % · Col du Pré 12,6 km @ 7,8 % (+ Méraillet) · Montée de Bisanne 12,4 km @ 8,3 % (Bergankunft 1.650 m) | KW26 (ab 28.6.) · **angemeldet** (Stefan, 23.10.2026) |
-| 🏃 **Wings for Life World Run München** – B-Event Laufen | **2027-05-09** (So, KW18) | Lauf ohne feste Distanz · Catcher Car startet 30 min nach dem Start mit 14 km/h und wird schneller · Olympiapark (Start 2026: 13 Uhr, 2027 noch offen) · Catcher Car: Start nach 30 min mit 14 km/h, alle 30 min +1 km/h (geprüft am offiziellen Rechner: 5:31/km → 20 km in 1:50:37) · Prognose **~15 km @ ~6:05/km** (14,2–16,4 km bei 6:15–5:55, Stand 3.11.2026) · **Stefans Ziel: Halbmarathon 21,1 km** → braucht **5:26/km** (Auto dort bei 1:54:45), entspricht ~10 km in 53–54 min · Stretch-Ziel, Check nach 5km-Test KW01 und 10km-Benchmark KW09 | Mini-Taper ab Mi KW18 (kein Rad-Taper, Étape-Aufbau läuft weiter) · **angemeldet** (Stefan, 5.11.2026) · Ziel Halbmarathon |
+| 🏃 **Wings for Life World Run München** – B-Event Laufen | **2027-05-09** (So, KW18) | Lauf ohne feste Distanz · Catcher Car startet 30 min nach dem Start mit 14 km/h und wird schneller · Olympiapark (Start 2026: 13 Uhr, 2027 noch offen) · Catcher Car: Start nach 30 min mit 14 km/h, alle 30 min +1 km/h (geprüft am offiziellen Rechner: 5:31/km → 20 km in 1:50:37) · Prognose **~15 km @ ~6:05/km** (14,2–16,4 km bei 6:15–5:55, Stand 3.11.2026) · **Stefans Ziel: Halbmarathon 21,1 km** → braucht **5:26/km** (Auto dort bei 1:54:45), entspricht ~10 km in 53–54 min · Stretch-Ziel, Check nach 5km-Test KW05 und 10km-Benchmark KW09 | Mini-Taper ab Mi KW18 (kein Rad-Taper, Étape-Aufbau läuft weiter) · **angemeldet** (Stefan, 5.11.2026) · Ziel Halbmarathon |
 | ❓ Ötztaler Radmarathon 2027 | Ende August 2027 (Termin prüfen) | 227 km / ~5.500 Hm | **nur Verlosung** – gilt erst, wenn Stefan gezogen wird; dann als B-Event ~7 Wochen nach der Étape |
 
 **Hauptevent 2027 = Étape du Tour (11.7.2027).** Der Winter 26/27 läuft unverändert als Basis (FTP, CTL,
-Laufaufbau) – Taktgeber bis KW09 bleiben die Testfenster (FTP + 5km KW01/27 · FTP + 10km-Benchmark KW09/27).
+Laufaufbau) – Taktgeber bis KW09 bleiben die Testfenster (FTP + 5km KW05/27 · FTP + 10km-Benchmark KW09/27).
 Ab KW10 wird der Frühjahrsplan **rückwärts von der Étape** gerechnet (Rahmen: `planung/langfristplan.md` →
 „Saison 2027"). Neue Events **sofort hier eintragen**, nicht nur in der Akte.
 
@@ -167,7 +168,7 @@ Ab KW10 wird der Frühjahrsplan **rückwärts von der Étape** gerechnet (Rahmen
 (COACH_MEMORY 6). Bleibt bei 180W, auch wenn 55 % FTP rechnerisch 171W wären.*
 *⚠️ Erste Kontrolle der neuen Zonen: die SwSp 3×20 @ 275W in KW47 liefen bei RPE 7-8-8 und +11 bpm Drift –
 mit FTP 310 sind das 88,7 %, also das untere Ende des Sweetspot-Bands. Läuft die erste SwSp-Einheit mit 276W
-spürbar schwerer als erwartet, ist 310 zu hoch gegriffen; der Test KW01/27 entscheidet.*
+spürbar schwerer als erwartet, ist 310 zu hoch gegriffen; der Test KW05/27 entscheidet.*
 
 ## Krafttraining
 

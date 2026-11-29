@@ -818,7 +818,7 @@ def test_phase_fuer_datum():
     from datetime import date
     from generate import phase_for_date
     assert phase_for_date(date(2026, 9, 30))["short"] == "Nullpunkt"
-    assert phase_for_date(date(2027, 1, 6))["short"] == "Standort"
+    assert phase_for_date(date(2027, 1, 6))["short"] == "Wiedereinstieg"
     assert phase_for_date(date(2027, 6, 1)) is None
 
 
