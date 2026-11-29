@@ -12,19 +12,19 @@
 | **Trainingsfokus** | **Dual: FTP + Laufleistung** · 9–10h/Woche · Rad:Lauf wandert von 70:30 (Okt) auf 60:40 (Dez–Feb) |
 | **CTL** | 23,3 (21.9.) · Winterziel 60–68 bis Ende Januar |
 | **Zeitrahmen** | werktags max. 90min (Ausnahme bis 2h), vor oder nach der Arbeit · Wochenende trägt die langen Einheiten · Wochenplanung rollierend 1–2 Wochen im Voraus |
-| **Nächster Fixpunkt** | 🔬 FTP-Test #2 + 5km-Zeitfahren **KW01/27** (10min-Nachtest Sa 5.12. als Vorschlag offen) – **am Wochenende** (Stefan, 1.10.2026: keine Tests mehr an Arbeitstagen) |
+| **Nächster Fixpunkt** | 🔬 FTP-Test #2 + 5km-Zeitfahren **KW01/27** – bestätigt dort die am 29.11. gesetzten 305W – **am Wochenende** (Stefan, 1.10.2026: keine Tests mehr an Arbeitstagen) |
 | **Beschwerden** | Stefan meldet sich selbst, wie bei jeder Verletzung · keine Abbruchregeln in die Pläne schreiben |
 
-**FTP 300W, bestätigt am 29.11.2026** (Test KW48 am Tarmac/XCadey: 10min 331W × 0,90 = 298W – der geschätzte Baseline-Wert vom 1.10. war richtig; der 10min-Versuch war unterpaced, der wahre Wert liegt eher bei 303–310W – siehe `fortschritt.md`) → **Rad-Zonen wieder trainingsleitend.** Offset Rolle ÷ XCadey = **1,00** (29.11. über sechs Dauern bestätigt, ±0,6 %) → Indoor-Zielwatt = XCadey-Zielwatt, keine Umrechnung. Die 305W vom 4iiii (4.4.2026) sind historisch.
+**FTP 305W seit 29.11.2026** (Test KW48: 10min 331W gemessen = unterpaced → FTP 298W; aus drei Rechenwegen abgeleiteter Erwartungsbereich 337–345W ⇒ 303–310W, gesetzt wurde die **Mitte 305W** – Entscheidung Stefan, 29.11.: nicht nachtesten, im Test KW01/27 bestätigen. Rechenwege in `fortschritt.md`) → **Rad-Zonen trainingsleitend.** Offset Rolle ÷ XCadey = **1,00** (29.11. über sechs Dauern bestätigt, ±0,6 %) → Indoor-Zielwatt = XCadey-Zielwatt, keine Umrechnung. Die 305W vom 4iiii (4.4.2026) sind historisch.
 
 ## Basisdaten
 
 | Parameter | Wert | Anmerkung |
 |---|---|---|
-| **FTP** | **300W** | **bestätigt 29.11.2026** · 3+10min auf der Rolle, XCadey · 10min **331W gemessen** × 0,90 = 298W → 300W bleibt (Δ 0,7 %) · 10min unterpaced (letzte 2min 390W) → wahrer Wert eher 303–310W · 3min-Referenz bleibt 441W (1.10.) · vorher 305W (4iiii, 4.4.2026) |
+| **FTP** | **305W** | gesetzt 29.11.2026 (Test KW48) · 10min **331W gemessen**, aber unterpaced (letzte 2min 390W, MyWhoosh-Gelände) → nicht 0,90 × 331 = 298W, sondern die Mitte des Erwartungsbereichs 303–310W · **im Test KW01/27 zu bestätigen** · 3min-Referenz 441W (1.10.) |
 | **Gewicht** | **93,6 kg** | Ø der Messungen der letzten 30 Tage aus intervals.icu (letzte: 94,0 am 20.09.2026) · wird vom Coach automatisch gepflegt · vorher 91 kg (1. Juni 2026) · **Stefans Einordnung 21.9.2026: in Ordnung, ggf. Richtung 90 kg, darunter nicht** — kein Coach-Ziel, kein Ernährungsprogramm |
 | **Größe** | 190 cm | |
-| **W/kg** | 3,21 | bei 300W / 93,6kg |
+| **W/kg** | 3,26 | bei 305W / 93,6kg |
 | **VO2max** | 59 ml/min/kg | Sentiero metabolisches Profil |
 | **FatMax** | 202W | Sentiero |
 | **Erfahrung** | ~3 Jahre | strukturiertes Ausdauertraining · Ötztaler Radmarathon 2025 ✅ |
@@ -138,17 +138,17 @@ Ab KW10 wird der Frühjahrsplan **rückwärts von der Étape** gerechnet (Rahmen
 | Laktatclearance (LC) | Einführung ab KW18 |
 | Laufen | Solide Basis, Steigerungspotenzial |
 
-## Leistungszonen (Sentiero-Modell · FTP 300W seit 1.10.2026)
+## Leistungszonen (Sentiero-Modell · FTP 305W seit 29.11.2026)
 
 | Zone | Name | Wattbereich | KH g/h | Fett g/h |
 |---|---|---|---|---|
-| Z0 | Recovery | 0–155W | 4–54 | 9–44 |
-| Z1 | Base | 156–186W | 55–74 | 44–47 |
-| Z2 | FatMax | 187–210W | 75–96 | 47–48 |
-| Z3 | Tempo | 211–279W | 97–212 | 48–23 |
-| Z4 | FTP | 280–309W | 212–282 | 23–0 |
-| Z5 | VO2max | 310–414W | 283–371 | 0 |
-| Z6 | Anaerob | 415+W | 372+ | 0 |
+| Z0 | Recovery | 0–158W | 4–54 | 9–44 |
+| Z1 | Base | 159–189W | 55–74 | 44–47 |
+| Z2 | FatMax | 190–214W | 75–96 | 47–48 |
+| Z3 | Tempo | 215–284W | 97–212 | 48–23 |
+| Z4 | FTP | 285–314W | 212–282 | 23–0 |
+| Z5 | VO2max | 315–421W | 283–371 | 0 |
+| Z6 | Anaerob | 422+W | 372+ | 0 |
 
 *LaShuttle-Zone (LC-Training): ~199–330W · KH/Fett-Spalten aus dem Sentiero-Profil 4/2026 (Richtwerte)*
 
@@ -156,12 +156,15 @@ Ab KW10 wird der Frühjahrsplan **rückwärts von der Étape** gerechnet (Rahmen
 
 | Workout-Typ | % FTP | Zielwatt | Kadenz |
 |---|---|---|---|
-| LIT (Grundlage) | 55% | 165W | frei |
-| SwSp (Sweetspot) | 89% | 267W | 85–95rpm |
-| KA (Kraftausdauer) | 91% | 273W | **55rpm** Intervall / 65rpm Pause |
-| MIT (Schwelle) | 101% | 303W | frei |
-| HIT_EB (VO2max Dauer) | 106–112% | 318–336W | 100–110rpm |
-| HIT_IE (VO2max Intervall) | 125% | 375W | 100–110rpm |
+| LIT (Grundlage) | 59% | **180W** | frei |
+| SwSp (Sweetspot) | 89% | 271W | 85–95rpm |
+| KA (Kraftausdauer) | 91% | 278W | **55rpm** Intervall / 65rpm Pause |
+| MIT (Schwelle) | 101% | 308W | frei |
+| HIT_EB (VO2max Dauer) | 106–112% | 323–342W | 100–110rpm |
+| HIT_IE (VO2max Intervall) | 125% | 381W | 100–110rpm |
+
+*LIT ist ein **empirischer** Wert, kein FTP-Prozentsatz: Stefan fährt auf der Rolle faktisch 176–186W
+(COACH_MEMORY 6). Bleibt bei 180W, auch wenn 55 % FTP rechnerisch 168W wären.*
 
 ## Krafttraining
 

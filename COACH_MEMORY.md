@@ -328,7 +328,7 @@ nie die Quelle. Keine Prognose ohne Rechenweg in einen Plan schreiben.
 | Rad outdoor | **S-Works Tarmac SL8** · Cybrei-Kurbel · **XCadey Spindle** = Referenz-Powermeter |
 | Radcomputer | **COROS DURA** (kein Wahoo, der ELEMNT ROAM ist weg – **nie wieder vorschlagen**) |
 | Rad indoor | **Canyon Aeroad ohne Powermeter und ohne Schaltung** auf **Tacx Flux S** → immer ERG |
-| Indoor-App | **MyWhoosh** (seit 17.10.2026 – die Tacx-App ist zu oft abgebrochen, Stefan 18.10.) · Tacx-App nicht mehr vorschlagen · max. 4h am Stück · kein Laufband |
+| Indoor-App | **MyWhoosh** (seit 17.10.2026 – die Tacx-App ist zu oft abgebrochen, Stefan 18.10.) · Tacx-App nicht mehr vorschlagen · max. 4h am Stück · kein Laufband · ⚠️ **freie Fahrt ist dort nicht flach** (s. unten) |
 | Kraft | 2 Kurzhanteln bis 10 kg · Widerstandsbänder · Outdoor-Klimmzugstange in der Nähe · kein Kraftraum |
 
 ### Indoor: ERG ist kein Einschränkungsgrund
@@ -385,11 +385,35 @@ des Tages (Stefan, 16.11.). Umgesetzt KW47 Sa LIT 3h.
 ### Zwei Radleistungsquellen – nie gegeneinander rechnen
 Outdoor = Tarmac + XCadey · Indoor = Aeroad auf Tacx (Rollenleistung). Realistisch 5–15% Versatz
 (Antriebsstrang, Rollen-Toleranz ±3%, Sitzposition). Fortschritt immer Quelle gegen sich selbst.
-**FTP 300W, am 29.11.2026 bestätigt** (Test KW48: 10min 331W × 0,90 = 298W). **Offset Rolle ÷ XCadey = 1,00 –
+**FTP 305W seit 29.11.2026** (Test KW48: 10min 331W gemessen, aber unterpaced → Modellwert 305W, Mitte des Erwartungsbereichs 303–310W; Bestätigung im Test KW01/27). **Offset Rolle ÷ XCadey = 1,00 –
 Frage geschlossen (29.11.2026):** über 1/2/3/5/10/20min und über alle Segmente desselben Tests liegen die beiden
 Dateien innerhalb ±0,6 % (Gesamt-Ø 214,0 vs. 213,3W). Nur unter 150W liest die Rolle ~5 % höher, ab 180W ≤1,5 %.
 → Indoor-Zielwatt = XCadey-Zielwatt, keine Umrechnung, keine Doppelkorridore, **keine Parallelaufzeichnung mehr
 bei Tests** (eine Datei = keine Doppelzählung). Nie ganz ohne Wattvorgabe planen.
+
+### 🎮 MyWhoosh: freie Fahrt simuliert Gelände – für Tests flache Strecke (Stefan, 29.11.2026)
+Anders als bei anderen Plattformen ist eine `freeride`-Strecke in MyWhoosh **nicht eben**: die Rolle simuliert das
+Streckenprofil, die Watt folgen dem Gang, und Stefan musste im Test schalten, obwohl er konstante Watt treten wollte.
+In den Daten belegt (29.11.): nur 53 Hm über die ganze Einheit und max. ±1,1 % Steigung, aber im 10min-Versuch lief
+die erste Hälfte −5,2 m abwärts und die zweite +5,4 m aufwärts ≈ **−20W / +20W Widerstand** bei 101,5 kg Systemgewicht
+und 38–40 km/h – genau die Richtung seiner Leistung (min 1–4 312W, min 6–10 350W). Bergab sinkt der Widerstand, und
+wer nicht hochschaltet, tritt unbemerkt zu wenig.
+**Anwenden:** Für jeden Test (und jede Einheit, in der ein exakter Wattwert gemessen werden soll) eine **flache
+Strecke** wählen und das in Zeile 1 der Description nennen. Bei strukturierten ERG-Einheiten ist es irrelevant –
+dort regelt die Rolle. Offen: ob und wie MyWhoosh eine flache Strecke anbietet (Abschnitt 8).
+
+### 🔬 Ein durch Ausführungsfehler verdorbener Test wird gerechnet, nicht verworfen (Stefan, 29.11.2026)
+Der Grundsatz „FTP-Update nur nach formalem Test" blieb bei einem dritten Fall ohne Antwort: der Test **ist**
+gefahren, aber ein **belegter Ausführungsfehler** (Pacing, Gelände, Abbruch) macht den Rohwert zur unteren Schranke.
+Der Coach wollte deshalb nachtesten; Stefan wollte das nicht („ich brauche den Wert nicht bestätigt, es war ein
+reines Pacing-Problem") und gab die Zahl frei: „setze, was du für richtig hältst".
+**Anwenden:** In diesem Fall **nicht** nachtesten vorschlagen und **nicht** den alten Wert behalten, sondern
+(1) den Erwartungsbereich aus mindestens **zwei unabhängigen Rechenwegen** bestimmen (CP/W' aus einem sauberen
+All-Out, Endspurt-/Teilintervall-Logik, historischer Quercheck mit Geräte-Offset), (2) die **Mitte** setzen, nicht
+das obere Ende – eine zu hohe FTP kostet im HIT-Block abgebrochene Intervalle, eine zu tiefe nur 2 % Reiz,
+(3) gegen die Trainingsevidenz plausibilisieren (welche SwSp-/Schwellenwatt liefen bei welchem RPE), (4) den Wert
+als **Modellwert** kennzeichnen und den Bestätigungstest + Zielwert (10min = FTP ÷ 0,90) in `fortschritt.md` schreiben.
+Rohwert und Modellwert immer beide dokumentieren. Nie als „gemessen" ausgeben.
 
 ### 🔬 FTP-Test-Setup (entschieden, Stefan 24.9.2026)
 **Tarmac mit XCadey auf den Flux.** Aufzeichnung parallel: **XCadey → COROS DURA** (maßgeblich) und
@@ -473,11 +497,14 @@ intervals.icu → **COROS** (Pace 3, DURA). Regeln daraus:
   Vorschlag offen: FTP #2 auf das Ende der Entlastung KW05 (So 7.2.), 5 km ebenfalls KW05 (Sa 6.2.) oder in KW01 lassen.
   Stefan: „vermerken, bei der konkreten Planung weiterdenken" → bei der Planung von KW51/52 aktiv ansprechen
   (Urlaub fix? Tests verschieben?). Langlauf als aerobes Volumen einplanen, Laufbudget (+10 %) gilt trotzdem.
-- **🔬 10min-Nachtest Sa 5.12. – Vorschlag offen (29.11.2026):** Der Test KW48 gibt FTP 298W → 300W bleibt, aber
-  die 10min waren unterpaced (letzte 2min 390W). Drei unabhängige Rechenwege landen bei 337–345W für eine
-  gleichmäßige 10min → FTP 303–310W. Vorschlag: nur die 10min am Sa 5.12. mit Pacing-Vorgabe wiederholen
-  (~50min; der Ersatztermin stand ohnehin im KW48-Plan), KW49 dann Sa Test + So LIT lang statt Sa LIT lang.
-  Stefan entscheidet. Sagt er nein: FTP bleibt 300W bis zum Test KW01/KW05 – siehe Urlaubs-Punkt oben.
+- **🎮 Flache Strecke in MyWhoosh – Frage an Stefan (29.11.2026):** Für Tests und alle Einheiten mit exaktem
+  Wattziel braucht es eine ebene Strecke (die freie Fahrt simuliert das Profil, s. Abschnitt 6). Offen: bietet
+  MyWhoosh eine flache Route oder einen Modus ohne Geländesimulation? Vor dem Test KW01/27 klären und in die
+  Description schreiben. **Nicht selbst entscheiden** – Ausstattungsfrage (Abschnitt 5).
+- **🔬 Nachtest KW49 erledigt – Stefan will nicht (29.11.2026):** Vorschlag war, nur die 10min am Sa 5.12. zu
+  wiederholen. Stefan: nein, nächste Woche kein Test mehr; FTP als Modellwert setzen und im nächsten Test
+  bestätigen. Umgesetzt mit **305W**. Nicht wieder aufmachen – die Bestätigung läuft über KW01/27 bzw. KW05,
+  siehe Urlaubs-Punkt oben.
 - **ERG + Korridor:** Hält die Rolle bei einem Wattbereich den Mittelwert oder rampt sie über das Intervall
   hoch? Stefan schaut bei der ersten ERG-Einheit aufs Display. Rampt sie → Indoor-Einheiten auf feste Zielwerte,
   outdoor bleibt Korridor.
