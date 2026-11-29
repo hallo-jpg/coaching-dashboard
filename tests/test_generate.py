@@ -1055,3 +1055,37 @@ def test_build_day_rows_kombi_split_richtung():
     assert row["tss_primary"] == 35
     assert row["tss_bonus"] == 4
     assert row["is_kraft"] is False, "Bike-Icon statt Hantel"
+
+
+# ── Jahreswechsel mit KW53 (2026 hat 53 ISO-Wochen) ───────────────────────────
+
+def test_tss_history_ueber_jahreswechsel_enthaelt_kw53():
+    """Im Januar 2027 muss die Historie KW53/2026 zeigen – nicht KW52 als Lückenfüller."""
+    from datetime import date
+    with patch("generate.get_activities", return_value=[]):
+        weeks, _ = get_tss_overview_history(current_kw=1, num_weeks=8, today=date(2027, 1, 6))
+    assert [w["kw"] for w in weeks] == [47, 48, 49, 50, 51, 52, 53, 1]
+
+
+def test_tss_history_next_kw_nach_kw53_ist_kw1():
+    from datetime import date
+    with patch("generate.get_activities", return_value=[]):
+        _, summary = get_tss_overview_history(current_kw=53, num_weeks=3, today=date(2026, 12, 30))
+    assert summary["next_kw"] == 1
+
+
+def test_tss_history_phase_der_vorjahreswochen_aus_ihrem_jahr():
+    """KW53 im Januar-Rückblick bekommt die Phase von Dez 2026, nicht von einer KW53/2027 (gibt es nicht)."""
+    from datetime import date
+    from generate import phase_for_date
+    with patch("generate.get_activities", return_value=[]):
+        weeks, _ = get_tss_overview_history(current_kw=1, num_weeks=8, today=date(2027, 1, 6))
+    kw53 = next(w for w in weeks if w["kw"] == 53)
+    assert kw53["phase_short"] == phase_for_date(date(2026, 12, 28))["short"]
+
+
+def test_ausblick_wochen_laufen_ueber_kw53_in_kw1():
+    from datetime import date
+    from generate import week_numbers_from
+    assert week_numbers_from(date(2026, 12, 14), 4) == [51, 52, 53, 1]
+    assert week_numbers_from(date(2026, 12, 21), 4) == [52, 53, 1, 2]

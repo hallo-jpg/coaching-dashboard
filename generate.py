@@ -1147,6 +1147,11 @@ def build_phase_weeks(monday: date, span: int = 2) -> list[dict]:
     return tiles
 
 
+def week_numbers_from(monday: date, count: int) -> list[int]:
+    """ISO-KW-Nummern von `monday` an fuer `count` Wochen – laeuft korrekt ueber KW53 ins neue Jahr."""
+    return [(monday + timedelta(weeks=i)).isocalendar()[1] for i in range(count)]
+
+
 def _phase_for_kw(kw: int, year: int | None = None) -> tuple[str, str]:
     """Kuerzel + Farbe fuer eine Kalenderwoche (Default: laufendes ISO-Jahr)."""
     year = year or date.today().isocalendar()[0]
@@ -1418,10 +1423,10 @@ def build_context(kw: int, monday: date, sunday: date) -> dict:
     ramprate_icon = "⚠️" if ramprate > 7 else ("🔴" if ramprate > 10 else "")
 
     outlook = []
-    for i in range(4):
-        p = parse_kw_plan(kw + i)
+    for i, wk in enumerate(week_numbers_from(monday, 4)):
+        p = parse_kw_plan(wk)
         outlook.append({
-            "kw":          kw + i,
+            "kw":          wk,
             "theme":       p["theme"],
             "sub":         p["sub"],
             "tss_plan":    p["tss_plan"],
@@ -2092,17 +2097,15 @@ def get_steps_history(days: int = 30) -> dict:
     }
 
 
-def get_tss_overview_history(current_kw: int, num_weeks: int = 8) -> tuple:
+def get_tss_overview_history(current_kw: int, num_weeks: int = 8,
+                             today: date | None = None) -> tuple:
     """Wochen-TSS der letzten num_weeks: Ist gegen Plan. Returns (weeks_list, summary_dict)."""
-    today = date.today()
+    today = today or date.today()
     year = today.isocalendar()[0]
 
-    first_kw = current_kw - (num_weeks - 1)
-    first_year = year
-    if first_kw < 1:
-        first_kw += 52
-        first_year -= 1
-    first_monday, _ = week_date_range(first_kw, first_year)
+    # Wochen ueber Montage rechnen, nicht ueber KW-Nummern – manche Jahre haben 53 ISO-Wochen.
+    this_monday = date.fromisocalendar(year, current_kw, 1)
+    first_monday = this_monday - timedelta(weeks=num_weeks - 1)
 
     try:
         # Ab KW1 des Jahres laden → Jahresschnitt aus demselben Abruf
@@ -2125,16 +2128,12 @@ def get_tss_overview_history(current_kw: int, num_weeks: int = 8) -> tuple:
 
     weeks_raw = []
     for i in range(num_weeks - 1, -1, -1):
-        w_kw = current_kw - i
-        w_year = year
-        if w_kw < 1:
-            w_kw += 52
-            w_year -= 1
-        monday, _ = week_date_range(w_kw, w_year)
+        monday = this_monday - timedelta(weeks=i)
+        w_year, w_kw = monday.isocalendar()[:2]
         is_current = w_kw == current_kw
         is_future = monday > today
         tss_ist = round(tss_by_week.get((w_year, w_kw), 0))
-        weeks_raw.append({"kw": w_kw, "monday": monday, "tss_ist": tss_ist,
+        weeks_raw.append({"kw": w_kw, "year": w_year, "monday": monday, "tss_ist": tss_ist,
                           "is_current": is_current, "is_future": is_future})
 
     # Einfach Ist gegen Plan: gefüllter Balken = Ist, Umriss = Plan, eine Farbe
@@ -2149,7 +2148,7 @@ def get_tss_overview_history(current_kw: int, num_weeks: int = 8) -> tuple:
         tss, tss_plan = w["tss_ist"], w["tss_plan"]
         bar_h  = max(round(tss / bar_scale * 100), 3) if tss > 0 else 0
         plan_h = min(round(tss_plan / bar_scale * 100), 100) if tss_plan > 0 else 0
-        phase_short, phase_color = _phase_for_kw(w["kw"])
+        phase_short, phase_color = _phase_for_kw(w["kw"], w["year"])
         weeks.append({
             "kw": w["kw"], "tss_ist": tss,
             "bar_color": "var(--brand)", "bar_height_pct": bar_h,
@@ -2173,7 +2172,7 @@ def get_tss_overview_history(current_kw: int, num_weeks: int = 8) -> tuple:
         (w for w in weeks_raw if not w["is_current"] and not w["is_future"]),
         key=lambda w: w["tss_ist"], default={"kw": 0, "tss_ist": 0}
     )
-    next_kw = current_kw + 1
+    next_kw = week_numbers_from(this_monday, 2)[1]
     next_kw_plan = parse_kw_plan(next_kw).get("tss_plan", 0)
     compliance = calc_compliance(weeks)
     summary = {
