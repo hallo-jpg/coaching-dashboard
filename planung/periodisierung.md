@@ -92,7 +92,7 @@ Von 6,5 auf 30 km/Woche ist eine Vervierfachung. Sie hält nur mit harten Obergr
 | Test | KW | Zweck |
 |---|---|---|
 | 🔬 FTP #1 (Baseline) | **KW40** · Do 1.10. ✅ | **300W** (3min 441W gemessen, 10min geschätzt) · Offset Tacx ÷ XCadey ≈ 1,0 |
-| 🔬 FTP #1b | **KW48** · So 29.11. ✅ | 10min **331W** gefahren, aber unterpaced (letzte 2min 390W) → **FTP 305W** gesetzt (Erwartungsbereich 303–310W, Mitte; Stefan 29.11.: nicht nachtesten, in KW01 bestätigen). Offset Rolle ÷ XCadey = 1,00 bestätigt |
+| 🔬 FTP #1b | **KW48** · So 29.11. ✅ | 10min **331W** gefahren, aber unterpaced (letzte 2min 390W) → **FTP 310W** gesetzt (Erwartungsbereich 303–310W, oberes Ende; Stefan 29.11.: nicht nachtesten, in KW01 bestätigen). Offset Rolle ÷ XCadey = 1,00 bestätigt |
 | 🔬 5km-Zeitfahren | **KW01/27** · Sa 9. oder So 10.1. | Zwischenstand Laufen · Ziel <28:30 |
 | 🔬 FTP #2 | **KW01/27** · Sa 9. oder So 10.1. | nach 11 Wochen Aufbau · zeigt den Effekt von Block 2 gegenüber KW48 |
 | 🔬 FTP #3 | **KW09/27** · Sa 6. oder So 7.3. | Abschluss Winter · Ziel +8–12% über Baseline → ~325–335W |

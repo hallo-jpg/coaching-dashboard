@@ -385,32 +385,39 @@ des Tages (Stefan, 16.11.). Umgesetzt KW47 Sa LIT 3h.
 ### Zwei Radleistungsquellen – nie gegeneinander rechnen
 Outdoor = Tarmac + XCadey · Indoor = Aeroad auf Tacx (Rollenleistung). Realistisch 5–15% Versatz
 (Antriebsstrang, Rollen-Toleranz ±3%, Sitzposition). Fortschritt immer Quelle gegen sich selbst.
-**FTP 305W seit 29.11.2026** (Test KW48: 10min 331W gemessen, aber unterpaced → Modellwert 305W, Mitte des Erwartungsbereichs 303–310W; Bestätigung im Test KW01/27). **Offset Rolle ÷ XCadey = 1,00 –
+**FTP 310W seit 29.11.2026** (Test KW48: 10min 331W gemessen, aber unterpaced → Modellwert 310W, oberes Ende des Erwartungsbereichs 303–310W, Stefans Wahl; Bestätigung im Test KW01/27 mit 10min ≥ 344W). **Offset Rolle ÷ XCadey = 1,00 –
 Frage geschlossen (29.11.2026):** über 1/2/3/5/10/20min und über alle Segmente desselben Tests liegen die beiden
 Dateien innerhalb ±0,6 % (Gesamt-Ø 214,0 vs. 213,3W). Nur unter 150W liest die Rolle ~5 % höher, ab 180W ≤1,5 %.
 → Indoor-Zielwatt = XCadey-Zielwatt, keine Umrechnung, keine Doppelkorridore, **keine Parallelaufzeichnung mehr
 bei Tests** (eine Datei = keine Doppelzählung). Nie ganz ohne Wattvorgabe planen.
 
-### 🎮 MyWhoosh: freie Fahrt simuliert Gelände – für Tests flache Strecke (Stefan, 29.11.2026)
+### 🎮 MyWhoosh: freie Fahrt simuliert Gelände – Handhabungsproblem, kein Messfehler (Stefan, 29.11.2026)
 Anders als bei anderen Plattformen ist eine `freeride`-Strecke in MyWhoosh **nicht eben**: die Rolle simuliert das
-Streckenprofil, die Watt folgen dem Gang, und Stefan musste im Test schalten, obwohl er konstante Watt treten wollte.
-In den Daten belegt (29.11.): nur 53 Hm über die ganze Einheit und max. ±1,1 % Steigung, aber im 10min-Versuch lief
-die erste Hälfte −5,2 m abwärts und die zweite +5,4 m aufwärts ≈ **−20W / +20W Widerstand** bei 101,5 kg Systemgewicht
-und 38–40 km/h – genau die Richtung seiner Leistung (min 1–4 312W, min 6–10 350W). Bergab sinkt der Widerstand, und
-wer nicht hochschaltet, tritt unbemerkt zu wenig.
+Streckenprofil, der Widerstand folgt dem Gang, und Stefan musste im Test schalten, obwohl er konstante Watt treten
+wollte. Belegt (29.11.): 53 Hm über die Einheit, max. ±1,1 % Steigung, im 10min-Versuch erste Hälfte −5,2 m / zweite
++5,4 m, Geschwindigkeit 36,7–45,7 km/h, Kadenz im 3min-Versuch 93 → 107.
+**⚠️ Was es NICHT ist:** Der Coach hat daraus „−20W / +20W" gerechnet und das Gelände zur Teilursache des
+Leistungsverlaufs gemacht. Stefan hat sofort widersprochen und hat recht: **Widerstand ist nicht Leistung.** Die Watt
+misst der XCadey am Antrieb; wer gleich viel treten will, tritt gleich viel, bergauf wie bergab – er schaltet eben.
+Das Gelände erklärt das Pacing nicht (das war Stefans bewusste Entscheidung nach dem 3min-Abbruch) und verfälscht
+keinen Messwert. **Generell:** aus einer Korrelation zwischen Streckenprofil und Leistungsverlauf keine Ursache
+machen, und Widerstandsgrößen nie in „verlorene Watt" umrechnen.
 **Anwenden:** Für jeden Test (und jede Einheit, in der ein exakter Wattwert gemessen werden soll) eine **flache
 Strecke** wählen und das in Zeile 1 der Description nennen. Bei strukturierten ERG-Einheiten ist es irrelevant –
 dort regelt die Rolle. Offen: ob und wie MyWhoosh eine flache Strecke anbietet (Abschnitt 8).
 
 ### 🔬 Ein durch Ausführungsfehler verdorbener Test wird gerechnet, nicht verworfen (Stefan, 29.11.2026)
 Der Grundsatz „FTP-Update nur nach formalem Test" blieb bei einem dritten Fall ohne Antwort: der Test **ist**
-gefahren, aber ein **belegter Ausführungsfehler** (Pacing, Gelände, Abbruch) macht den Rohwert zur unteren Schranke.
+gefahren, aber ein **belegter Ausführungsfehler** (Pacing, Abbruch) macht den Rohwert zur unteren Schranke.
 Der Coach wollte deshalb nachtesten; Stefan wollte das nicht („ich brauche den Wert nicht bestätigt, es war ein
 reines Pacing-Problem") und gab die Zahl frei: „setze, was du für richtig hältst".
 **Anwenden:** In diesem Fall **nicht** nachtesten vorschlagen und **nicht** den alten Wert behalten, sondern
 (1) den Erwartungsbereich aus mindestens **zwei unabhängigen Rechenwegen** bestimmen (CP/W' aus einem sauberen
-All-Out, Endspurt-/Teilintervall-Logik, historischer Quercheck mit Geräte-Offset), (2) die **Mitte** setzen, nicht
-das obere Ende – eine zu hohe FTP kostet im HIT-Block abgebrochene Intervalle, eine zu tiefe nur 2 % Reiz,
+All-Out, Endspurt-/Teilintervall-Logik, historischer Quercheck mit Geräte-Offset), (2) Vorschlag ist die **Mitte** – eine zu hohe FTP kostet im HIT-Block abgebrochene Intervalle, eine zu tiefe nur
+2 % Reiz. **Stefan entscheidet die Zahl** und nimmt dabei die Motivation ausdrücklich als Argument mit (29.11.:
+„bisschen hoch, aber gerne auf 310, auch für die Motivation – das bestätigt sich beim nächsten Test"). Dann das
+obere Ende setzen und **einen Kontrollpunkt definieren**, an dem es ohne Test korrigiert wird (brechen die ersten
+Einheiten des Blocks mit den neuen Zielwerten weg → eine Stufe zurück),
 (3) gegen die Trainingsevidenz plausibilisieren (welche SwSp-/Schwellenwatt liefen bei welchem RPE), (4) den Wert
 als **Modellwert** kennzeichnen und den Bestätigungstest + Zielwert (10min = FTP ÷ 0,90) in `fortschritt.md` schreiben.
 Rohwert und Modellwert immer beide dokumentieren. Nie als „gemessen" ausgeben.
@@ -425,7 +432,13 @@ Tarmac. Ergebnis aus einer Einheit:
 - **Protokoll (Stand 30.9.):** 20min Stufen 50/60/70/80% · 3min locker · 3min All-Out · **10min Pause** · 10min All-Out · 10min aus (~58min). Alle Wintertests identisch – Details `modules/ftp-test.md`.
 - **Nur noch eine Datei aufzeichnen (ab 29.11.2026):** DURA/XCadey. Der Offset ist bestätigt, die zweite Datei
   bringt nichts und verdoppelt die Load (29.11.: ATL 42,3 → 54,2 statt 45,7). Liegt doch eine zweite Datei vor:
-  in intervals.icu löschen oder von der Belastungsrechnung ausnehmen.
+  in intervals.icu löschen oder von der Belastungsrechnung ausnehmen (Häkchen „Exclude from fitness/Not on
+  fitness chart" in der Aktivität).
+  **Dass die beiden Dateien gleiche Watt zeigen, macht es nicht harmlos** (Stefans Einwand 29.11.): intervals.icu
+  zählt die TSS **beider** Aktivitäten, 66 + 66 = 132. Betroffen sind CTL, ATL, TSB, ACWR, die Readiness-Muster
+  und die Rampenrechnung der Folgewoche – nicht die Wattwerte. Die Gleichheit der Dateien ist genau der Grund,
+  warum die zweite weg kann, nicht der Grund, warum sie bleiben darf. Beim nächsten Fall einmal klar sagen und
+  dann nicht nachfassen.
 - **🎯 Test-Pacing gehört in die Workout-Description (29.11.2026):** Beide Wintertests scheiterten am Pacing, nicht
   an der Form – KW40 die 10min nach 2:01 abgebrochen, KW48 die 3min nach 2:14 (Start 468–484W ≈ 160 % FTP) und
   die 10min zu konservativ (min 1–8 310–328W, letzte 2min 390W, HF erst ab min 7 auf LTHR). Ein All-Out ohne Zahl
@@ -503,7 +516,7 @@ intervals.icu → **COROS** (Pace 3, DURA). Regeln daraus:
   Description schreiben. **Nicht selbst entscheiden** – Ausstattungsfrage (Abschnitt 5).
 - **🔬 Nachtest KW49 erledigt – Stefan will nicht (29.11.2026):** Vorschlag war, nur die 10min am Sa 5.12. zu
   wiederholen. Stefan: nein, nächste Woche kein Test mehr; FTP als Modellwert setzen und im nächsten Test
-  bestätigen. Umgesetzt mit **305W**. Nicht wieder aufmachen – die Bestätigung läuft über KW01/27 bzw. KW05,
+  bestätigen. Umgesetzt mit **310W** (Coach-Vorschlag war 305W, Stefan wollte das obere Ende). Nicht wieder aufmachen – die Bestätigung läuft über KW01/27 bzw. KW05,
   siehe Urlaubs-Punkt oben.
 - **ERG + Korridor:** Hält die Rolle bei einem Wattbereich den Mittelwert oder rampt sie über das Intervall
   hoch? Stefan schaut bei der ersten ERG-Einheit aufs Display. Rampt sie → Indoor-Einheiten auf feste Zielwerte,

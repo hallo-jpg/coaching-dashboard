@@ -4,7 +4,7 @@
 
 ---
 
-## 29. November 2026 – FTP-Test KW48 ausgewertet · FTP 305W gesetzt
+## 29. November 2026 – FTP-Test KW48 ausgewertet · FTP 310W gesetzt
 
 **Ergebnis:** 10min **331W** (XCadey) × 0,90 = **298W** → **FTP bleibt 300W** (Δ 0,7 %, innerhalb der Messstreuung).
 Der geschätzte Baseline-Wert vom 1.10. (Stefans „333W wären drin gewesen") war damit richtig. Readiness 82 🟢,
@@ -34,31 +34,45 @@ die FTP gleich bleibt.
 den Wert nicht bestätigt, es war ein reines Pacing-Problem". Stattdessen FTP jetzt auf einen Modellwert setzen und
 im nächsten Test bestätigen; Zahl dem Coach überlassen („setze, was du für richtig hältst, 310 oder sowas").
 
-**→ FTP auf 305W gesetzt** (3,26 W/kg @ 93,6 kg, +1,7 % über Baseline). Nicht 310W, mit zwei Gründen: (a) die SwSp
-3×20 @ 275W in KW47 liefen bei RPE 7-8-8 und +11 bpm Drift – das passt zu ~90 % FTP und damit eher auf 300–310 als
-auf 315; (b) eine zu hohe FTP ist im VO2max-Block der teurere Fehler (4×4 bei 112 % wären mit 310W 347W statt 342W,
-abgebrochene Intervalle kosten mehr als ein 2 % zu leichter Reiz). 305W ist die Mitte des Erwartungsbereichs
-303–310W. **Zu bestätigen in KW01/27: 10min ≥ 339W.**
+**→ FTP auf 310W gesetzt** (3,31 W/kg @ 93,6 kg, +3,3 % über Baseline). Der Coach hatte **305W** vorgeschlagen
+(Mitte des Bereichs), Stefan hat 310 gewählt: „bisschen hoch, aber gerne auf 310, auch für die Motivation – das wird
+sich beim nächsten Test bestätigen." Übernommen. **Kontrollpunkt statt Nachtest:** die SwSp 3×20 @ 275W aus KW47
+liefen bei RPE 7-8-8 und +11 bpm Drift, mit FTP 310 sind das 88,7 % (unteres Ende Sweetspot), mit 305 wären es
+90,2 %; HIT_EB 4×4 bei 112 % heißt jetzt 347W statt 342W. Brechen die ersten Einheiten in Block 2 mit den neuen
+Zielwerten weg, wird ohne Test auf 305 korrigiert. **Bestätigung in KW01/27: 10min ≥ 344W.**
 
-**🎮 MyWhoosh-Gelände – Stefans Beobachtung in den Daten bestätigt:** Die freie Fahrt ist bei MyWhoosh nicht flach,
-die Rolle simuliert das Streckenprofil, er musste schalten, obwohl er konstante Watt treten wollte. Gesamt nur 53 Hm
-und max. ±1,1 %, aber im 10min-Versuch lief die erste Hälfte −5,2 m abwärts und die zweite +5,4 m aufwärts ≈
-**−20W / +20W Widerstand** bei 101,5 kg Systemgewicht und 38–40 km/h – genau die Richtung seiner Leistung
-(min 1–4 312W, min 6–10 350W). Bergab sinkt der Widerstand; wer nicht hochschaltet, tritt unbemerkt zu wenig.
-Das erklärt einen Teil der zahmen ersten Hälfte und macht die 331W noch klarer zu einer unteren Schranke.
-**Offen:** bietet MyWhoosh eine flache Strecke? → Frage an Stefan, vor KW01/27 klären (COACH_MEMORY 8).
+**❌ Korrektur am selben Tag – mein Trugschluss zum MyWhoosh-Gelände:** Ich hatte die Höhendaten
+(10min-Versuch: erste Hälfte −5,2 m, zweite +5,4 m) in „−20W / +20W Widerstand" umgerechnet und daraus gemacht,
+das Gelände sei eine **Teilursache** des Leistungsverlaufs (min 1–4 312W / min 6–10 350W). Stefan hat sofort
+widersprochen: „nur weil es hochgeht, trete ich ja die gleichen Watt." Er hat recht – **Widerstand ist nicht
+Leistung.** Die Watt misst der XCadey am Antrieb, und wer gleichmäßig treten will, schaltet eben. Die Korrelation
+zwischen Streckenprofil und Leistungsverlauf war genau das: eine Korrelation. Die zahme erste Hälfte war Stefans
+bewusste Entscheidung nach dem 3min-Abbruch, wie er sie von Anfang an beschrieben hatte. **Was bleibt:** die freie
+Fahrt bei MyWhoosh ist nicht flach, das kostet **Ruhe in der Ausführung** (dauernd schalten, Kadenz 93 → 107,
+Geschwindigkeit 36,7–45,7 km/h) und ist ein Grund, für Tests eine flache Strecke zu wählen – aber kein Messfehler
+und keine Erklärung des Ergebnisses. Korrigiert in `fortschritt.md` und `COACH_MEMORY.md`, dort zusätzlich als
+generelle Regel („aus Korrelation keine Ursache, Widerstandsgrößen nie in verlorene Watt umrechnen").
 
-**Zusätzlich geändert:** `athlete/profil.md` (FTP 305W, W/kg 3,26, alle 7 Rad-Zonen, Workout-Zielwatt SwSp 271 ·
-KA 278 · MIT 308 · HIT_EB 323–342 · HIT_IE 381; **LIT bleibt 180W** und ist jetzt ausdrücklich als empirischer Wert
-statt als 55-%-Rechnung dokumentiert) · `generate.py` → `get_zone_data()` (FTP + 7 Zonen) · `planung/periodisierung.md`
-(nur Ergebniszeile FTP #1b, kein Planinhalt) · `COACH_MEMORY.md` (**zwei neue Regeln:** MyWhoosh-Gelände bei Tests ·
-„ein durch Ausführungsfehler verdorbener Test wird gerechnet, nicht verworfen" – Rechenweg-Pflicht, Mitte statt
-oberes Ende, Plausibilisierung gegen Trainingsevidenz, Kennzeichnung als Modellwert).
+**🧮 Doppelzählung – Stefan behält die MyWhoosh-Datei, Einwand „die waren ja eh identisch":** Hier bleibe ich
+dabei, dass sie raus muss, aber aus einem anderen Grund als der Wattgleichheit. intervals.icu zählt die TSS
+**beider** Aktivitäten: 66 + 66 = 132 → ATL 54,2 statt 45,7. Betroffen sind CTL, ATL, TSB, ACWR, die
+Readiness-Muster und die Rampenrechnung für KW49 – nicht die Wattwerte. Dass die Dateien identisch sind, ist der
+Grund, warum die zweite **weg kann**, nicht der Grund, warum sie bleiben darf. Löschen ist nicht nötig: in der
+Aktivität das Häkchen „nicht im Fitness-Chart / exclude from fitness" setzen, dann bleibt die Datei erhalten und
+die Load zählt einfach. Angebot an Stefan, das per API zu erledigen.
 
-**Stefan muss selbst setzen:** FTP **305W** in **intervals.icu**, **COROS DURA** (outdoor) und **MyWhoosh** (indoor).
-Außerdem die MyWhoosh-Datei vom 29.11. löschen bzw. aus der Belastung nehmen (Doppelzählung, ATL 54,2 statt 45,7).
+**Geändert:** `athlete/profil.md` (FTP 310W, W/kg 3,31, alle 7 Rad-Zonen Z0 <161 / Z1 161–192 / Z2 193–217 /
+Z3 218–288 / Z4 289–319 / Z5 320–428 / Z6 429+, Zielwatt SwSp 276 · KA 282 · MIT 313 · HIT_EB 329–347 ·
+HIT_IE 388; **LIT bleibt 180W** als empirischer Wert, nicht als FTP-Prozentsatz) · `generate.py` →
+`get_zone_data()` · `CLAUDE.md` · `planung/periodisierung.md` (nur Ergebniszeile FTP #1b) ·
+`athlete/fortschritt.md` (FTP-Verlauf, historischer Vergleich, Testdetails, Power-PR, CP/W', nächster Test) ·
+`COACH_MEMORY.md` (FTP 310W · MyWhoosh-Regel korrigiert · Modellwert-Regel um „Stefan entscheidet die Zahl,
+Motivation zählt mit, dafür Kontrollpunkt" ergänzt · Doppelzählungs-Klarstellung).
 
-**Noch offen:** KW49 (Block 2 VO2max Woche 1) ist nicht geplant – kommt mit den neuen Zonen.
+**Stefan muss selbst setzen:** FTP **310W** in **intervals.icu**, **COROS DURA** (outdoor) und **MyWhoosh** (indoor).
+
+**Noch offen:** KW49 (Block 2 VO2max Woche 1) ist nicht geplant – kommt mit den neuen Zonen. Flache
+MyWhoosh-Strecke: Frage an Stefan offen.
 
 ---
 
