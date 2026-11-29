@@ -85,7 +85,11 @@ Warmfahr-Stufen XCadey 137/177/207/236W (HF 123/137/146/156).
 - **Offset Rolle ÷ XCadey = 1,00, Frage geschlossen:** 1min 1,005 · 2min 1,004 · 3min 0,994 · 5min 0,998 ·
   10min 0,998 · 20min 0,996 · Gesamt-Ø 214,0 vs. 213,3W. Nur unter 150W liest die Rolle ~5 % höher (145 vs. 137W),
   ab 180W ≤1,5 %. → Ab jetzt nur noch eine Datei (DURA/XCadey) aufzeichnen; die MyWhoosh-Datei vom 29.11. muss
-  aus der Belastungsrechnung raus (ATL 42,3 → 54,2 statt 45,7).
+  aus der Belastungsrechnung raus. **Erledigt (Stefan, 29.11.):** eine der beiden Dateien gelöscht, Werte wieder
+  korrekt – CTL 39,8 · ATL 45,4 · TSB −5,7 (vorher doppelt: ATL 54,2). Geblieben ist die **MyWhoosh/Rolle-Datei**,
+  die DURA-Datei ist weg. Bei einem Offset von 1,00 ohne Folgen (10min 330,9 vs. 331,2W), aber der 331W-Eintrag in
+  der Power-PR-Referenz stammt damit formal von der Rolle. **Für den nächsten Test die DURA-Datei behalten** –
+  XCadey ist die Referenz, auch outdoor.
 
 ---
 
@@ -96,7 +100,7 @@ Warmfahr-Stufen XCadey 137/177/207/236W (HF 123/137/146/156).
 | Dauer | Bestwert (W) | Datum | FTP-Proxy | Notiz |
 |---|---|---|---|---|
 | 3min | **441W** | 01.10.2026 | – (anaerob, kein FTP-Proxy) | Baseline KW40 · XCadey/Rolle |
-| 10min | **331W** | 29.11.2026 | 298W (nicht gesetzt) | Erster XCadey-10min-Wert · KW48-Test · **unterpaced** (letzte 2min 390W) → untere Schranke · FTP stattdessen auf 310W gesetzt (Modellwert), Zielwert KW01/27 ≥ 344W |
+| 10min | **331W** | 29.11.2026 | 298W (nicht gesetzt) | Erster 10min-Wert auf dem neuen Setup · KW48-Test (verbliebene Datei = Rolle; XCadey las 331,2 vs. 330,9W) · **unterpaced** (letzte 2min 390W) → untere Schranke · FTP stattdessen auf 310W gesetzt (Modellwert), Zielwert KW01/27 ≥ 344W |
 | 20min | – | – | – | noch kein echter 20min-Versuch (29.11. bestes 20min-Fenster 240W, enthält Pausen) |
 
 *Historisch (4iiii, nicht mit XCadey vergleichbar): 3min 461W / 10min 352W (04.04.2026) · 20min 341W (21.04.2025).*

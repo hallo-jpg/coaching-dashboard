@@ -53,13 +53,13 @@ Geschwindigkeit 36,7–45,7 km/h) und ist ein Grund, für Tests eine flache Stre
 und keine Erklärung des Ergebnisses. Korrigiert in `fortschritt.md` und `COACH_MEMORY.md`, dort zusätzlich als
 generelle Regel („aus Korrelation keine Ursache, Widerstandsgrößen nie in verlorene Watt umrechnen").
 
-**🧮 Doppelzählung – Stefan behält die MyWhoosh-Datei, Einwand „die waren ja eh identisch":** Hier bleibe ich
-dabei, dass sie raus muss, aber aus einem anderen Grund als der Wattgleichheit. intervals.icu zählt die TSS
-**beider** Aktivitäten: 66 + 66 = 132 → ATL 54,2 statt 45,7. Betroffen sind CTL, ATL, TSB, ACWR, die
-Readiness-Muster und die Rampenrechnung für KW49 – nicht die Wattwerte. Dass die Dateien identisch sind, ist der
-Grund, warum die zweite **weg kann**, nicht der Grund, warum sie bleiben darf. Löschen ist nicht nötig: in der
-Aktivität das Häkchen „nicht im Fitness-Chart / exclude from fitness" setzen, dann bleibt die Datei erhalten und
-die Load zählt einfach. Angebot an Stefan, das per API zu erledigen.
+**🧮 Doppelzählung – erledigt:** Zwischenstand war ATL 54,2 statt 45,7, weil intervals.icu die TSS **beider**
+Aktivitäten zählte (66 + 66 = 132) – betroffen waren CTL, ATL, TSB, ACWR, Readiness-Muster und die Rampenrechnung
+für KW49, nicht die Wattwerte. Stefan hatte eine der Dateien bereits gelöscht und darauf hingewiesen; nachgeprüft:
+nur noch eine Aktivität am 29.11., **CTL 39,8 · ATL 45,4 · TSB −5,7**. Passt. Geblieben ist die
+**MyWhoosh/Rolle-Datei**, die DURA-Datei ist weg – bei Offset 1,00 ohne Folgen (10min 330,9 vs. 331,2W), für den
+nächsten Test aber die DURA-Datei behalten, XCadey ist die Referenz. KW48 endet damit bei **CTL 39,8** – Basis für
+die KW49-Rampe.
 
 **Geändert:** `athlete/profil.md` (FTP 310W, W/kg 3,31, alle 7 Rad-Zonen Z0 <161 / Z1 161–192 / Z2 193–217 /
 Z3 218–288 / Z4 289–319 / Z5 320–428 / Z6 429+, Zielwatt SwSp 276 · KA 282 · MIT 313 · HIT_EB 329–347 ·
