@@ -70,6 +70,15 @@ Warmfahr-Stufen XCadey 137/177/207/236W (HF 123/137/146/156).
   Sweetspot-Bands; mit 305 wären es 90,2 %. Und HIT_EB 4×4 bei 112 % bedeutet 347W statt 342W. Wenn die ersten
   Einheiten in Block 2 mit den neuen Zielwerten reihenweise schwer werden oder Intervalle abbrechen, ist 310 zu
   hoch gegriffen und wird auf 305 korrigiert – nicht erst im Test.
+- **✅ Vierter Rechenweg, nachgereicht (29.11., aus den intervals.icu-Einstellungen):** intervals.icu schätzt aus
+  Stefans Power-Kurve **eW' = 24.900 J**. In dieselbe Formel mit dem sauberen KW40-3min eingesetzt:
+  P10 = 441 − 24.900 × 0,00389 = **344,2W** ⇒ FTP **309,8W**. Trifft die 310W praktisch exakt und liegt damit
+  über dem Coach-Vorschlag von 305W – Stefans Wahl des oberen Endes war die bessere. *Einschränkung: eW' kommt aus
+  derselben Power-Kurve, ist also nicht völlig unabhängig; der 3min-Wert stammt aber aus KW40.*
+- **ℹ️ eFTP 295W in intervals.icu – kein Widerspruch:** Die eFTP ist eine Schätzung aus der tatsächlich gefahrenen
+  Power-Kurve, und die enthält bisher keinen sauber gepacten 10min-Wert (331W unterpaced ⇒ 10min-Äquivalent einer
+  eFTP von 295 wären 328W). Sie zieht erst nach, wenn ein echter All-Out in der Kurve steht – spätestens im Test
+  KW01/27. **Nicht als Gegenbeweis zur gesetzten FTP 310W lesen** und nicht ungefragt darauf zurückstellen.
 - **🎮 MyWhoosh-Gelände (Stefans Beobachtung) – Handhabung, nicht Messfehler:** Die freie Fahrt ist bei MyWhoosh
   nicht flach, die Rolle simuliert das Streckenprofil, und Stefan musste schalten, obwohl er konstante Watt treten
   wollte. Belegt: 53 Hm über die Einheit, max. ±1,1 % Steigung, im 10min-Versuch erste Hälfte −5,2 m / zweite
