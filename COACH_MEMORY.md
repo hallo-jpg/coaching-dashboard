@@ -133,19 +133,25 @@ Zweck – keine Füllkilometer. (5) 2×/Woche Kraft A/B (enthält die Läufer-Ü
 Nie wieder mit „Spitzenkraft ist langsam niedriger" argumentieren – das ist die widerlegte Fassung.
 
 ### 💪 Kraft: Oberkörper-Aufbau ist ein eigenes Ziel (Stefan, 28.9.2026)
-Stefans ursprünglicher Gedanke beim Krafttraining war **Oberkörper** („optisch, und ich fühle mich besser mit
-mehr Muskelmasse am OK") – nicht nur Beine + Core. Die „Lauf-Athletik 2×15min" vom 21.9. hatte das verdrängt.
-**Jetzt:** 2×/Woche **Kraft A (Drücken) + B (Ziehen)**, je ~30–35min, Sätze 1–2 Wdh vor dem Versagen (so wirkt
-auch leichtes Gewicht), ~10 harte Sätze pro Muskelgruppe/Woche, Läufer-Beinübungen am Ende jeder Einheit.
-Equipment: 2 KH bis 10 kg, Bänder, Outdoor-Klimmzugstange in der Nähe. Nebenziel: erster Klimmzug bis KW09/27.
-**Anwenden:** A/B aktiv einplanen (flexibel, kein Kern), Übungen nur aus `athlete/profil.md` → Krafttraining.
+Stefans eigener Gedanke beim Krafttraining war **Oberkörper** („optisch, und ich fühle mich besser mit
+mehr Muskelmasse am OK") – das bleibt sein Ziel und wird nicht wegrationalisiert.
+**Jetzt (Hybrid, Stefan 29.11.2026): 1× Kraft L (Lauf-Athletik, ~25–30min) + 1× Kraft O (Oberkörper,
+~30–35min).** Vorher 2× A/B, das ist an der Lust gescheitert (KW47 1/2, KW48 1/2). Sätze 1–2 Wdh vor dem
+Versagen, ~6–8 harte Sätze pro Muskelgruppe/Woche am Oberkörper – ehrlich benennen: Erhalt plus langsamer
+Aufbau, in der Praxis kein Verlust, weil die zweite Einheit ohnehin ausfiel.
+**Equipment: 2 KH bis 10 kg + Bänder, sonst nichts. KEINE Klimmzugstange** – die Outdoor-Stange fällt im
+Winter aus (Stefan, 29.11.: „da werde ich nicht draußen trainieren"), er macht Band-Latzug. **Klimmzug-Nebenziel
+und Klimmzug-Check in Entlastungswochen sind gestrichen** („war nicht wirklich mein Ziel") – nicht wieder
+vorschlagen. Jede Übung muss ohne Stange und drinnen gehen.
+**Anwenden:** L und O aktiv einplanen (flexibel, kein Kern), Übungen nur aus `athlete/profil.md` →
+Krafttraining. **Kraft O hat keine Beine** → darf an den Vortag einer Lauf-Qualität. **Kraft L hat Beine** →
+nicht am Vortag einer Qualität, ab KW51 mit Plyometrie auf frische Beine legen.
 **Kraft nicht an Lauftage hängen (1.11.2026):** Kraft B fiel in KW42 und KW44 beide Male aus, weil sie an einem Easy-Lauf hing – nach einem Lauf am Nachmittag ist Stefan hungrig und müde und isst erst. An einer lockeren Rolleneinheit passiert das nicht (Kraft A nach LIT 1h: erledigt). Kraft deshalb an Radtage legen, A und B ≥48h auseinander, und am Vortag einer Qualitätseinheit ohne Beinübungen.
 **Nicht nach langen Einheiten (Stefan, 16.11.2026):** nach 3h LIT keine Kraft mehr („mache ich nicht"). Dann lieber an einen kurzen Lauftag (Mi nach Easy 30min ist für Stefan ok) oder So.
 Zustellung: als `WeightTraining`-Einheit mit Übungsliste als **Text** in intervals.icu – Stefan liest dort nach.
-**Kraft B immer mit Zuhause-Variante im Text (4.11.2026):** Stefan trainiert oft zuhause ohne Stange und liest nur den intervals.icu-Text – jede Stangen-Übung bekommt dort direkt ihren Ersatz (1a → Band-Latzug kniend / KH-Pullover · 2a → vorgebeugtes KH-Rudern).
+**Alles ist Zuhause-Training (29.11.2026):** Seit dem Hybrid gibt es keine Stangen-Übungen mehr im Programm – früher stand jeweils eine Ersatzvariante daneben, jetzt ist die Zuhause-Variante *die* Übung. Stefan liest nur den intervals.icu-Text; die Liste dort muss vollständig sein und ohne Verweise auf die Stange auskommen.
 Keine COROS-Kraft-Workouts vorschlagen (28.9.2026: „nicht so wichtig").
-**🔄 Offen – Kraft-Format überdenken (Stefan, 26.11.2026):** Kraft-Lust ist gesunken (KW47 1/2, KW48 Kraft A ausgelassen: „macht gerade keinen Spaß"). Stefan kann sich vorstellen, eher Richtung **Lauf-Athletik** zu gehen, statt Oberkörper A/B. Noch nicht entschieden, Stefan will das separat besprechen. **Anwenden:** Bei der Planung von KW49 ff. ansprechen, bis dahin nichts eigenmächtig umbauen.
-Ehrlich bleiben: FTP und 10-km-Zeit bewegt das kaum – es ist Stefans eigenes Ziel und wird so behandelt.
+**✅ Entschieden 29.11.2026 – Hybrid** (s. oben). Ehrlich bleiben: **Kraft O** bewegt FTP und 10-km-Zeit kaum, das ist in Ordnung, es ist Stefans eigenes Ziel. **Kraft L** zahlt dagegen ein – als Prävention, die den Weg auf 28–32 km/Woche trägt, und ab KW51 über die Sehnensteifigkeit auf die Laufökonomie.
 
 ### Stefan läuft ohne Auto-Lap – Rennpläne nicht auf km-Piepser bauen
 Ohne Lap-Druck ist Rundenzeit = Gesamtzeit. Die Uhr misst auf Kursen typisch 1–2 % zu lang.
@@ -221,6 +227,19 @@ Rad-VO2max ≈ 48–50 ml/kg/min · Renn-VO2 beim 10km ≈ 31–35 → er lief m
 Ursachen in dieser Reihenfolge: **1. Lauf-Volumen/Durability · 2. Körpergewicht · 3. Ökonomie/Kadenz (3–6%)**.
 **Anwenden:** Nie bestätigen, dass Ökonomie „das Problem" ist, nie als Talentfrage rahmen. Mit der Volumenzahl
 antworten. Zielkorridor bei 25–40 km/Woche über 6–12 Monate: 5:45–6:05/km (57:30–61:00).
+
+### 🏃 Laufökonomie: Stefans Verdacht ernst nehmen, aber den richtigen Hebel nennen (29.11.2026)
+Stefan hält die Laufökonomie für „den maßgeblichen Bremsfaktor". Das pauschal zu verneinen ist falsch – seine
+eigene Referenz sagt dasselbe (Jones & Carter, `coaching_science.md` 11.2: nicht VO2max, sondern Running
+Economy limitiert Radfahrer beim Laufeinstieg). Der Unterschied liegt im **Hebel**, nicht in der Diagnose.
+**Anwenden – diese Größenordnungen nennen, nicht pauschal „es ist das Volumen":**
+Lauf-Volumen 18 → 28–32 km/Woche ≈ **−4,5 bis −7,5 min** auf 10 km (6:31 → 5:45–6:05) · Gewicht 93,6 → 90 kg
+≈ −1 bis −1,5 min · Kraft/Plyometrie auf die Ökonomie ≈ 1–2 min *zusätzlich* · **Kadenz 140 → 173 ist schon
+eingelöst, aber in keinem Ergebnis gemessen** – die 1:05:08 lief er mit 154 spm, der 5-km-Test KW01 zeigt den
+Gewinn zum ersten Mal. Dieses Argument zieht bei ihm, weil es seine Arbeit anerkennt statt sie zu relativieren.
+Zusatz: Die Studien „Krafttraining verbessert die Laufökonomie" stammen fast alle von Läufern mit 40–80 km/Woche,
+bei denen das Volumen ausgereizt ist – auf Stefan bei 18 km/Woche nur eingeschränkt übertragbar.
+Gewicht nur hier, in einer Limiter-Analyse, mit Größenordnung erwähnen – ein Hinweis pro Anlass, kein Nachfassen.
 
 ### Realitätscheck statt Zuspruch
 Nach ernüchternden Einheiten (Auslöser meist hohe absolute HF bei moderater Leistung) will Stefan einen
@@ -329,7 +348,7 @@ nie die Quelle. Keine Prognose ohne Rechenweg in einen Plan schreiben.
 | Radcomputer | **COROS DURA** (kein Wahoo, der ELEMNT ROAM ist weg – **nie wieder vorschlagen**) |
 | Rad indoor | **Canyon Aeroad ohne Powermeter und ohne Schaltung** auf **Tacx Flux S** → immer ERG |
 | Indoor-App | **MyWhoosh** (seit 17.10.2026 – die Tacx-App ist zu oft abgebrochen, Stefan 18.10.) · Tacx-App nicht mehr vorschlagen · max. 4h am Stück · kein Laufband · ⚠️ **freie Fahrt ist dort nicht flach** (s. unten) |
-| Kraft | 2 Kurzhanteln bis 10 kg · Widerstandsbänder · Outdoor-Klimmzugstange in der Nähe · kein Kraftraum |
+| Kraft | 2 Kurzhanteln bis 10 kg · Widerstandsbänder (lang + Mini) · kein Kraftraum · **keine Klimmzugstange** (Outdoor-Stange im Winter raus, 29.11.2026) – alles zuhause |
 
 ### Indoor: ERG ist kein Einschränkungsgrund
 Stefan fährt seit Jahren alle strukturierten Formate in ERG, **30/30er inklusive**. Keine Sonderregeln für

@@ -4,6 +4,40 @@
 
 ---
 
+## 29. November 2026 – Kraft-Format: Hybrid entschieden, Klimmzug gestrichen
+
+**Entscheidung Stefan:** **Hybrid** – 1× **Kraft L (Lauf-Athletik)** + 1× **Kraft O (Oberkörper)** statt 2× A/B.
+Oberkörper bleibt ausdrücklich gewollt („will da schon auch nach wie vor Oberkörper trainieren").
+**Klimmzug-Nebenziel gestrichen:** Stefan hat keine eigene Stange, die Outdoor-Stange fällt im Winter aus
+(„da werde ich nicht draußen trainieren"), er macht ohnehin Band-Latzug – „war nicht wirklich mein Ziel".
+→ **Ab sofort ist jede Kraftübung eine Zuhause-Übung ohne Stange.** Der Klimmzug-Check in Entlastungswochen
+entfällt ebenfalls.
+
+**Auslöser war Stefans These:** „Laufökonomie ist der maßgebliche Bremsfaktor." Nicht pauschal verneint –
+seine eigene Referenz (Jones & Carter, `coaching_science.md` 11.2) sagt dasselbe. Unterschied ist der Hebel,
+und dazu die Größenordnungen auf 10 km: **Volumen 18 → 28–32 km/Woche ≈ −4,5 bis −7,5 min** · Gewicht
+93,6 → 90 kg ≈ −1 bis −1,5 min · Kraft/Plyometrie ≈ 1–2 min zusätzlich · **Kadenz 140 → 173 bereits eingelöst,
+aber noch nie gemessen** (die 1:05:08 lief er mit 154 spm – der 5-km-Test KW01 zeigt den Gewinn zum ersten Mal).
+Ergänzt: Die Kraft-Ökonomie-Studien stammen fast alle von Läufern mit 40–80 km/Woche – auf Stefan bei 18 km
+nur eingeschränkt übertragbar. Als Regel in `COACH_MEMORY.md` 4 abgelegt.
+
+**Umgesetzt ab KW49** (nicht erst KW50): Do 3.12. **Kraft O** (ohne Beine → passt vor die Lauf-Qualität am Fr),
+So 6.12. **Kraft L** (mit Beinen → ans Wochenende). Events 162008751/162008853 gelöscht, neu 162013183 (O) und
+162013189 (L).
+**Kraft L:** einbeiniges Wadenheben gestreckt · einbeinige RDL · Wadenheben gebeugtes Knie · Hip Thrust ·
+Copenhagen Plank · Monster Walks. **Plyometrie erst ab KW51** (Pogo/Ankle Hops, Skippings, 5–8min vor dem
+Kräftigungsteil auf frischen Beinen) – Sprünge belasten dieselben Strukturen wie die Laufkilometer, und mit
+der Wadengeschichte 8/2026 wird nicht beides gleichzeitig hochgefahren.
+**Kraft O:** Liegestütze · Band-Latzug kniend · KH-Schulterdrücken · vorgebeugtes KH-Rudern · Pike-Liegestütze ·
+Band Pull-Apart · Curl · Trizeps überkopf. ~6–8 harte Sätze pro Muskelgruppe/Woche statt ~10 – ehrlich: Erhalt
+plus langsamer Aufbau, praktisch kein Verlust, weil die zweite Einheit ohnehin ausfiel.
+
+**Geändert:** `athlete/profil.md` (Kraftabschnitt komplett neu) · `planung/langfristplan.md` ·
+`planung/periodisierung.md` · `CLAUDE.md` · `planung/kw49.md` · `COACH_MEMORY.md` (Kraft-Eintrag ersetzt,
+offener Punkt geschlossen, Geräte-Tabelle, neue Regel zur Laufökonomie).
+
+---
+
 ## 29. November 2026 – KW48 Retro 🟢 + KW49 geplant (Block 2 VO2max Woche 1)
 
 **KW48 Retro:** 🟢 Kern 3/3 · Lauf 8,1 km (Grenze 12,7, Mo-Lauf ersatzlos entfallen) · längster 4,3 km ·

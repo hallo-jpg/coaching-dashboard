@@ -249,17 +249,19 @@ Unabhängig von konkreten Rennterminen. Rennen werden in dieses Rahmenwerk einge
 
 ## Kraft & Athletik – Ganzjahres-Strategie
 
-**Equipment:** 2 Kurzhanteln bis 10 kg · Widerstandsbänder · Outdoor-Klimmzugstange in der Nähe. Kein Kraftraum.
-**Ziel (Stefan, 28.9.2026):** Oberkörper-Aufbau (Optik, Wohlbefinden) – ein eigenes Ziel neben FTP und 10 km.
+**Equipment:** 2 Kurzhanteln bis 10 kg · Widerstandsbänder. Kein Kraftraum, **keine Klimmzugstange** (die Outdoor-Stange fällt im Winter aus – Stefan, 29.11.2026).
+**Ziele:** Lauf-Athletik als Träger des Laufvolumens (seit 29.11.2026) · Oberkörper-Aufbau (Optik, Wohlbefinden) – Stefans eigenes Ziel neben FTP und 10 km.
 
 | Baustein | Umfang | Inhalt |
 |---|---|---|
-| **Kraft A / B** | **2× pro Woche, je ~30–35min** | A = Drücken, B = Ziehen (Klimmzug-Projekt) · Sätze 1–2 Wdh vor dem Versagen · Läufer-Beinübungen am Ende jeder Einheit |
+| **Kraft L / O** | **2× pro Woche** (L ~25–30min, O ~30–35min) | L = Lauf-Athletik (Wade, Hamstring-Exzentrik, Hüfte; Plyometrie ab KW51) · O = Oberkörper gemischt Drücken/Ziehen, alles zuhause · Sätze 1–2 Wdh vor dem Versagen |
 | **KA auf der Rolle** | im Rad-Plan enthalten | 91% FTP bei 55 rpm — der eigentliche Kraftreiz fürs Rad |
 
 Übungen, Progression und Reise-Variante: `athlete/profil.md` → Krafttraining. Oberkörper-Training stört die
 Ausdauer praktisch nicht (Rad als Hauptsport = minimale Interferenz). Für FTP und 10-km-Zeit bringt es wenig –
-das ist in Ordnung, es dient Stefans eigenem Ziel.
+das ist in Ordnung, es dient Stefans eigenem Ziel. **Kraft L dagegen zahlt direkt ein:** sie ist die
+Verletzungsprävention, die den Weg von 18 auf 28–32 km/Woche überhaupt trägt, und über die Sehnensteifigkeit
+(Plyometrie) der einzige Kraft-Hebel auf die Laufökonomie.
 
 **Jahreszyklus:** Im Winter (Rolle, weniger Draußen-Zeit) ist die beste Aufbauphase. Im Frühjahr/Sommer mit
 Radvolumen auf Erhalt (1–2×/Woche, weniger Sätze) herunterfahren.

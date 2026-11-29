@@ -171,57 +171,68 @@ spürbar schwerer als erwartet, ist 310 zu hoch gegriffen; der Test KW01/27 ents
 
 ## Krafttraining
 
-*Neu aufgesetzt 28.9.2026 (Stefan): Oberkörper ist ein eigenes Ziel, nicht Beiwerk.*
+*Hybrid-Modell seit 29.11.2026 (Stefan): 1× Lauf-Athletik + 1× Oberkörper. Vorher 2× Oberkörper A/B – das ist
+an der Lust gescheitert (KW47 1/2, KW48 1/2). Oberkörper bleibt Stefans eigenes Ziel, bekommt aber nur noch
+eine Einheit; die zweite arbeitet auf das Laufvolumen.*
 
-**Equipment:** 2 Kurzhanteln bis 10 kg · Widerstandsbänder · Eigengewicht · Outdoor-Klimmzugstange ein paar
-hundert Meter von zuhause. Kein Kraftraum.
+**Equipment:** 2 Kurzhanteln bis 10 kg · Widerstandsbänder (langes Loop-Band + Mini-Band) · Eigengewicht.
+Kein Kraftraum. **Keine Klimmzugstange** – die Outdoor-Stange fällt im Winter aus (Stefan, 29.11.2026:
+„da werde ich nicht draußen trainieren"), **alle Übungen sind Zuhause-Übungen**. Das Klimmzug-Nebenziel ist
+gestrichen („war nicht wirklich mein Ziel").
 
-**Ziel:** sichtbar mehr Muskelmasse am Oberkörper, sich besser fühlen → **Hypertrophie Oberkörper**. Beine:
-Läufer-Standard (Soleus, Hüfte, einbeinig), kein Aufbauziel. Der Rad-Kraftreiz bleibt **KA auf der Rolle
-(91% FTP @ 55rpm)**. Nebenziel: **erster sauberer Klimmzug bis KW09/27**.
+**Ziele:** (1) **Lauf-Athletik** – Wade, Hamstring-Exzentrik, Hüftstabilität, später Sehnensteifigkeit.
+Trägt das wachsende Laufvolumen und zahlt über die Steifigkeit auf die Laufökonomie ein. (2) **Hypertrophie
+Oberkörper** – Stefans eigenes Ziel (28.9.2026), mit einer Einheit pro Woche langsamer, aber nicht weg.
+Der Rad-Kraftreiz bleibt **KA auf der Rolle (91% FTP @ 55rpm)**.
 
-### Kraft A + B – 2×/Woche, je ~30–35min
+### Kraft L + O – 2×/Woche
 
 - **Intensität:** jeder Satz bis **1–2 Wiederholungen vor dem Versagen**, 8–25 Wdh. Mit leichten Gewichten
   wächst Muskel genauso, solange die Sätze nah ans Versagen gehen – deshalb sind 10 kg kein Hindernis.
-- **Volumen:** ~10 harte Sätze pro Muskelgruppe und Woche am Oberkörper (A + B zusammen).
+- **Volumen Oberkörper:** ~6–8 harte Sätze pro Muskelgruppe und Woche (vorher ~10 auf zwei Einheiten).
+  Ehrlich: das ist Erhalt plus langsamer Aufbau. In der Praxis kein Verlust, weil die zweite Einheit
+  ohnehin regelmäßig ausfiel.
 - **Ablauf:** Übungen als Paare (a/b im Wechsel), 60–90s Pause pro Paar.
-- **Einstieg KW40–41:** 3 Wdh Reserve statt 1–2 (kein Muskelkater vor dem FTP-Test und auf Reisen).
 
-| Kraft A – Drücken | Sätze × Wdh |
+| Kraft L – Lauf-Athletik (~25–30min) | Sätze × Wdh |
 |---|---|
-| 1a Liegestütze | 3 × bis 1–2 vor Versagen |
-| 1b Einarmiges KH-Rudern | 3 × 12–20 je Seite, 1s Halt oben |
+| 1a Wadenheben gestreckt, einbeinig, KH in der Hand | 3 × 12–15 je Seite, 3s runter |
+| 1b Einbeinige RDL mit KH | 3 × 10 je Seite |
+| 2a Wadenheben gebeugtes Knie (sitzend, KH auf den Knien) | 3 × 15–20, 3s runter |
+| 2b Hip Thrust mit KH auf der Hüfte | 3 × 12–15 |
+| 3a Copenhagen Plank | 2 × 20–30s je Seite |
+| 3b Monster Walks mit Mini-Band | 2 × 15 Schritte je Richtung |
+
+**Plyometrie ab KW51** (nicht früher – Wadengeschichte 8/2026, und Sprünge belasten dieselben Strukturen wie
+die Laufkilometer): 5–8min **vor** dem Kräftigungsteil, auf frischen Beinen. Pogo Hops 3 × 20 · Ankle Hops
+3 × 20 · Skippings 3 × 20 m. Steigerung erst, wenn das Laufvolumen eine Woche flach bleibt – nie beides
+gleichzeitig hochfahren.
+
+| Kraft O – Oberkörper (~30–35min, alles zuhause) | Sätze × Wdh |
+|---|---|
+| 1a Liegestütze (Füße erhöht = schwerer) | 3 × bis 1–2 vor Versagen |
+| 1b Band-Latzug kniend (Band oben an der Tür) | 3 × 12–20 |
 | 2a KH-Schulterdrücken | 3 × 10–20 |
-| 2b KH-Bizepscurl | 2 × 12–20 |
-| 3a Seitheben KH | 2 × 15–25 |
-| 3b Wadenheben gebeugtes Knie (sitzend, KH auf den Knien) | 2 × 15–20, 3s runter |
-| 4 Einbeinige RDL mit KH | 2 × 10 je Seite |
-
-| Kraft B – Ziehen (gern an der Klimmzugstange) | Sätze × Wdh |
-|---|---|
-| 1a Negativ-Klimmzüge (hochspringen, 5s ablassen) | 3 × 3–5 |
-| 1b Enge Liegestütze (Trizeps) | 3 × bis 1–2 vor Versagen |
-| 2a Australische Klimmzüge / tiefes Rudern an der Stange | 3 × 8–20 |
-| 2b Pike-Liegestütze (Schulter) | 2 × bis 1–2 vor Versagen |
-| 3a Band Pull-Apart oder Face Pull | 3 × 15–25 |
-| 3b Trizeps überkopf mit KH | 2 × 12–20 |
-| 4 Bulgarian Split Squat mit KH · Copenhagen Plank | 2 × 10 je Seite · 2 × 20–30s je Seite |
-
-**Zuhause ohne Stange:** 1a → Band-Latzug kniend (Band oben an der Tür) · 2a → vorgebeugtes Rudern mit beiden KH.
+| 2b Vorgebeugtes Rudern mit beiden KH | 3 × 12–20 |
+| 3a Pike-Liegestütze (Schulter) | 2 × bis 1–2 vor Versagen |
+| 3b Band Pull-Apart oder Face Pull | 3 × 15–25 |
+| 4a KH-Bizepscurl | 2 × 12–20 |
+| 4b Trizeps überkopf mit KH | 2 × 12–20 |
 
 **Reise-Variante (nur Bänder, z. B. London):** Liegestütze (Füße aufs Bett) · Band-Rudern (Tür/Bettpfosten) ·
 Band-Schulterdrücken (aufs Band stellen) · Band Pull-Apart · Band-Curls · Pike-Liegestütze · einbeiniges
-Wadenheben mit gebeugtem Knie an der Wand · Bulgarian Split Squat am Bett. Mitnehmen: ein langes Loop-Band
+Wadenheben mit gebeugtem Knie an der Wand · einbeinige RDL ohne Gewicht. Mitnehmen: ein langes Loop-Band
 (mittel–schwer) + ein Mini-Band.
 
 **Progression (in dieser Reihenfolge):** Wdh bis zur Obergrenze → langsamer ablassen (3s) → Pause in der
 Dehnposition / 1½-Wiederholungen → schwerere Variante (Liegestütz Füße erhöht, Rucksack) → Band zusätzlich
 zur Hantel. Geht Rudern/Drücken mit 10 kg über 25 Wdh: verstellbare Kurzhanteln bis ~20–25 kg wären die
-sinnvollste Anschaffung (Vorschlag, keine Pflicht). **Klimmzug-Check:** ein Versuch in jeder Entlastungswoche.
+sinnvollste Anschaffung (Vorschlag, keine Pflicht).
 
-**Planung:** A und B mit ≥ 48h Abstand, an einen Easy-Lauf oder eine lockere Radeinheit anhängen oder als eigene
-kurze Einheit. Ruhetag bleibt frei. Vortag von FTP-Test oder Qualität: Beinübungen weglassen. Kraft ist
+**Planung:** L und O mit ≥ 48h Abstand. **Kraft O ist die Einheit ohne Beine** → sie passt auch an den Vortag
+einer Lauf-Qualität. **Kraft L hat Beinübungen** → nicht am Vortag einer Qualitätseinheit, und ab KW51 (mit
+Plyometrie) auf einen Tag mit frischen Beinen. An eine lockere Radeinheit anhängen oder als eigene
+kurze Einheit. Ruhetag bleibt frei. Kraft ist
 **flexibel, kein Kern** – die Retro zählt sie aber (x/2). Tapering: Beinübungen ab T-10 weg, Oberkörper bis T-3.
 
 ## Geräte & Plattformen

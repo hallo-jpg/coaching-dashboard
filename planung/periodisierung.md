@@ -112,7 +112,7 @@ Von 6,5 auf 30 km/Woche ist eine Vervierfachung. Sie hält nur mit harten Obergr
 | | |
 |---|---|
 | **Events** | 🏔️ **Hauptevent 2027: L'Étape du Tour, So 11.7.2027** (angemeldet, 23.10.2026) · Ötztaler 2027 nur Verlosung · Winter bleibt ohne Zielrennen, Lauf-Benchmarks als eigene Zeitläufe · Details `athlete/profil.md` → Event-Kalender |
-| **Kraft** | 2 KH bis 10 kg, Bänder, Klimmzugstange draußen · **2× Kraft A/B, Ziel Oberkörper-Aufbau** (Stefan, 28.9.) |
+| **Kraft** | 2 KH bis 10 kg, Bänder, alles zuhause · **1× Kraft L (Lauf-Athletik) + 1× Kraft O (Oberkörper)** – Hybrid seit 29.11.2026 |
 | **Schuhe** | zwei Paar im Wechsel, je ~200 km · reichlich Reserve (bei 94 kg ~500–700 km pro Paar) |
 | **Indoor** | Canyon **ohne Schaltung → ERG**. **Nur noch Tacx-App** (seit 1.10.2026). Strukturierte Intervalle inkl. 30/30 laufen dort seit Jahren — keine Sonderregeln bei den Workout-Formaten. **Max. 4h am Stück.** |
 | **Workout-Zustellung** | Planung läuft über **intervals.icu** → synct automatisch zu **Garmin Connect** und **COROS**. Damit landen Einheiten auf **COROS Pace 3** (Lauf) und **COROS DURA** (Rad). Über Garmin Connect kommen sie auch in der **Tacx-App** an (verifiziert 21.9.) |
