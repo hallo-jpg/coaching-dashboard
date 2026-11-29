@@ -385,9 +385,11 @@ des Tages (Stefan, 16.11.). Umgesetzt KW47 Sa LIT 3h.
 ### Zwei Radleistungsquellen – nie gegeneinander rechnen
 Outdoor = Tarmac + XCadey · Indoor = Aeroad auf Tacx (Rollenleistung). Realistisch 5–15% Versatz
 (Antriebsstrang, Rollen-Toleranz ±3%, Sitzposition). Fortschritt immer Quelle gegen sich selbst.
-**FTP 300W seit 1.10.2026** (Baseline am XCadey, 10min-Wert auf Stefans Einschätzung – Ausnahme). **Offset
-Tacx ÷ XCadey ≈ 1,0** (LIT +3–5 %, Schwelle ±1 %, warm eher −1 %) → Indoor-Zielwatt = XCadey-Zielwatt, keine
-Umrechnung, keine Doppelkorridore. Nie ganz ohne Wattvorgabe planen.
+**FTP 300W, am 29.11.2026 bestätigt** (Test KW48: 10min 331W × 0,90 = 298W). **Offset Rolle ÷ XCadey = 1,00 –
+Frage geschlossen (29.11.2026):** über 1/2/3/5/10/20min und über alle Segmente desselben Tests liegen die beiden
+Dateien innerhalb ±0,6 % (Gesamt-Ø 214,0 vs. 213,3W). Nur unter 150W liest die Rolle ~5 % höher, ab 180W ≤1,5 %.
+→ Indoor-Zielwatt = XCadey-Zielwatt, keine Umrechnung, keine Doppelkorridore, **keine Parallelaufzeichnung mehr
+bei Tests** (eine Datei = keine Doppelzählung). Nie ganz ohne Wattvorgabe planen.
 
 ### 🔬 FTP-Test-Setup (entschieden, Stefan 24.9.2026)
 **Tarmac mit XCadey auf den Flux.** Aufzeichnung parallel: **XCadey → COROS DURA** (maßgeblich) und
@@ -397,7 +399,16 @@ Tarmac. Ergebnis aus einer Einheit:
 - **Offset-Faktor = Tacx ÷ XCadey** – aus den All-Outs und zusätzlich aus den Stufen des progressiven
   Warmfahrens (zeigt, ob der Versatz mit der Intensität schwankt). Gilt dann für die Aeroad-Einheiten.
 - **Protokoll (Stand 30.9.):** 20min Stufen 50/60/70/80% · 3min locker · 3min All-Out · **10min Pause** · 10min All-Out · 10min aus (~58min). Alle Wintertests identisch – Details `modules/ftp-test.md`.
-- **Doppelzählung vermeiden:** Tacx-Datei in intervals.icu löschen oder von der Belastung ausnehmen.
+- **Nur noch eine Datei aufzeichnen (ab 29.11.2026):** DURA/XCadey. Der Offset ist bestätigt, die zweite Datei
+  bringt nichts und verdoppelt die Load (29.11.: ATL 42,3 → 54,2 statt 45,7). Liegt doch eine zweite Datei vor:
+  in intervals.icu löschen oder von der Belastungsrechnung ausnehmen.
+- **🎯 Test-Pacing gehört in die Workout-Description (29.11.2026):** Beide Wintertests scheiterten am Pacing, nicht
+  an der Form – KW40 die 10min nach 2:01 abgebrochen, KW48 die 3min nach 2:14 (Start 468–484W ≈ 160 % FTP) und
+  die 10min zu konservativ (min 1–8 310–328W, letzte 2min 390W, HF erst ab min 7 auf LTHR). Ein All-Out ohne Zahl
+  im Kopf wird bei Stefan entweder überpaced oder verschenkt. **Anwenden:** In Zeile 1 der Description absolute
+  Startwatt + Checkpoint nennen (3min: „Start 440W, 1. Minute nicht über 450" · 10min: „min 1–2 X W, min 3–7
+  X+5W, ab min 8 alles – HF ab min 4 bei 180+"), die Zielwerte aus dem letzten Test rechnen und im Output nennen.
+  Nie nur „All-Out" in die Description schreiben.
 - Danach neue FTP setzen in **intervals.icu, COROS DURA (outdoor) und MyWhoosh (indoor)** – Stefan macht das selbst (KW40: 300W überall gesetzt, 1.10.2026).
 
 ### Workout-Zustellung (verifiziert 21.9.2026 – Indoor-Teil seit 18.10. offen)
@@ -462,6 +473,11 @@ intervals.icu → **COROS** (Pace 3, DURA). Regeln daraus:
   Vorschlag offen: FTP #2 auf das Ende der Entlastung KW05 (So 7.2.), 5 km ebenfalls KW05 (Sa 6.2.) oder in KW01 lassen.
   Stefan: „vermerken, bei der konkreten Planung weiterdenken" → bei der Planung von KW51/52 aktiv ansprechen
   (Urlaub fix? Tests verschieben?). Langlauf als aerobes Volumen einplanen, Laufbudget (+10 %) gilt trotzdem.
+- **🔬 10min-Nachtest Sa 5.12. – Vorschlag offen (29.11.2026):** Der Test KW48 gibt FTP 298W → 300W bleibt, aber
+  die 10min waren unterpaced (letzte 2min 390W). Drei unabhängige Rechenwege landen bei 337–345W für eine
+  gleichmäßige 10min → FTP 303–310W. Vorschlag: nur die 10min am Sa 5.12. mit Pacing-Vorgabe wiederholen
+  (~50min; der Ersatztermin stand ohnehin im KW48-Plan), KW49 dann Sa Test + So LIT lang statt Sa LIT lang.
+  Stefan entscheidet. Sagt er nein: FTP bleibt 300W bis zum Test KW01/KW05 – siehe Urlaubs-Punkt oben.
 - **ERG + Korridor:** Hält die Rolle bei einem Wattbereich den Mittelwert oder rampt sie über das Intervall
   hoch? Stefan schaut bei der ersten ERG-Einheit aufs Display. Rampt sie → Indoor-Einheiten auf feste Zielwerte,
   outdoor bleibt Korridor.

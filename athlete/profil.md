@@ -12,16 +12,16 @@
 | **Trainingsfokus** | **Dual: FTP + Laufleistung** · 9–10h/Woche · Rad:Lauf wandert von 70:30 (Okt) auf 60:40 (Dez–Feb) |
 | **CTL** | 23,3 (21.9.) · Winterziel 60–68 bis Ende Januar |
 | **Zeitrahmen** | werktags max. 90min (Ausnahme bis 2h), vor oder nach der Arbeit · Wochenende trägt die langen Einheiten · Wochenplanung rollierend 1–2 Wochen im Voraus |
-| **Nächster Fixpunkt** | 🔬 FTP-Test #2 + 5km-Zeitfahren **KW01/27** – **am Wochenende** (Stefan, 1.10.2026: keine Tests mehr an Arbeitstagen) |
+| **Nächster Fixpunkt** | 🔬 FTP-Test #2 + 5km-Zeitfahren **KW01/27** (10min-Nachtest Sa 5.12. als Vorschlag offen) – **am Wochenende** (Stefan, 1.10.2026: keine Tests mehr an Arbeitstagen) |
 | **Beschwerden** | Stefan meldet sich selbst, wie bei jeder Verletzung · keine Abbruchregeln in die Pläne schreiben |
 
-**FTP 300W seit 1.10.2026** (Baseline-Test KW40 am Tarmac/XCadey, 10min-Wert geschätzt – siehe `fortschritt.md`) → **Rad-Zonen wieder trainingsleitend.** Offset Tacx ÷ XCadey ≈ **1,0** → Indoor-Zielwatt = XCadey-Zielwatt, keine Umrechnung. Die 305W vom 4iiii (4.4.2026) sind historisch.
+**FTP 300W, bestätigt am 29.11.2026** (Test KW48 am Tarmac/XCadey: 10min 331W × 0,90 = 298W – der geschätzte Baseline-Wert vom 1.10. war richtig; der 10min-Versuch war unterpaced, der wahre Wert liegt eher bei 303–310W – siehe `fortschritt.md`) → **Rad-Zonen wieder trainingsleitend.** Offset Rolle ÷ XCadey = **1,00** (29.11. über sechs Dauern bestätigt, ±0,6 %) → Indoor-Zielwatt = XCadey-Zielwatt, keine Umrechnung. Die 305W vom 4iiii (4.4.2026) sind historisch.
 
 ## Basisdaten
 
 | Parameter | Wert | Anmerkung |
 |---|---|---|
-| **FTP** | **300W** | Baseline-Test 1.10.2026 · 3+10min auf der Rolle, XCadey · 3min 441W gemessen, 10min **geschätzt** (Abbruch nach 2:01 @ 328W, Stefans Einschätzung 333W) · vorher 305W (4iiii, 4.4.2026) |
+| **FTP** | **300W** | **bestätigt 29.11.2026** · 3+10min auf der Rolle, XCadey · 10min **331W gemessen** × 0,90 = 298W → 300W bleibt (Δ 0,7 %) · 10min unterpaced (letzte 2min 390W) → wahrer Wert eher 303–310W · 3min-Referenz bleibt 441W (1.10.) · vorher 305W (4iiii, 4.4.2026) |
 | **Gewicht** | **93,6 kg** | Ø der Messungen der letzten 30 Tage aus intervals.icu (letzte: 94,0 am 20.09.2026) · wird vom Coach automatisch gepflegt · vorher 91 kg (1. Juni 2026) · **Stefans Einordnung 21.9.2026: in Ordnung, ggf. Richtung 90 kg, darunter nicht** — kein Coach-Ziel, kein Ernährungsprogramm |
 | **Größe** | 190 cm | |
 | **W/kg** | 3,21 | bei 300W / 93,6kg |
@@ -33,7 +33,7 @@
 | **Einheitsdauer Wochenende** | 2,5–4h | |
 | **Indoor/Outdoor** | wetterabhängig | Indoor: Canyon Aeroad auf Tacx Flux S |
 | **Powermeter Outdoor** | XCadey Spindle (Cybrei-Kurbel, S-Works Tarmac SL8) | ab Sept. 2026 – Referenz für Outdoor-Zonen nach neuem FTP-Test |
-| **Powermeter Indoor** | Tacx Flux S (Rolle) | Aeroad ohne Powermeter → Rollenleistung ist die Indoor-Quelle · **Offset zum XCadey ≈ 1,0** (Test 1.10.2026: LIT +3–5 %, Schwelle/All-Out ±1 %) |
+| **Powermeter Indoor** | Tacx Flux S (Rolle) | Aeroad ohne Powermeter → Rollenleistung ist die Indoor-Quelle · **Offset zum XCadey = 1,00** (29.11.2026 über 1/2/3/5/10/20min bestätigt, ±0,6 % · unter 150W liest die Rolle ~5 % höher, ab 180W ≤1,5 %) → Frage geschlossen, keine Parallelaufzeichnung mehr nötig |
 
 ## Ziele
 

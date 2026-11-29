@@ -1,6 +1,37 @@
 # Coaching-Akte – Logs & Notizen
 
-*Letzte Aktualisierung: 22. November 2026*
+*Letzte Aktualisierung: 29. November 2026*
+
+---
+
+## 29. November 2026 – FTP-Test KW48 ausgewertet · FTP bleibt 300W
+
+**Ergebnis:** 10min **331W** (XCadey) × 0,90 = **298W** → **FTP bleibt 300W** (Δ 0,7 %, innerhalb der Messstreuung).
+Der geschätzte Baseline-Wert vom 1.10. (Stefans „333W wären drin gewesen") war damit richtig. Readiness 82 🟢,
+TSB −3 am Testmorgen (geplant +5 bis +10), Gewicht 93,5 kg → kein Gewichts-Update (Ø 30d 93,2 vs. Profil 93,6, Δ 0,4 kg).
+
+**3min nach 2:14 abgebrochen – Überpacing, nicht Form:** 15s-Abschnitte 468·453·481·474·484·433·444·429·459W.
+Start bei ~160 % FTP, ~30–40W über dem KW40-Versuch, der über die vollen 3min gleichmäßig bei 441W lief. W' war
+nach 2:14 leer. Kein verwertbarer P3 → 441W (1.10.) bleibt Referenz (bestes 3min-Fenster heute 396W).
+
+**10min unterpaced:** Minuten 308·310·312·311·311·328·328·325·376·404W – 1. Hälfte 310W, 2. Hälfte 352W, letzte
+2min **390W**; HF erst in min 7 auf LTHR 185. Drei Rechenwege für den wahren Wert: (1) beste 5min des Tages 352W
+lagen in der 2. Hälfte → frisch ≥345W · (2) CP/W' aus KW40-3min: P10 = 441 − W' × 0,00389, W' 25–27 kJ → 336–344W ·
+(3) Quercheck 4iiii 10min 352W × 0,957 → 337W. **Erwartungsbereich 337–345W ⇒ FTP 303–310W.** Nicht gesetzt.
+
+**Offset-Frage geschlossen:** Rolle (MyWhoosh/Flux) ÷ XCadey = 1,00 über 1/2/3/5/10/20min (1,005 · 1,004 · 0,994 ·
+0,998 · 0,998 · 0,996), Gesamt-Ø 214,0 vs. 213,3W. Nur unter 150W liest die Rolle ~5 % höher, ab 180W ≤1,5 %.
+→ Keine Parallelaufzeichnung mehr bei Tests. Die zweite Datei vom 29.11. hat die Load verdoppelt (ATL 42,3 → 54,2
+statt 45,7) – Stefan löscht sie bzw. nimmt sie aus der Belastung.
+
+**Geändert:** `athlete/fortschritt.md` (FTP-Verlauf, KW48-Testdetails, Power-PR 10min = 331W, CP/W' 284W untere
+Schranke, nächster Test) · `athlete/profil.md` (FTP bestätigt, Offset 1,00) · `CLAUDE.md` (FTP-Zeile, Fixpunkte) ·
+`COACH_MEMORY.md` (Abschnitt 6: Offset geschlossen + nur eine Datei + **neue Regel „Test-Pacing gehört in die
+Description"**; Abschnitt 8: Nachtest-Vorschlag). Zonen, `generate.py` und `profil.md`-Zielwatt unverändert, weil
+die FTP gleich bleibt.
+
+**Offen (Stefan entscheidet):** 10min-Nachtest **Sa 5.12.** mit Pacing-Vorgabe (nur die 10min, ~50min; der Termin
+stand als Ersatz ohnehin im KW48-Plan). Dann KW49 mit Sa Test + So LIT lang. KW49 ist noch nicht geplant.
 
 ---
 
