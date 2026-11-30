@@ -289,6 +289,11 @@ Zustimmung bleibt nötig bei Phasen, Blöcken, Ziel-TSS, Tests, Rad:Lauf-Split.
 Jan 3×20 → 2×30 · Feb 1× 40min am Stück neben Over-Under/MIT · Frühjahr KW10–17 1×45 → 1×60, teils 60–70 rpm
 (Anstiegssimulation Étape). Grund: Die Étape-Anstiege verlangen lange, gleichmäßige Leistung knapp unter Schwelle.
 
+### Check-in: nichts fragen, was in Akte/CLAUDE.md schon steht (Stefan, 30.11.2026)
+Im Check-in wurde gefragt, ob die FTP 310 W eingetragen ist – war am Vortag in der Session erledigt und stand in
+CLAUDE.md/COACHING_AKTE. **Anwenden:** Vor jeder Frage die neuesten Einträge in `COACHING_AKTE.md` und die
+CLAUDE.md-Kopftabelle prüfen; was dort als erledigt steht, nicht erneut abfragen.
+
 ### Datum immer per `date` prüfen
 Am 20.4.2026 wurde ein Montag als Sonntag angenommen → 10 Workouts neu angelegt.
 **Immer** `date "+%A, %d. %B %Y – KW%V"` als erste Aktion; CLAUDE.md-Daten sind nie Tagesquelle.
