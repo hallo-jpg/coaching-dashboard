@@ -1,8 +1,15 @@
 # Coaching-Akte – Logs & Notizen
 
-*Letzte Aktualisierung: 29. November 2026*
+*Letzte Aktualisierung: 30. November 2026*
 
 ---
+
+## 30. November 2026 – KW49 Di ↔ Mi getauscht
+
+**Stefan:** Kann doch Di abend, dafür Mi abend nicht.
+**Änderung:** HIT_EB 4×4 @ 340W (🎯 Kern) Mi → **Di abend** · Easy 30min Kadenz 170 Di → **Mi (früh/mittags)**. TSS unverändert ~385.
+**Warum so:** Der Kern bekommt den freien Abend. Di ist T+2 nach dem FTP-Test mit Ruhetag dazwischen, also frisch genug.
+Nebeneffekt: zwischen Rad- und Lauf-VO2max (Fr) liegen jetzt zwei lockere Tage statt einem. intervals.icu: Events neu angelegt, alte gelöscht.
 
 ## 29. November 2026 – Urlaub Südtirol 27.12.–6.1. fix · Umplanung Jahreswechsel
 
