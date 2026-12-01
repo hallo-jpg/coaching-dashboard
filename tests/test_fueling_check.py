@@ -259,3 +259,52 @@ def test_validate_plans_reicht_skip_hinweis_durch_ohne_problem(tmp_path):
     probleme, hinweise = fueling_problems([datei], offline, TODAY)
     assert probleme == []
     assert len(hinweise) == 1 and "kw46.md" in hinweise[0]
+
+
+# --- Rechnung: g/h × Dauer = Gesamtmenge = Flascheninhalt (Fehler 1.12.2026) ---------------
+
+HIT_67 = ride("HIT_EB 4x4min - 340W", 67, 80.9, day="2026-12-01")
+
+
+def test_heutiger_fehler_flasche_60g_bei_80g_gesamt_wird_erkannt():
+    # 1.12.2026: "70g/h → ~80g gesamt (…1 Flasche 500ml mit 40g Malto + 20g Fructose…)" = 60g
+    n = note("⛽ 70g/h → ~80g gesamt (2:1 Malto:Fructose, 1 Flasche 500ml mit 40g Malto + "
+             "20g Fructose + 1g Salz)\n🍽 Mahlzeit 2-3h vorher, kohlenhydratbetont", day="2026-12-01")
+    assert codes(check_day("⛽ 70g/h → ~80g", [HIT_67, n])) == ["flasche"]
+
+
+def test_flasche_passend_zur_gesamtmenge_ist_ok():
+    n = note("⛽ 70g/h → ~80g gesamt · 1 Flasche 500ml mit 53g Malto + 27g Fructose + 1g Salz",
+             day="2026-12-01")
+    assert check_day("⛽ 70g/h → ~80g", [HIT_67, n]) == []
+
+
+def test_gel_zaehlt_zur_flasche_dazu():
+    n = note("⛽ 70g/h → ~80g gesamt · 1 Flasche 500ml mit 40g Malto + 20g Fructose + 1g Salz"
+             " · dazu 1 Gel à 22g vor Intervall 3", day="2026-12-01")
+    assert check_day("⛽ 70g/h → ~80g", [HIT_67, n]) == []
+
+
+def test_mehrere_flaschen_mit_je():
+    # KW46-Note: 2 × (45+22) = 134 ≈ 130
+    di = [SWSP_105, note("⛽ 75g/h → ~130g gesamt · 2 Flaschen à 500ml, je 45g Malto + 22g Fructose "
+                         "+ 1g Salz · dazu eine dritte Flasche reines Wasser")]
+    assert check_day("⛽ 75g/h → ~130g", di) == []
+
+
+def test_gesamtmenge_passt_nicht_zu_gph_mal_dauer():
+    # 70g/h × 67min = 78g – "~120g" ist Rechenfehler
+    assert codes(check_day("⛽ 70g/h → ~120g", [HIT_67])) == ["gesamt"]
+    assert check_day("⛽ 70g/h → ~80g", [HIT_67]) == []
+
+
+def test_gesamtmenge_in_der_note_wird_auch_geprueft():
+    n = note("⛽ 70g/h → ~50g gesamt", day="2026-12-01")
+    assert codes(check_day("⛽ 70g/h", [HIT_67, n])) == ["gesamt"]
+
+
+def test_note_ohne_mischangabe_ist_ok():
+    n = note("⛽ 55g/h → ~190g gesamt (2:1 Malto:Fructose) + 1 Flasche reines Wasser",
+             day="2026-12-05")
+    lit = ride("LIT 3h30 - 180W Grundlage", 210, 57.8, day="2026-12-05")
+    assert check_day("⛽ 55g/h → ~190g + Wasser", [lit, n]) == []

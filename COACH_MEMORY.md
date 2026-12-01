@@ -390,6 +390,16 @@ grob die Hälfte – den Rest trägt das Glykogen.
 niedrigem Glykogen, Burke 2011), kein Bedarfswert – die Tabelle mischt an dieser Stelle Absicht und Bedarf.
 Ab 75g/h gehört eine zusätzliche Flasche reines Wasser in die Note. Stefans Darm trägt bis 110g/h (Sommer 2025),
 nach oben ist Luft – **zu niedrig zu fuelen ist bei ihm der wahrscheinlichere Fehler.**
+**Rechnung muss aufgehen – g/h × Dauer = Gesamtmenge = Flascheninhalt (Stefan, 1.12.2026):** Die Note
+für HIT_EB KW49 (67min) sagte „70g/h → ~80g gesamt, 1 Flasche mit 40g Malto + 20g Fructose“ – das sind 60g.
+Ursache: g/h und Gesamtmenge wurden korrekt aus 10.3 bestimmt, die Flasche aber **ungeprüft aus der
+Tabelle 10.4 kopiert** (Zeile „HIT / VO2max“ = Standardflasche für ~60g/h). 10.4 sind Rezepte pro Flasche,
+**keine Mengenvorgabe** – die Mischung wird immer **aus der Gesamtmenge abgeleitet**, nicht umgekehrt.
+Vorgehen: 1. g/h aus 10.3 · 2. Gesamt = g/h × Dauer · 3. auf Flaschen (+ ggf. Gel) verteilen und die
+Summe in die Note schreiben (`(= 60g)`, `(= 80g)`), damit Stefan nachrechnen kann. Über ~80g pro 500ml-Flasche
+(16 %) lieber Gel dazu als Flasche überkonzentrieren. `fueling_check.py` prüft das seit 1.12. mit
+(Befunde `gesamt` ±15 % und `flasche` ±10 % – Format `N Flaschen … je Xg Malto + Yg Fructose`, `1 Gel à Zg`).
+
 **Maschinell abgesichert (8.11.2026, Stefans Wunsch):** `validate_plans.py` ruft `fueling_check.py` auf und
 **blockiert den Commit (Exit 1)**, wenn eine ⛽-Angabe nicht zu Dauer + Intensität des geplanten ICU-Workouts
 passt, ⛽ an einem Lauftag steht, ab 75g/h kein „Wasser" in Notiz oder ⛽-Note steht, oder an dem Tag kein

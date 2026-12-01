@@ -207,6 +207,9 @@ Danach: Check-Befunde (falls vorhanden) → Retro kompakt (Kennzahlen-Tabelle + 
 **Fueling** (Sektion 10) bei Rad-Einheiten ≥ 75min und allen harten Rad-Einheiten: `Xg/h → Yg gesamt`,
 Salz als Gesamtmenge, bei Qualität Mahlzeiten-Timing und ggf. Koffein. Läufe: kein Fueling.
 `fueling_note` in `create_planned_workout` (Note-Name mit ⛽ ist ok – es ist kein Workout).
+**Mischung immer aus der Gesamtmenge ableiten** (g/h × Dauer → auf Flaschen + Gel verteilen), nie eine
+Flasche aus `coaching_science.md` 10.4 ungeprüft übernehmen – Summe in die Note schreiben (`(= 80g)`).
+`validate_plans.py` blockiert, wenn Flaschen/Gels nicht zur Gesamtmenge passen (COACH_MEMORY 6, 1.12.2026).
 
 ### 💡 Warum diese Woche so
 3–5 Sätze zum Ziel der Woche im Block · pro Kern-Einheit: Effekt + warum jetzt.

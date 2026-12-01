@@ -27,6 +27,44 @@ WASSER_AB_GPH = 75   # coaching_science.md 10.2: über 75g/h zweite Flasche rein
 LIT_MAX_IF = 70      # icu_intensity (IF × 100): darüber ist es keine LIT-Einheit mehr
 RIDE_TYPES = ("Ride", "VirtualRide")
 
+# Rechnung (Fehler 1.12.2026: "70g/h → ~80g" mit einer Flasche 40g Malto + 20g Fructose = 60g)
+TOTAL = re.compile(r"→\s*~?\s*(\d+)\s*g(?!/)")
+MIX = re.compile(r"(\d+)\s*g\s*Malto(?:\s*\+\s*(\d+)\s*g\s*Fructose)?")
+FLASCHEN = re.compile(r"(\d+)\s*Flaschen")
+GEL = re.compile(r"(?:(\d+)\s*)?Gels?\s*(?:à|a|je|mit|zu)?\s*~?\s*(\d+)\s*g")
+GESAMT_TOL = 0.15    # Gesamtmenge gegen g/h × Dauer
+FLASCHE_TOL = 0.10   # Flaschen + Gels gegen Gesamtmenge
+
+
+def _zufuhr(text):
+    """Gramm KH aus Mischangaben (Flaschen × (Malto + Fructose) + Gels) – None ohne Mischangabe."""
+    summe, gefunden = 0, False
+    for m in MIX.finditer(text):
+        vorher = text[max(0, m.start() - 80):m.start()]
+        anzahl = FLASCHEN.findall(vorher)
+        summe += (int(anzahl[-1]) if anzahl else 1) * (int(m.group(1)) + int(m.group(2) or 0))
+        gefunden = True
+    for m in GEL.finditer(text):
+        summe += int(m.group(1) or 1) * int(m.group(2))
+        gefunden = True
+    return summe if gefunden else None
+
+
+def _rechnung(gph, minutes, texte):
+    """Gesamtmenge = g/h × Dauer, Flascheninhalt = Gesamtmenge – jeweils in Toleranz."""
+    soll = gph * minutes / 60
+    for t in texte:
+        m = TOTAL.search(t)
+        if not m:
+            continue
+        total = int(m.group(1))
+        if soll and abs(total - soll) > max(5, soll * GESAMT_TOL):
+            return [("gesamt", f"~{total}g passt nicht zu {gph}g/h × {minutes:.0f}min = {soll:.0f}g")]
+        zufuhr = _zufuhr(t)
+        if zufuhr is not None and abs(zufuhr - total) > max(5, total * FLASCHE_TOL):
+            return [("flasche", f"Flaschen/Gels ergeben {zufuhr}g, angegeben sind ~{total}g gesamt")]
+    return []
+
 
 def _group(name):
     for group, pattern in GROUPS:
@@ -78,8 +116,12 @@ def check_day(notiz, events):
     if not lo <= gph <= hi:
         return [("band", f"{gph}g/h außerhalb {lo}–{hi}g/h ({group}, {minutes:.0f}min) – '{name}'")]
 
+    texte = [notiz] + [e.get("description") or "" for e in events if e.get("category") == "NOTE"]
+    rechnung = _rechnung(gph, minutes, texte)
+    if rechnung:
+        return rechnung
+
     if gph >= WASSER_AB_GPH:
-        texte = [notiz] + [e.get("description") or "" for e in events if e.get("category") == "NOTE"]
         if not any("Wasser" in t for t in texte):
             return [("wasser", f"{gph}g/h ohne Hinweis auf eine Flasche reines Wasser")]
     return []

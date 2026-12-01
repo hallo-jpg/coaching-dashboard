@@ -407,6 +407,8 @@ Stefan hat trainierten Darm (110g/h ohne GI-Probleme, Sommer 2025) → Vollkapaz
 
 ### 10.4 Stefan-Mischprotokoll (pro Flasche 500ml)
 
+> Rezepte **pro Flasche** – nicht die Tagesmenge. Erst Gesamt = g/h × Dauer rechnen, dann Flaschen + Gel so wählen, dass die Summe stimmt (Fehler 1.12.2026: 70g/h × 67min = 80g, aber nur eine 60g-Flasche).
+
 | Einheit | Malto | Fructose | Salz | Kalorien | g/h bei 1 Flasche/h |
 |---|---|---|---|---|---|
 | LIT 90–120min | 25g | – | 0.5g | 100 kcal | ~30g/h |
