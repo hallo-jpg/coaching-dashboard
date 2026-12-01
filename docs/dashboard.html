@@ -595,16 +595,16 @@
         </defs>
         <circle cx="65" cy="65" r="55" fill="none" stroke="#ecebe7" stroke-width="9"/>
         <circle cx="65" cy="65" r="55" fill="none" stroke="url(#g-te)" stroke-width="9"
-                stroke-linecap="round" stroke-dasharray="345.4" stroke-dashoffset="345.6"
+                stroke-linecap="round" stroke-dasharray="345.4" stroke-dashoffset="279.9"
                 transform="rotate(-90 65 65)"/>
       </svg>
       <div class="ring-center">
-        <span class="ring-num" style="color:var(--accent);font-size:1.8rem">0%</span>
+        <span class="ring-num" style="color:var(--accent);font-size:1.8rem">19%</span>
         <span class="ring-sub">TSS</span>
       </div>
     </div>
     <div class="phase-ring-info">
-      <div class="pri-main">0 / 379 TSS</div>
+      <div class="pri-main">73 / 379 TSS</div>
       <div class="pri-sub">Wochenziel · KW49</div>
     </div>
   </div>
@@ -901,18 +901,18 @@
         
         <div class="tip-host" style="flex:1;display:flex;flex-direction:column;align-items:center;height:100%;position:relative;cursor:pointer">
           <span style="font-size:0.46rem;color:var(--text2);height:12px;line-height:12px;white-space:nowrap">
-            
+            73<span style="color:var(--muted)"> / 379</span>
           </span>
           <div style="flex:1;width:100%;display:flex;align-items:flex-end;position:relative">
             
             <div style="position:absolute;bottom:0;left:0;width:100%;height:82%;border-radius:3px 3px 0 0;border:1.5px solid rgba(148,163,184,0.45);background:transparent;box-sizing:border-box;z-index:0;"></div>
             
-            <div style="width:100%;height:0%;background:var(--brand);border-radius:3px 3px 0 0;position:relative;z-index:1;opacity:0.55"></div>
+            <div style="width:100%;height:16%;background:var(--brand);border-radius:3px 3px 0 0;position:relative;z-index:1;opacity:0.55"></div>
           </div>
           <span style="font-size:0.44rem;color:var(--text);height:10px;line-height:10px;margin-top:2px">KW49</span>
           <div class="tw" style="opacity:0;transition:opacity 0.12s;position:absolute;bottom:100%;right:0;margin-bottom:4px;background:var(--card);border:1px solid rgba(148,163,184,0.25);border-radius:6px;padding:5px 8px;white-space:nowrap;pointer-events:none;z-index:30;box-shadow:0 4px 14px rgba(22,17,15,0.14)">
             <div style="font-size:0.6rem;font-weight:700;color:var(--text)">KW49</div>
-            <div style="font-size:0.52rem;color:var(--brand);margin-top:1px">Ist: 0 TSS</div>
+            <div style="font-size:0.52rem;color:var(--brand);margin-top:1px">Ist: 73 TSS</div>
             <div style="font-size:0.52rem;color:var(--muted);margin-top:1px">Plan: 379 TSS</div>
           </div>
         </div>
@@ -936,7 +936,7 @@
       </div>
       <div style="background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:6px;text-align:center">
         <div style="font-size:0.58rem;color:var(--muted);margin-bottom:2px">Diese Woche · KW49</div>
-        <div style="font-size:0.85rem;font-weight:800;color:var(--text)">0<span style="color:var(--muted);font-weight:600"> / 379</span></div>
+        <div style="font-size:0.85rem;font-weight:800;color:var(--text)">73<span style="color:var(--muted);font-weight:600"> / 379</span></div>
       </div>
       <div style="background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:6px;text-align:center">
         <div style="font-size:0.58rem;color:var(--muted);margin-bottom:2px">Ø pro Woche · 2026</div>
@@ -986,8 +986,8 @@
     </div>
     <div class="split-row">
       <span class="split-lbl">Zeit Rad : Lauf</span>
-      <div class="split-bar"><div style="width:70%;background:var(--brand)"></div><div style="width:30%;background:var(--z1)"></div></div>
-      <span class="split-val">70 : 30 <span style="color:var(--muted);font-weight:500">· Soll 60 : 40</span></span>
+      <div class="split-bar"><div style="width:71%;background:var(--brand)"></div><div style="width:29%;background:var(--z1)"></div></div>
+      <span class="split-val">71 : 29 <span style="color:var(--muted);font-weight:500">· Soll 60 : 40</span></span>
     </div>
     
   </div>
@@ -1004,7 +1004,7 @@
     <div class="week-header">
       <div class="chard" style="margin-bottom:0"><div class="chard-icon"><svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="15" rx="4"/><path d="M8.5 3v4M15.5 3v4M3.5 10.5h17"/><circle cx="12" cy="15.5" r="1.6" class="solid"/></svg></div>Wochenplan</div>
       <span class="kw-pill">KW49</span>
-      <span class="tss-pill">0 / ~379 TSS</span>
+      <span class="tss-pill">73 / ~379 TSS</span>
     </div>
 
     
@@ -1024,7 +1024,7 @@
       
     </div>
     
-    <div class="day-row ">
+    <div class="day-row day-done">
       <span class="day-name">Di</span>
       <span class="day-dot dot-key"></span>
       <div>
@@ -1034,9 +1034,31 @@
         
       </div>
       
-      
-      <span class="day-tss">~73 TSS</span>
-      
+      <div style="text-align:right;">
+        <div style="display:flex;flex-direction:column;align-items:flex-end;gap:1px">
+          <div style="display:flex;align-items:center;gap:3px">
+            <span style="font-size:0.58rem;color:var(--muted)">Ist</span>
+            <span style="font-size:0.72rem;font-weight:700;color:var(--green)">73</span>
+          </div>
+          
+          <div style="display:flex;align-items:center;gap:3px">
+            <span style="font-size:0.58rem;color:var(--muted)">Soll</span>
+            <span style="font-size:0.6rem;color:var(--muted)">73</span>
+          </div>
+          
+          
+          
+          <div style="display:flex;align-items:center;gap:3px;margin-top:1px">
+            <span style="font-size:0.58rem;color:var(--muted)">RPE</span>
+            <span style="font-size:0.6rem;font-weight:600;color:#d03b3b">8</span>
+            <div style="width:32px;height:4px;background:var(--track);border-radius:2px;overflow:hidden">
+              <div style="width:80%;height:100%;border-radius:2px;background:#d03b3b"></div>
+            </div>
+          </div>
+          
+        </div>
+        
+      </div>
       
     </div>
     
@@ -1145,7 +1167,7 @@
           <div>Block 2 · VO2max Woche 1</div>
           <div class="ausblick-sub">erste VO2max-Woche mit FTP 310W · Rad HIT_EB 4×4 · Lauf-Intervalle statt Schwelle</div>
         </td>
-        <td class="ausblick-tss">0 / ~385</td>
+        <td class="ausblick-tss">73 / ~385</td>
         <td class="ausblick-key"><div class="ausblick-sub">HIT_EB 4×4min – 340W (Rolle) · Easy 30min – Kadenz 170 · Lauf-Intervalle VO2max 4×3min</div></td>
       </tr>
       
@@ -1817,7 +1839,7 @@
         <rect x="281.5" y="67.6" width="7.0" height="12.4" rx="1"
               fill="#8b837e" opacity="0.45"/>
         
-        <rect x="291.5" y="76.6" width="7.0" height="3.4" rx="1"
+        <rect x="291.5" y="73.6" width="7.0" height="6.4" rx="1"
               fill="#8b837e" opacity="0.45"/>
         
         <line x1="0" y1="26.7" x2="300" y2="26.7" stroke="#8b837e" stroke-width="0.8" stroke-dasharray="4,3" opacity="0.6"/>
@@ -1839,16 +1861,16 @@
     </div>
     <div style="display:flex;align-items:center;gap:8px">
       <div>
-        <div style="font-size:1.1rem;font-weight:900;color:var(--text);line-height:1">630</div>
+        <div style="font-size:1.1rem;font-weight:900;color:var(--text);line-height:1">1.209</div>
         <div style="font-size:0.6rem;color:var(--muted)">Heute · Schritte</div>
       </div>
       <div style="flex:1;height:1px;background:var(--border)"></div>
       <div style="text-align:right">
-        <div style="font-size:0.85rem;font-weight:700;color:var(--text)">Ø 5.007</div>
+        <div style="font-size:0.85rem;font-weight:700;color:var(--text)">Ø 5.089</div>
         <div style="font-size:0.6rem;color:var(--muted)">7 Tage</div>
       </div>
       <div style="text-align:right">
-        <div style="font-size:0.85rem;font-weight:700;color:var(--muted)">Ø 5.686</div>
+        <div style="font-size:0.85rem;font-weight:700;color:var(--muted)">Ø 5.705</div>
         <div style="font-size:0.6rem;color:var(--muted)">30 Tage</div>
       </div>
     </div>
@@ -2273,7 +2295,7 @@
   
 
   
-  var stPts = [{"x":1.7,"d":"02.11.26","v":8745},{"x":5.0,"d":"03.11.26","v":2725},{"x":8.3,"d":"04.11.26","v":3080},{"x":11.7,"d":"05.11.26","v":3586},{"x":15.0,"d":"06.11.26","v":9185},{"x":18.3,"d":"07.11.26","v":2456},{"x":21.7,"d":"08.11.26","v":9935},{"x":25.0,"d":"09.11.26","v":8954},{"x":28.3,"d":"10.11.26","v":3953},{"x":31.7,"d":"11.11.26","v":5265},{"x":35.0,"d":"12.11.26","v":2606},{"x":38.3,"d":"13.11.26","v":12257},{"x":41.7,"d":"14.11.26","v":3330},{"x":45.0,"d":"15.11.26","v":12887},{"x":48.3,"d":"16.11.26","v":1674},{"x":51.7,"d":"17.11.26","v":5008},{"x":55.0,"d":"18.11.26","v":7192},{"x":58.3,"d":"19.11.26","v":2800},{"x":61.7,"d":"20.11.26","v":9491},{"x":65.0,"d":"21.11.26","v":2614},{"x":68.3,"d":"22.11.26","v":11780},{"x":71.7,"d":"23.11.26","v":3923},{"x":75.0,"d":"24.11.26","v":2078},{"x":78.3,"d":"25.11.26","v":8849},{"x":81.7,"d":"26.11.26","v":4319},{"x":85.0,"d":"27.11.26","v":2527},{"x":88.3,"d":"28.11.26","v":12855},{"x":91.7,"d":"29.11.26","v":3540},{"x":95.0,"d":"30.11.26","v":2326},{"x":98.3,"d":"01.12.26","v":630}];
+  var stPts = [{"x":1.7,"d":"02.11.26","v":8745},{"x":5.0,"d":"03.11.26","v":2725},{"x":8.3,"d":"04.11.26","v":3080},{"x":11.7,"d":"05.11.26","v":3586},{"x":15.0,"d":"06.11.26","v":9185},{"x":18.3,"d":"07.11.26","v":2456},{"x":21.7,"d":"08.11.26","v":9935},{"x":25.0,"d":"09.11.26","v":8954},{"x":28.3,"d":"10.11.26","v":3953},{"x":31.7,"d":"11.11.26","v":5265},{"x":35.0,"d":"12.11.26","v":2606},{"x":38.3,"d":"13.11.26","v":12257},{"x":41.7,"d":"14.11.26","v":3330},{"x":45.0,"d":"15.11.26","v":12887},{"x":48.3,"d":"16.11.26","v":1674},{"x":51.7,"d":"17.11.26","v":5008},{"x":55.0,"d":"18.11.26","v":7192},{"x":58.3,"d":"19.11.26","v":2800},{"x":61.7,"d":"20.11.26","v":9491},{"x":65.0,"d":"21.11.26","v":2614},{"x":68.3,"d":"22.11.26","v":11780},{"x":71.7,"d":"23.11.26","v":3923},{"x":75.0,"d":"24.11.26","v":2078},{"x":78.3,"d":"25.11.26","v":8849},{"x":81.7,"d":"26.11.26","v":4319},{"x":85.0,"d":"27.11.26","v":2527},{"x":88.3,"d":"28.11.26","v":12855},{"x":91.7,"d":"29.11.26","v":3540},{"x":95.0,"d":"30.11.26","v":2326},{"x":98.3,"d":"01.12.26","v":1209}];
   bindChartHover('st-wrap','st-ch','st-tt', stPts, '#d1450f', function(p){
     return p.v.toLocaleString('de-DE') + ' Schritte';
   });
