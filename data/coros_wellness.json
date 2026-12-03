@@ -1646,7 +1646,7 @@
    "stress_avg": 31,
    "sleep_hr_avg": 59,
    "sleep_hr_min": 49,
-   "fetched": "2026-12-03T07:03:02+00:00",
+   "fetched": "2026-12-03T08:03:32+00:00",
    "hrv_early": 32,
    "hrv_late": 48,
    "confirmed": true
@@ -1673,10 +1673,10 @@
    "stress_avg": 29,
    "sleep_hr_avg": 59,
    "sleep_hr_min": 53,
-   "fetched": "2026-12-03T07:03:02+00:00",
+   "fetched": "2026-12-03T08:03:32+00:00",
    "hrv_early": 37,
    "hrv_late": 51,
-   "confirmed": false
+   "confirmed": true
   },
   "2026-12-03": {
    "score": 85,
@@ -1696,15 +1696,15 @@
    "hrv_high": 54,
    "hrv_baseline": 49,
    "rhr": 55,
-   "steps": 65,
+   "steps": 74,
    "stress_avg": 15,
    "sleep_hr_avg": 55,
    "sleep_hr_min": 37,
-   "fetched": "2026-12-03T07:03:02+00:00",
+   "fetched": "2026-12-03T08:03:32+00:00",
    "hrv_early": 44,
    "hrv_late": 56,
    "confirmed": false
   }
  },
- "updated": "2026-12-03T07:03:02+00:00"
+ "updated": "2026-12-03T08:03:32+00:00"
 }
