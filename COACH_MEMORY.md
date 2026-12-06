@@ -83,6 +83,12 @@ Gleiche Zonen, Sentiero zählt ab Z0 (Offset +1):
 Wird Überlastung oder Grauzone erkannt, liegt es am **Gesamtvolumen / fehlender Erholung**, nie an der
 Intervallintensität. Formulierung: „Das Gesamtvolumen war zu hoch", nicht „die Einheiten waren zu intensiv".
 
+### 🌙 Schlechter Schlaf: Abendeinheiten sind nicht die Ursache (Stefan, 6.12.2026)
+Stefan verträgt harte Abendeinheiten schlafmäßig – „kenn ich ja eigentlich“. Bei schlechtem Einschlafen nicht
+reflexhaft die Abend-Qualität verlegen. KW49 (Nächte 5./6.12.) lag es am **Magen** („wie ein Stein im Bauch“,
+Fr nach großem Teller Gnocchi spät). **Anwenden:** bei Schlafproblemen zuerst nach Magen/Abendessen (Menge,
+Uhrzeit, fettig/schwer) fragen, Abendeinheiten nur als Ursache nennen, wenn die Daten es klar zeigen.
+
 ### Rennwoche: Aktivierung IMMER auf T-1
 Nie eigenmächtig auf T-2 oder früher verschieben. Bei Zeitkonflikt an T-1: nachfragen und **kürzen**
 (30min statt 1:30h) – den Tag nie ändern.
