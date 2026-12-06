@@ -1,7 +1,7 @@
 # Coach-Memory – gelernte Regeln & Korrekturen
 
 *Führende Quelle für alles, was der Coach über Stefan gelernt hat und das nicht aus den Daten ableitbar ist.*
-*Gilt in jeder Session – lokal wie in der Claude-App. Stand: 29. November 2026.*
+*Gilt in jeder Session – lokal wie in der Claude-App. Stand: 6. Dezember 2026.*
 
 **Pflegeregel:** Ein Thema = ein Eintrag. Neue Erkenntnis **ersetzt** den bestehenden Eintrag, statt einen
 zweiten danebenzustellen. Die Vorgeschichte (wer hat wann was korrigiert) gehört in `COACHING_AKTE.md`,
@@ -47,6 +47,19 @@ HF-Obergrenzen in Rennplänen nie unter 185.
 ### Lauf-Schwellenpace: beobachten statt sofort neu setzen (Stefan, 8.11.2026)
 Schwelle-Intervalle am 6.11. liefen 6:10–6:20 @ HF 175–177, RPE 5–6 – Stefan hält 6:28 für zu niedrig. Entscheidung: 6:28/LTHR 185 vorerst behalten, KW46–48 die Schwellenläufe beobachten (Pace/HF/RPE je Intervall); bleibt es zu leicht, **leicht nach oben** korrigieren, bis der echte Test (5 km KW05/27) die Werte setzt. Start der Intervalle trotzdem nicht schneller als Plan.
 
+### 🏃 Zielpace für Lauf-Intervalle aus den Bestwerten rechnen, nicht aus der Schwellenpace (6.12.2026)
+Die 4×3min VO2max in KW49 waren mit **5:55–6:05/km** vorgegeben, abgeleitet aus der Schwellenpace 6:28 über die
+Zonentabelle (105–119%). Stefan lief **5:21–5:33 bei 0% Abfall und HF 185–187** – die Vorgabe lag ~30 s/km zu tief.
+Ursache: die gespeicherte Schwelle 6:28 stammt aus einem 10-km-Rennen und unterschätzt ihn über kurze Distanzen
+deutlich (sein 1,5-km-Bestwert liegt bei **5:27/km** – seine 5:25 über 3 min waren also 1500-m-Tempo, *oberhalb*
+von vVO2max, nicht unterhalb).
+**Anwenden:** Zielpace für Intervalle ≤ 5 min aus `get_pace_curve` ableiten, nicht aus `pace_pct` der Schwelle:
+3-min-Intervalle ≈ 1,5-km-Bestpace **+ 10 bis 15 s/km** (vVO2max ≈ 3000-m-Tempo), 5-min-Intervalle ≈ +20 s/km.
+Die `pace_pct`-Werte in intervals.icu müssen danach rückgerechnet werden (100% = 388 s/km), nicht umgekehrt.
+Gegenprobe: liegt die Zielpace schneller als der 1,5-km-Bestwert, ist sie zu schnell; liegt sie langsamer als die
+5-km-Bestpace, ist sie zu langsam. Die Schwelle selbst **nicht** aus einem Intervalllauf neu setzen – das macht der
+5-km-Test KW05/27.
+
 ### Rennpace nie aus einem Intervalllauf mit Confoundern ableiten
 Vor dem Seelauf leitete der Coach aus 3×7min (mit Trabpausen, ACWR 1,7, TSB −15, 2 Tage nach 5,5h Rad) 6:50/km
 ab. Stefan lief 6:31 – der Coach lag 20 sek/km daneben.
@@ -83,11 +96,15 @@ Gleiche Zonen, Sentiero zählt ab Z0 (Offset +1):
 Wird Überlastung oder Grauzone erkannt, liegt es am **Gesamtvolumen / fehlender Erholung**, nie an der
 Intervallintensität. Formulierung: „Das Gesamtvolumen war zu hoch", nicht „die Einheiten waren zu intensiv".
 
-### 🌙 Schlechter Schlaf: Abendeinheiten sind nicht die Ursache (Stefan, 6.12.2026)
+### 🌙 Schlechter Schlaf: Abendeinheiten sind nicht die Ursache, zuerst nach dem Magen fragen (Stefan, 6.12.2026)
 Stefan verträgt harte Abendeinheiten schlafmäßig – „kenn ich ja eigentlich“. Bei schlechtem Einschlafen nicht
-reflexhaft die Abend-Qualität verlegen. KW49 (Nächte 5./6.12.) lag es am **Magen** („wie ein Stein im Bauch“,
-Fr nach großem Teller Gnocchi spät). **Anwenden:** bei Schlafproblemen zuerst nach Magen/Abendessen (Menge,
-Uhrzeit, fettig/schwer) fragen, Abendeinheiten nur als Ursache nennen, wenn die Daten es klar zeigen.
+reflexhaft die Abend-Qualität verlegen. In KW49 (Nächte 4.–6.12., Schlafscores 75/67/64 nach 84–93 davor) lag es am
+**Magen** („wie ein Stein im Bauch“, Fr nach großem Teller Gnocchi ~1h vor dem Schlafen → um 2 Uhr hellwach).
+**Anwenden:** Bei Schlafproblemen zuerst nach Magen/Abendessen (Menge, Uhrzeit, fettig/schwer) fragen.
+Abendeinheiten nur als Ursache nennen, wenn die Daten es klar zeigen. Maßnahme: Abendessen ≥ 3h vor dem Schlafen,
+kleinere Portion, abends wenig Fett/Ballaststoffe, KH eher mittags und ums Training. Hält der Druck im Bauch
+> 1–2 Wochen an, kommt Sodbrennen dazu oder ist er unabhängig vom Essen → Hausarzt. Halten drei Nächte in Folge
+unter Score 70, wird in der Wochenplanung die **flexible** Einheit gestrichen, nicht die Qualität.
 
 ### Rennwoche: Aktivierung IMMER auf T-1
 Nie eigenmächtig auf T-2 oder früher verschieben. Bei Zeitkonflikt an T-1: nachfragen und **kürzen**
@@ -423,6 +440,16 @@ Die `.zwo`-Bibliothek gibt LIT mit **55% = 165W** vor, Stefan fährt faktisch **
 **Anwenden:** LIT auf der Rolle mit **60% FTP = 180W** planen (obere Hälfte Z2, Zone endet bei 62% = 186W), nicht
 mit 55%. Die `.zwo`-Dateien in `Workout-Library/` sind unverändert bei 55% – bei Verwendung über `workout_steps`
 mit 60% ersetzen oder die Load-Abweichung im Plan benennen. Driftet die HF auf langen Einheiten über 150: 170W.
+
+### 🥶 Lange Einheiten im Winter auf die Rolle – draußen ist bei Kälte nach ~1h45 Schluss (6.12.2026)
+Sa 5.12. stand LIT 3h30 auf der Rolle im Plan, Stefan fuhr stattdessen draußen und war nach **1h44 / 47 km** fertig
+(„mir ist soooo kalt") – 106 min und 47 TSS unter Plan. Die Intensität war sauber (IF 0,64, HF Ø 149), der Abbruch
+war richtig. Es ist keine Disziplinfrage, sondern eine Temperaturgrenze.
+**Anwenden:** Von November bis Februar die **lange Wochenendeinheit auf der Rolle planen** und das im Workout-Text
+sagen. Will Stefan raus, ist das in Ordnung – dann aber mit **max. ~1h45** rechnen und die Woche nicht auf die
+geplante Länge der Einheit bauen. Nicht nachholen: nach einer harten Woche kommt der fehlende Umfang der Erholung
+zugute. Nebenbefund: draußen liegen 20–25 % der Zeit in Z4 (Anstiege, Wind) – bei einer LIT-Fahrt draußen ist das
+normal und **kein** Sweetspot-Drift.
 
 **Kein Warm-up bei LIT (Stefan, 16.11.2026):** LIT-Radeinheiten – egal ob 1h oder lang – ohne Warm-up-/Cooldown-Rampe
 planen, **direkt mit 180W einsteigen** (ein einziger Steady-Schritt). Warm-up nur vor Qualität (SwSp/HIT/Test).

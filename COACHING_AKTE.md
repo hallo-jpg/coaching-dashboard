@@ -1,8 +1,31 @@
 # Coaching-Akte – Logs & Notizen
 
-*Letzte Aktualisierung: 30. November 2026*
+*Letzte Aktualisierung: 6. Dezember 2026*
 
 ---
+
+## 6. Dezember 2026 – KW49 Retro + KW50 geplant
+
+🟡 Kern 3/3 angetreten (Sa lang nur 1h44 von 3h30) · Lauf 16,9 km (+15%, Grenze 16,2) · Kadenz Easy 170 · Kraft 1/2 ·
+TSS 325 / Plan 385. **Kernerkenntnis:** Beide Qualitätseinheiten standen mit 0% Abfall – die FTP 310W hat ihre erste
+Belastungsprobe bestanden (4×4 @ exakt 340W, HF 181–185). Verloren gingen Do (Erkältungszeichen) und die Hälfte der
+Sa-Ausfahrt (Kälte draußen).
+
+**Zwei Coach-Korrekturen aus dieser Woche:**
+1. **Lauf-VO2max-Zielpace war zu langsam.** 5:55–6:05 wurde aus der Schwellenpace 6:28 hochskaliert; Stefan lief
+   5:21–5:33 bei 0% Abfall. Seine 5:25 über 3min liegen auf Höhe seines 1,5-km-Bestwerts (5:27/km) = 1500-m-Tempo,
+   oberhalb von vVO2max. Richtig abgeleitet wird aus den **eigenen Bestwerten**, nicht aus der Schwelle. → KW50 5:40–5:50.
+2. **Lange Einheiten im Winter gehören auf die Rolle.** Draußen war bei Kälte nach 1h44 Schluss (geplant 3h30).
+   Keine Disziplinfrage – ab jetzt nicht mehr über ~1h45 draußen einplanen. → COACH_MEMORY.
+
+**KW50 geplant (~405 ICU statt 440 im Saisonplan):** Mo Ruhetag · Di HIT_EB **4×5** @ 340W morgens 🎯 · Mi Easy 30min ·
+Do LIT 1h + Kraft O · Fr Lauf-VO2max **5×3** @ 5:40–5:50 🎯 · Sa LIT 3h15 Rolle vormittags 🎯 · So Longrun 52min + Kraft L.
+Terminvorgaben Stefan: Di nur morgens, Sa vormittags, So nachmittags. Progression beider Qualitäten über die
+**Intervalllänge/-anzahl bei gleichem Zielwert** (Rad 16→20min, Lauf 12→15min at VO2max).
+**Warum 405 und nicht 440:** KW49 kam bei 325 heraus, Schlaf drei Nächte schwach (Score 75/67/64, Ursache Magen),
+und Block 2 hat vier Belastungswochen ohne Entlastung (Urlaub ab 27.12. ist die Entlastung). Prognose Ende KW50:
+CTL 43,3 · ATL 58,8 · ACWR ~1,36 – nach oben ist in KW51/52 nicht mehr viel Platz.
+**Gate:** bleibt der Schlaf bis Mi schlecht, fällt Do (LIT 1h) weg, nicht die Qualität.
 
 ## 30. November 2026 – KW49 Di ↔ Mi getauscht
 
