@@ -12,16 +12,26 @@ Belastungsprobe bestanden (4×4 @ exakt 340W, HF 181–185). Verloren gingen Do 
 Sa-Ausfahrt (Kälte draußen).
 
 **Zwei Coach-Korrekturen aus dieser Woche:**
-1. **Lauf-VO2max-Zielpace war zu langsam.** 5:55–6:05 wurde aus der Schwellenpace 6:28 hochskaliert; Stefan lief
-   5:21–5:33 bei 0% Abfall. Seine 5:25 über 3min liegen auf Höhe seines 1,5-km-Bestwerts (5:27/km) = 1500-m-Tempo,
-   oberhalb von vVO2max. Richtig abgeleitet wird aus den **eigenen Bestwerten**, nicht aus der Schwelle. → KW50 5:40–5:50.
+1. **Lauf-VO2max-Zielpace war zu langsam – aber die Diagnose war erst falsch.** Erste Fassung: „Zielpaces künftig
+   aus den Bestwerten statt aus der Schwelle rechnen." **Stefan hat widersprochen** („macht das Sinn? Ist ja nur
+   aktuell so weil die Schwelle vermutlich nicht stimmt") – und hat recht, das wäre ein Workaround mit
+   Verfallsdatum. Der echte Fehler war kleiner: Die Zone Z4 = 105–119% = **5:25–6:10** war richtig, gewählt wurde
+   daraus das *langsame* Ende für 3-Minuten-Intervalle. Richtig ist: innerhalb der Zone wählt die **Intervalldauer**
+   das Ende (3min → 114–119%, 5–6min → 106–112%). → KW50 **5:30–5:40** statt 5:40–5:50. → COACH_MEMORY korrigiert.
 2. **Lange Einheiten im Winter gehören auf die Rolle.** Draußen war bei Kälte nach 1h44 Schluss (geplant 3h30).
-   Keine Disziplinfrage – ab jetzt nicht mehr über ~1h45 draußen einplanen. → COACH_MEMORY.
+   Keine Disziplinfrage – ab jetzt nicht mehr über ~1h45 draußen einplanen. Stefan bestätigt: „das war eh die letzte
+   Ausfahrt wsl dieses Jahr, Standard ist wieder drinnen jetzt." → COACH_MEMORY.
 
-**KW50 geplant (~405 ICU statt 440 im Saisonplan):** Mo Ruhetag · Di HIT_EB **4×5** @ 340W morgens 🎯 · Mi Easy 30min ·
-Do LIT 1h + Kraft O · Fr Lauf-VO2max **5×3** @ 5:40–5:50 🎯 · Sa LIT 3h15 Rolle vormittags 🎯 · So Longrun 52min + Kraft L.
-Terminvorgaben Stefan: Di nur morgens, Sa vormittags, So nachmittags. Progression beider Qualitäten über die
-**Intervalllänge/-anzahl bei gleichem Zielwert** (Rad 16→20min, Lauf 12→15min at VO2max).
+**KW50 geplant (~407 ICU statt 440 im Saisonplan):** Mo Ruhetag · Di Easy 30min morgens · Mi HIT_EB **4×5** @ 340W
+abends 🎯 · Do LIT 1h + Kraft O · Fr Lauf-VO2max **5×3** @ 5:30–5:40 🎯 · Sa LIT 3h15 Rolle vormittags 🎯 ·
+So Longrun 52min + Kraft L. Terminvorgaben Stefan: Di nur morgens, Sa vormittags, So nachmittags.
+Progression beider Qualitäten über die **Intervalllänge/-anzahl bei gleichem Zielwert** (Rad 16→20min, Lauf 12→15min).
+**🔄 Nachträgliche Umplanung (6.12., gleiche Session):** Erste Fassung hatte die Rad-Qualität Di morgens, weil Di
+abend blockiert ist. Stefan: „Alter 4×5min morgens ist halt bodenlos? Ich weiß nicht ob ich das packe."
+→ **Rad-Qualität auf Mi abend, Easy-Lauf auf Di morgens** (Mi abend ist diese Woche frei). Dazu die Einheit mit
+Untergrenze statt Soll definiert: **3×5 ist die bestandene Einheit** (= 15min bei VO2max gegen 16min in KW49,
+derselbe Reiz), das 4. Intervall ist Bonus. Beide Regeln → COACH_MEMORY. Concurrent bleibt sauber: Mi Rad-Qualität,
+Do LIT + Kraft O als Trenntag, Fr Lauf-Qualität.
 **Warum 405 und nicht 440:** KW49 kam bei 325 heraus, Schlaf drei Nächte schwach (Score 75/67/64, Ursache Magen),
 und Block 2 hat vier Belastungswochen ohne Entlastung (Urlaub ab 27.12. ist die Entlastung). Prognose Ende KW50:
 CTL 43,3 · ATL 58,8 · ACWR ~1,36 – nach oben ist in KW51/52 nicht mehr viel Platz.
