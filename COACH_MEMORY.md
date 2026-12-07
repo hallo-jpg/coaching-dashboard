@@ -192,6 +192,8 @@ Zustellung: als `WeightTraining`-Einheit mit Übungsliste als **Text** in interv
 Keine COROS-Kraft-Workouts vorschlagen (28.9.2026: „nicht so wichtig").
 **✅ Entschieden 29.11.2026 – Hybrid** (s. oben). Ehrlich bleiben: **Kraft O** bewegt FTP und 10-km-Zeit kaum, das ist in Ordnung, es ist Stefans eigenes Ziel. **Kraft L** zahlt dagegen ein – als Prävention, die den Weg auf 28–32 km/Woche trägt, und ab KW51 über die Sehnensteifigkeit auf die Laufökonomie.
 
+**Soleus-Übung nur einbeinig stehend (Stefan, 7.12.2026):** Wadenheben sitzend mit 10 kg auf den Knien ist zu leicht („fühlt sich nutzlos an“) – mit max. 10 kg kein Satz nahe am Versagen. Ersetzt durch Wadenheben gebeugtes Knie, stehend, einbeinig auf Stufe (Knie 30–40° halten). Allgemein: Mit 2 × 10 kg nur Beinübungen planen, die über Einbeinigkeit/Körpergewicht schwer genug werden.
+
 ### Stefan läuft ohne Auto-Lap – Rennpläne nicht auf km-Piepser bauen
 Ohne Lap-Druck ist Rundenzeit = Gesamtzeit. Die Uhr misst auf Kursen typisch 1–2 % zu lang.
 **Anwenden:** Checkpoints an die **km-Schilder der Strecke** hängen, dort Zeit gegen Soll-Splittabelle prüfen.

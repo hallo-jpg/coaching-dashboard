@@ -199,7 +199,7 @@ Der Rad-Kraftreiz bleibt **KA auf der Rolle (91% FTP @ 55rpm)**.
 |---|---|
 | 1a Wadenheben gestreckt, einbeinig, KH in der Hand | 3 × 12–15 je Seite, 3s runter |
 | 1b Einbeinige RDL mit KH | 3 × 10 je Seite |
-| 2a Wadenheben gebeugtes Knie (sitzend, KH auf den Knien) | 3 × 15–20, 3s runter |
+| 2a Wadenheben gebeugtes Knie, **stehend, einbeinig** auf Stufe (Knie 30–40° halten, KH auf derselben Seite) | 3 × 12–15 je Seite, 3s runter, 1s Pause unten |
 | 2b Hip Thrust mit KH auf der Hüfte | 3 × 12–15 |
 | 3a Copenhagen Plank | 2 × 20–30s je Seite |
 | 3b Monster Walks mit Mini-Band | 2 × 15 Schritte je Richtung |
