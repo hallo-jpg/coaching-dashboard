@@ -42,45 +42,83 @@ Qualitätseinheiten (Intervalle, Tempo, Tests) bleiben draußen.
 - Keine Änderung am Aussehen der Karte.
 - Keine anderen Charts anfassen.
 
+## Befund aus den Daten (7.12., 180 Tage, 41 Läufe)
+
+Die Zeit über HF 175 trennt sauber — aber sie trennt etwas, das schon
+getrennt ist:
+
+| | Zeit >175 | HF160-Wert heute |
+|---|---|---|
+| Läufe **mit** HF160-Wert (24) | 0 – 9,4 % | ✅ |
+| jede Qualitätseinheit / Rennen | 14 – 89 % | ❌ liefert schon `None` |
+
+Der Grund steht in `_hf160_pace`: ein Lauf braucht **≥180 s im Band
+157–163**. In einer harten Einheit kommen die nicht zusammen — die HF
+durchfährt das Band auf dem Weg nach oben und bleibt darüber. `Tempo 4×6min`
+(57 %), `Morning Run 4.9.` (74 %), Seelauf (89 %), `4.12.` (54 %): alle schon
+heute ohne Wert, ohne jedes Intensitäts-Gate.
+
+**Die Band-Regel ist der eigentliche Filter.** Nach ihr bleiben drei
+Fehlfälle, und keiner hängt an der Intensität:
+
+| 9.9. `🔬 3×1km Renntempo` | 8:02 | 4,2 % über 175 |
+| 19.9. `Aktivierung` | 8:04 | 0 % über 175 |
+| 28.9. `Pendeln` | 8:01 | 0 % über 175 (Name schon in der Liste) |
+
+Absichtlich langsame Läufe. Über die HF nicht zu fassen.
+
 ## Wege
 
-**A – Gate ersatzlos streichen.** Einfachste Lösung, aber dann zählen Intervalle
-mit. Bei einem 5×3-Lauf liegen die Trabpausen im HF-Band und sind deutlich
-langsamer als ein Easy-Lauf → Datenpunkt wäre künstlich schlecht. Verworfen.
+**A – Gate ersatzlos streichen, nur Namensliste.** Reicht laut Daten. Risiko:
+rutscht einmal eine VO2max-Einheit durch die Band-Regel, kommt ihr Wert aus
+den Trabpausen — künstlich langsam, sieht im Chart wie ein Rückschritt aus.
 
-**B – Intensitäts-Gate über die HF (gewählt).** Nicht die Ø-Pace entscheidet,
-sondern wie viel echte Arbeit im Lauf steckt: ein Lauf fliegt raus, wenn er
-**≥4 Minuten über HF 175** hat. 175 = LTHR 185 − 10 = Untergrenze der
-HF-Zone Z4, die `generate.py` schon als MIT/Qualität führt (Zeile 1665).
-Belegt an 6 Monaten Daten: Easy-Läufe und progressive Longruns liegen bei
-**0–3 min** über 175, jede Qualitätseinheit bei **5–58 min**. Die Lücke ist
-groß, die Grenze liegt nicht auf der Kippe.
+**B – Absolutes Gate (≥4 min über HF 175).** Verworfen auf Stefans Einwand
+(7.12.): die Longruns werden hinten raus länger, ein absolutes Limit lässt
+sie irgendwann rausfallen. Richtig — 4 min skalieren nicht.
 
-**C – Gegen das geplante Workout matchen.** Sauberste Semantik, aber hängt davon
-ab dass jeder Lauf ein ICU-Workout hat, und bricht bei Spontanläufen. Zu viel
-Maschinerie für die Frage. Verworfen.
+**C – Relatives Sicherheitsnetz (gewählt): raus, wenn >30 % der Laufzeit
+über HF 175.** Skaliert mit der Dauer, ein 2h-Longrun darf 36 min
+Schlussteil haben. Greift in diesen 6 Monaten **kein einziges Mal** — alles
+über 30 % fällt schon durch die Band-Regel. Es ist reine Absicherung gegen
+das Fehlsignal aus A, mit riesigem Abstand zum schlechtesten echten
+Easy-Lauf (9,4 %).
+
+**D – Gegen das geplante ICU-Workout matchen.** Sauberste Semantik, hängt
+aber daran dass jeder Lauf ein Workout hat, und bricht bei Spontanläufen.
+Zu viel Maschinerie. Verworfen.
+
+**Reihenfolge der Prioritäten** (Stefan, 7.12.): „Lieber ist ein
+Intervalllauf drin, als andere nicht drin." Also erst alles rein, dann nur
+die Namensfälle und das Notnetz raus.
 
 ## Was gebaut wird
 
-1. `EASY_MIN_PACE` entfällt; `dist < 2000` und `mt < 1200` bleiben (Mini-Läufe
-   tragen keine Information).
-2. Neu: `QUALITY_HR_OFFSET = 10` und `QUALITY_MAX_SECS = 240`. Schwelle =
-   `get_zone_data()["lthr"] - QUALITY_HR_OFFSET`, also heute 175. Steigt die
-   LTHR nach dem 5km-Test KW05/27, wandert die Grenze automatisch mit.
-3. **Schleife umbauen:** das Gate braucht den HF-Stream, der heute erst *nach*
-   dem Filter geholt wird. Künftig erst Streams holen, dann Gate, dann Pace.
+1. `EASY_MIN_PACE` entfällt — das war der Bug. `dist < 2000` und `mt < 1200`
+   bleiben (Mini-Läufe tragen keine Information).
+2. `HF160_SKIP_NAMES` erweitern um `"aktivierung"`, `"renntempo"`,
+   `"zeitfahren"`, `"test"`. Bestehende `"pendel"`, `"rucksack"` bleiben.
+3. Neu: `QUALITY_HR_OFFSET = 10`, `QUALITY_MAX_SHARE = 0.30`. Schwelle =
+   `get_zone_data()["lthr"] - QUALITY_HR_OFFSET` = heute 175, Untergrenze der
+   HF-Zone Z4 die `generate.py` schon als MIT führt (Zeile 1665). Steigt die
+   LTHR nach dem 5km-Test KW05/27, wandert die Grenze mit.
+4. **Schleife umbauen:** das Netz braucht den HF-Stream, der heute erst *nach*
+   dem Filter geholt wird. Künftig erst Streams holen, dann Netz, dann Pace.
    Kostet ~6 zusätzliche Stream-Abrufe pro Halbjahr — unkritisch.
-4. `HF160_SKIP_NAMES` erweitern um die Fälle, die das HF-Gate nicht sehen kann,
-   weil sie *absichtlich* langsam sind: `"aktivierung"`, `"renntempo"`,
-   `"zeitfahren"`, `"test"`. (Bestehende Einträge `"pendel"`, `"rucksack"`
-   bleiben.)
 5. Rennen (`a["race"]`) bleiben wie bisher draußen.
 
 ## Wie es abgesichert wird
 
 Testgetrieben in `tests/test_generate.py` (dort stehen schon HF160-Tests ab
-Zeile 839). Neue Tests: Longrun mit 2 min >175 kommt rein · Intervall-Lauf mit
-12 min >175 fliegt raus · schneller Easy-Lauf (6:34) kommt rein (war der Bug) ·
-Grenzfall 239 s vs. 241 s · Name-Skip greift auch ohne HF-Auffälligkeit ·
-Schwelle folgt der LTHR. Danach `generate.py` real laufen lassen und die
-6-Monats-Punkte gegen die Audit-Tabelle oben prüfen.
+Zeile 839). Neue Tests:
+
+- schneller Easy-Lauf (Ø 6:34/km) kommt rein — Regression für genau diesen Bug
+- langer progressiver Longrun, 15 % über 175, kommt rein
+- Intervall-Lauf mit 55 % über 175 fliegt raus
+- Grenzfall 29 % vs. 31 %
+- Name-Skip greift auch bei völlig unauffälliger HF (`Aktivierung`)
+- Schwelle folgt der LTHR, nicht einer festen 175
+
+Danach `generate.py` echt laufen lassen und alle 24 Datenpunkte gegen die
+Audit-Tabelle prüfen. Erwartet: **Ø letzte 4 = 6:55, Delta −17 s/km**
+(heute 7:10, ±0).
