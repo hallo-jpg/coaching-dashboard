@@ -1,8 +1,18 @@
 # Coaching-Akte – Logs & Notizen
 
-*Letzte Aktualisierung: 6. Dezember 2026*
+*Letzte Aktualisierung: 7. Dezember 2026*
 
 ---
+
+## 7. Dezember 2026 – KW50 Ad-hoc: lange Einheit Sa → So, Ruhetag Mo ↔ Do
+
+Stefan: Sa geht die lange Radeinheit vermutlich nicht, So schon; Sa evtl. später Nachmittag eine Einheit, unsicher.
+„Soll ich heute etwas machen?" → Readiness 84 🟢 (HRV 49, RHR 57, Schlaf 8,5h) – der Grund für den Mo-Ruhetag
+(Schlafdefizit) ist weg. **Umbau (Stefan ok):** Mo LIT 1h + Kraft O (vom Do) · Do Ruhetag (direkt vor Lauf-VO2max) ·
+Sa Longrun 52min **locker** + Kraft L, nur falls es klappt (fällt er aus: ersatzlos, Kraft L So) · So LIT 3h15 Rolle
+nachmittags 🎯. Die lange Einheit nicht auf heute vorgezogen – 3h15 an einem Werktag geht nicht, eine gekürzte
+Version ersetzt den Reiz nicht. Longrun ohne progressiven Schluss, weil er 24h nach dem Lauf-VO2max liegt.
+~401 TSS (ICU) · Lauf 17,4 km.
 
 ## 6. Dezember 2026 – KW49 Retro + KW50 geplant
 
