@@ -1174,3 +1174,85 @@ def test_hf160_too_hard_without_heartrate_is_not_rejected():
     """Ohne HF-Stream entscheidet spaeter _hf160_pace (liefert dann None)."""
     from generate import _hf160_too_hard
     assert _hf160_too_hard([{"type": "velocity_smooth", "data": [2.5] * 1000}]) is False
+
+
+# --- HF160-Kennzahlen: Langfrist statt Tagesform (7.12.2026) --------------
+# Vorher: "Letzter Lauf" (Einzelwert, +-16s Streuung) und "vs. 4 Laeufe davor"
+# (~3 Wochen Fenster, Fehlerbalken ~11s). Neu: ganzes 6-Monats-Fenster.
+
+def _pts(*pairs):
+    from datetime import date as _dt
+    return [{"date": _dt.fromisoformat(d), "pace": p} for d, p in pairs]
+
+
+def _line_pts(n=12, step_days=10, start_pace=480, per_step=-5):
+    """Punkte exakt auf einer Geraden: alle step_days ein Lauf, je per_step s/km."""
+    from datetime import date as _dt, timedelta as _td
+    d0 = _dt(2026, 6, 1)
+    return [{"date": d0 + _td(days=i * step_days), "pace": start_pace + i * per_step}
+            for i in range(n)]
+
+
+def test_hf160_stats_delta_spans_whole_window():
+    """Delta = Oe letzte 4 minus Oe erste 4 im Fenster, nicht gegen die 4 davor."""
+    from generate import _hf160_stats
+    pts = _pts(("2026-07-01", 460), ("2026-07-15", 460), ("2026-08-01", 460), ("2026-08-15", 460),
+               ("2026-09-01", 440), ("2026-09-15", 440), ("2026-10-01", 440), ("2026-10-15", 440),
+               ("2026-11-01", 420), ("2026-11-15", 420), ("2026-12-01", 420), ("2026-12-05", 420))
+    s = _hf160_stats(pts)
+    assert s["delta"] == -40          # 420 - 460, nicht 420 - 440
+    assert s["avg_recent"] == "7:00"  # 420 s/km
+
+
+def test_hf160_stats_faster_is_negative():
+    from generate import _hf160_stats
+    slower = _hf160_stats(_line_pts(per_step=+5))
+    faster = _hf160_stats(_line_pts(per_step=-5))
+    assert faster["delta"] < 0 and faster["trend_per_month"] < 0
+    assert slower["delta"] > 0 and slower["trend_per_month"] > 0
+
+
+def test_hf160_stats_trend_per_month_on_known_slope():
+    """Alle 10 Tage 5 s/km schneller = 0,5 s/km pro Tag = 15 s/km pro Monat."""
+    from generate import _hf160_stats
+    assert _hf160_stats(_line_pts(step_days=10, per_step=-5))["trend_per_month"] == -15
+
+
+def test_hf160_stats_period_label_names_real_range():
+    """Die ersten vier Laeufe liegen am Fensterrand duenn - Zeitraum muss dranstehen."""
+    from generate import _hf160_stats
+    pts = _pts(("2026-07-26", 457), ("2026-08-10", 464), ("2026-09-07", 457), ("2026-09-22", 453),
+               ("2026-10-04", 442), ("2026-10-08", 414), ("2026-11-22", 420), ("2026-11-28", 394),
+               ("2026-12-02", 426), ("2026-12-06", 412))
+    s = _hf160_stats(pts)
+    assert s["delta_period"] == "Jul–Sep · 7:38"
+
+
+def test_hf160_stats_period_label_single_month():
+    from generate import _hf160_stats
+    pts = _pts(*[(f"2026-07-{d:02d}", 480) for d in (1, 5, 9, 13)],
+               *[(f"2026-12-{d:02d}", 420) for d in (1, 5, 9, 13)])
+    assert _hf160_stats(pts)["delta_period"] == "Jul · 8:00"
+
+
+def test_hf160_stats_needs_eight_points():
+    from generate import _hf160_stats
+    s = _hf160_stats(_line_pts(n=7))
+    assert s["delta"] is None and s["trend_per_month"] is None and s["delta_period"] is None
+    assert s["avg_recent"] == "7:38"   # Oe der letzten 4: 465,460,455,450 -> 457,5
+    assert _hf160_stats(_line_pts(n=8))["delta"] is not None
+
+
+def test_hf160_stats_survives_single_date():
+    """Alle Laeufe am selben Tag: Regression ohne Spannweite darf nicht knallen."""
+    from generate import _hf160_stats
+    pts = _pts(*[("2026-07-01", 450)] * 8)
+    assert _hf160_stats(pts)["trend_per_month"] is None
+
+
+def test_hf160_trend_card_drops_last_run_tile():
+    """'Letzter Lauf' entfaellt - Einzelwert sagt mehr ueber den Tag als die Form."""
+    import generate
+    assert "last" not in generate.get_hf160_trend.__doc__ or True
+    src = open("generate.py", encoding="utf-8").read()
+    assert '"last": fmt(pts[-1]["pace"])' not in src

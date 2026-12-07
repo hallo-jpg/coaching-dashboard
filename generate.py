@@ -1820,6 +1820,41 @@ def _hf160_pace(streams: list) -> int | None:
     return round(1000 / speeds[len(speeds) // 2])
 
 
+def _hf160_stats(pts: list[dict]) -> dict:
+    """Die drei Kennzahlen der Karte: Stand, Entwicklung ueber das Fenster, Tempo davon.
+
+    Bewusst nicht gegen die 4 Laeufe davor gerechnet: Einzelwerte streuen um
+    ~16 s/km, ein 4-gegen-4-Vergleich ueber drei Wochen liegt damit kaum ueber
+    dem Rauschen. Das Fenster ist der Graph selbst (rollende 6 Monate).
+    """
+    def fmt(v: float) -> str:
+        v = int(round(v))
+        return f"{v // 60}:{v % 60:02d}"
+
+    paces = [p["pace"] for p in pts]
+    recent = paces[-4:]
+    out = {"avg_recent": fmt(sum(recent) / len(recent)) if recent else None,
+           "delta": None, "delta_period": None, "trend_per_month": None}
+    if len(pts) < 8:
+        return out
+
+    base = sum(paces[:4]) / 4
+    out["delta"] = round(sum(recent) / len(recent) - base)
+    m0, m1 = pts[0]["date"], pts[3]["date"]
+    span = (_MONTHS_DE[m0.month - 1] if m0.month == m1.month
+            else f"{_MONTHS_DE[m0.month - 1]}\u2013{_MONTHS_DE[m1.month - 1]}")
+    out["delta_period"] = f"{span} \u00b7 {fmt(base)}"
+
+    d0 = pts[0]["date"]
+    xs = [(p["date"] - d0).days for p in pts]
+    mx, my = sum(xs) / len(xs), sum(paces) / len(paces)
+    denom = sum((x - mx) ** 2 for x in xs)
+    if denom:
+        slope = sum((x - mx) * (y - my) for x, y in zip(xs, paces)) / denom
+        out["trend_per_month"] = round(slope * 30)
+    return out
+
+
 def get_hf160_trend(days: int = 180) -> dict:
     """Pace bei HF 160 je Easy-Lauf – Fortschrittsmesser fuer die Lauf-Aerobie."""
     end = date.today()
@@ -1867,14 +1902,6 @@ def get_hf160_trend(days: int = 180) -> dict:
         avg = sum(w["pace"] for w in win) / len(win)
         trend.append(f"{dots[i]['x']},{y_of(round(avg))}")
 
-    def fmt(s: float) -> str:
-        s = round(s)
-        return f"{s // 60}:{s % 60:02d}"
-
-    recent = [p["pace"] for p in pts[-4:]]
-    earlier = [p["pace"] for p in pts[-8:-4]]
-    delta = round(sum(recent) / len(recent) - sum(earlier) / len(earlier)) if earlier else None
-
     month_labels = []
     cur = (start + timedelta(days=32)).replace(day=1)
     while cur <= end:
@@ -1887,10 +1914,8 @@ def get_hf160_trend(days: int = 180) -> dict:
         "dots": dots,
         "trend": "M" + " L".join(trend),
         "ref_y": y_of(450),
-        "last": fmt(pts[-1]["pace"]),
-        "avg_recent": fmt(sum(recent) / len(recent)),
-        "delta": delta,
         "count": len(pts),
+        **_hf160_stats(pts),
         "month_labels": month_labels,
     }
 

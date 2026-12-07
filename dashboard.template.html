@@ -1101,16 +1101,18 @@
     </div>
     <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px">
       <div class="mini-tile">
-        <div class="mini-lbl">Letzter Lauf</div>
-        <div class="mini-val">{{ hf160.last }}<span class="mini-unit"> /km</span></div>
-      </div>
-      <div class="mini-tile">
         <div class="mini-lbl">Ø letzte 4</div>
         <div class="mini-val">{{ hf160.avg_recent }}<span class="mini-unit"> /km</span></div>
       </div>
       <div class="mini-tile">
-        <div class="mini-lbl">vs. 4 Läufe davor</div>
+        <div class="mini-lbl">vs. 6 Monate</div>
         <div class="mini-val" style="color:{% if hf160.delta is none %}var(--muted){% elif hf160.delta < 0 %}var(--green){% elif hf160.delta > 0 %}var(--red){% else %}var(--text){% endif %}">{% if hf160.delta is none %}–{% elif hf160.delta < 0 %}−{{ -hf160.delta }}<span class="mini-unit"> s/km</span>{% elif hf160.delta > 0 %}+{{ hf160.delta }}<span class="mini-unit"> s/km</span>{% else %}±0{% endif %}</div>
+        {% if hf160.delta_period %}<div style="font-size:0.5rem;color:var(--muted);margin-top:1px">{{ hf160.delta_period }}</div>{% endif %}
+      </div>
+      <div class="mini-tile">
+        <div class="mini-lbl">Trend</div>
+        <div class="mini-val" style="color:{% if hf160.trend_per_month is none %}var(--muted){% elif hf160.trend_per_month < 0 %}var(--green){% elif hf160.trend_per_month > 0 %}var(--red){% else %}var(--text){% endif %}">{% if hf160.trend_per_month is none %}–{% elif hf160.trend_per_month < 0 %}−{{ -hf160.trend_per_month }}<span class="mini-unit"> s/km</span>{% elif hf160.trend_per_month > 0 %}+{{ hf160.trend_per_month }}<span class="mini-unit"> s/km</span>{% else %}±0{% endif %}</div>
+        <div style="font-size:0.5rem;color:var(--muted);margin-top:1px">pro Monat</div>
       </div>
     </div>
     <div class="polar-note" style="margin-top:8px">Median-Pace aller Sekunden bei HF 157–163 (ab Minute 10) · nur Easy-Läufe · höher = schneller</div>
