@@ -583,6 +583,28 @@ intervals.icu → **COROS** (Pace 3, DURA). Regeln daraus:
 - Nach jedem Anlegen `get_planned_events` prüfen (`workout_doc.steps`, `moving_time`), bevor „fertig" gemeldet wird.
 - Rad-Bibliothek: `.zwo` nur für `type: "Ride"`; Dateinamen exakt aus `planung/workout_index.md`.
 
+### 📊 Dashboard-Filter: Recall vor Präzision (Stefan, 7.12.2026)
+
+> „Lieber ist ein Intervalllauf drin, als andere nicht drin sag ich."
+
+Gilt für jeden Chart-Filter, der Einheiten auswählt. Ein fehlender Easy-Lauf
+kostet einen echten Datenpunkt; eine durchgerutschte Qualitätseinheit kostet
+nur Rauschen. Also im Zweifel aufnehmen.
+
+Dazu: **Schwellen nie absolut, immer relativ oder abgeleitet.** Stefans Einwand
+am 7.12. zu einem geplanten „raus ab 4 min über HF 175": *„nicht dass die
+Longruns dann wieder rausfallen, wenn wir sie hinten raus länger machen."*
+Richtig – absolute Minutenwerte skalieren nicht mit der wachsenden Dauer.
+Im HF160-Chart deshalb: Anteil der Laufzeit (30%), und die HF-Grenze als
+`LTHR − 10`, damit sie nach dem 5km-Test KW05/27 automatisch mitwandert.
+
+Fundsache aus der gleichen Analyse: im HF160-Chart filtert in Wahrheit die
+Regel „mind. 180 s im Band 157–163". In einer harten Einheit kommen die nicht
+zusammen – die HF durchfährt das Band und bleibt drüber. Jede
+Qualitätseinheit der letzten 6 Monate (14–89% über HF 175) lieferte schon
+deshalb keinen Wert. Vor dem Bau eines Filters erst prüfen, was die
+vorhandene Logik ohnehin schon aussortiert.
+
 ---
 
 ## 7. Erledigte Rahmenentscheidungen – nicht erneut aufmachen

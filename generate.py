@@ -1772,8 +1772,37 @@ def get_run_build(today: date | None = None, weeks: int = 12) -> dict:
 
 
 HF160_BAND   = (157, 163)   # HF 160 +-3
-HF160_SKIP_NAMES = ("pendel", "rucksack")
-EASY_MIN_PACE = 410         # s/km – nur Laeufe mit Oe-Pace langsamer als 6:50/km
+# Absichtlich langsame oder gebremste Laeufe: HF unauffaellig, trotzdem keine
+# Aerobie-Referenz. Nur ueber den Namen zu fassen.
+HF160_SKIP_NAMES = ("pendel", "rucksack", "aktivierung", "renntempo", "zeitfahren", "test")
+QUALITY_HR_OFFSET = 10      # Qualitaetsgrenze = LTHR - 10 = Untergrenze HF-Zone Z4
+QUALITY_MAX_SHARE = 0.30    # Notnetz: mehr Laufzeit darueber -> Qualitaetseinheit
+
+
+def _hf160_candidate(act: dict) -> bool:
+    """Taugt der Lauf grundsaetzlich als Aerobie-Referenz? Nur Metadaten, keine Streams."""
+    if act.get("type") not in RUN_TYPES or act.get("race"):
+        return False
+    if any(k in (act.get("name") or "").lower() for k in HF160_SKIP_NAMES):
+        return False
+    if (act.get("distance") or 0) < 2000 or (act.get("moving_time") or 0) < 1200:
+        return False
+    return True
+
+
+def _hf160_too_hard(streams: list) -> bool:
+    """True wenn mehr als QUALITY_MAX_SHARE der Laufzeit ueber LTHR-10 liegt.
+
+    Notnetz, nicht der eigentliche Filter: die >=180s-im-Band-Regel in
+    _hf160_pace sortiert Qualitaetseinheiten schon selbst aus. Faengt den Fall,
+    dass eine Intervall-Einheit durchrutscht und ihre Trabpausen einen
+    kuenstlich langsamen Wert liefern.
+    """
+    hr = next((s.get("data") or [] for s in streams if s.get("type") == "heartrate"), [])
+    if not hr:
+        return False
+    limit = get_zone_data()["lthr"] - QUALITY_HR_OFFSET
+    return sum(1 for h in hr if h and h > limit) / len(hr) > QUALITY_MAX_SHARE
 
 
 def _hf160_pace(streams: list) -> int | None:
@@ -1801,18 +1830,16 @@ def get_hf160_trend(days: int = 180) -> dict:
         return {"available": False}
     pts = []
     for a in sorted(acts, key=lambda x: x.get("start_date_local", "")):
-        if a.get("type") not in RUN_TYPES or a.get("race"):
-            continue
-        if any(k in (a.get("name") or "").lower() for k in HF160_SKIP_NAMES):
-            continue  # Rucksack-Pendellauf: HF hoeher, keine Referenz
-        dist, mt = a.get("distance") or 0, a.get("moving_time") or 0
-        if dist < 2000 or mt < 1200 or mt / (dist / 1000) < EASY_MIN_PACE:
+        if not _hf160_candidate(a):
             continue
         try:
             streams = _api_get_activity(f"/{a['id']}/streams?types=heartrate,velocity_smooth,time")
         except Exception:
             continue
-        pace = _hf160_pace(streams if isinstance(streams, list) else [])
+        streams = streams if isinstance(streams, list) else []
+        if _hf160_too_hard(streams):
+            continue
+        pace = _hf160_pace(streams)
         if pace:
             pts.append({"date": date.fromisoformat(a["start_date_local"][:10]), "pace": pace})
     if len(pts) < 2:

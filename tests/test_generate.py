@@ -1089,3 +1089,88 @@ def test_ausblick_wochen_laufen_ueber_kw53_in_kw1():
     from generate import week_numbers_from
     assert week_numbers_from(date(2026, 12, 14), 4) == [51, 52, 53, 1]
     assert week_numbers_from(date(2026, 12, 21), 4) == [52, 53, 1, 2]
+
+
+# --- HF160-Filter: Auswahl der Laeufe (7.12.2026) -------------------------
+# Bug: EASY_MIN_PACE verglich die Ø-Pace des ganzen Laufs und warf dadurch
+# schnelle Easy-Laeufe raus, waehrend langsame Qualitaetseinheiten reinkamen.
+
+def _act(name="Lauf am Nachmittag", dist=6000, mt=2400, typ="Run", race=False):
+    return {"name": name, "distance": dist, "moving_time": mt, "type": typ, "race": race}
+
+
+def test_hf160_candidate_accepts_fast_easy_run():
+    """Mittagslauf 28.11.: 25min / 3,8km = Ø 6:34/km. War der Bug."""
+    from generate import _hf160_candidate
+    assert _hf160_candidate(_act(name="Mittagslauf", dist=3800, mt=1500)) is True
+
+
+def test_hf160_candidate_accepts_progressive_longrun():
+    """Longrun 6.12.: 47min / 7,1km = Ø 6:39/km. War ebenfalls draussen."""
+    from generate import _hf160_candidate
+    assert _hf160_candidate(_act(dist=7100, mt=2820)) is True
+
+
+def test_hf160_candidate_rejects_short_run():
+    from generate import _hf160_candidate
+    assert _hf160_candidate(_act(dist=1500, mt=1300)) is False
+    assert _hf160_candidate(_act(dist=3000, mt=900)) is False
+
+
+def test_hf160_candidate_rejects_race_and_ride():
+    from generate import _hf160_candidate
+    assert _hf160_candidate(_act(name="Karlsfelder Seelauf", race=True)) is False
+    assert _hf160_candidate(_act(typ="Ride")) is False
+
+
+def test_hf160_candidate_rejects_deliberately_slow_runs_by_name():
+    """Aktivierung + Renntempo-Suche: HF voellig unauffaellig, trotzdem keine Referenz."""
+    from generate import _hf160_candidate
+    assert _hf160_candidate(_act(name="Aktivierung")) is False
+    assert _hf160_candidate(_act(name="\U0001f52c 3×1km – Renntempo FINDEN")) is False
+    assert _hf160_candidate(_act(name="\U0001f52c 5km-Zeitfahren")) is False
+    assert _hf160_candidate(_act(name="Pendeln")) is False
+
+
+def _streams_with_share(share: float, n: int = 3000, hard: int = 190, easy: int = 150):
+    over = int(round(n * share))
+    return [
+        {"type": "time", "data": list(range(n))},
+        {"type": "heartrate", "data": [easy] * (n - over) + [hard] * over},
+        {"type": "velocity_smooth", "data": [2.5] * n},
+    ]
+
+
+def test_hf160_too_hard_accepts_progressive_longrun():
+    """Langer Longrun mit Schlussteil: 15% ueber HF 175 bleibt drin."""
+    from generate import _hf160_too_hard
+    assert _hf160_too_hard(_streams_with_share(0.15)) is False
+
+
+def test_hf160_too_hard_rejects_interval_run():
+    """Intervall-Lauf 4.12.: 54% ueber HF 175."""
+    from generate import _hf160_too_hard
+    assert _hf160_too_hard(_streams_with_share(0.54)) is True
+
+
+def test_hf160_too_hard_boundary_at_30_percent():
+    from generate import _hf160_too_hard
+    assert _hf160_too_hard(_streams_with_share(0.29)) is False
+    assert _hf160_too_hard(_streams_with_share(0.31)) is True
+
+
+def test_hf160_too_hard_threshold_follows_lthr():
+    """Schwelle ist LTHR-10, keine feste 175: steigt die LTHR, wandert sie mit."""
+    from generate import _hf160_too_hard
+    # HF 180 durchgehend: bei LTHR 185 (Schwelle 175) zu hart ...
+    streams = _streams_with_share(1.0, hard=180)
+    assert _hf160_too_hard(streams) is True
+    # ... bei LTHR 195 (Schwelle 185) nicht mehr.
+    with patch("generate.get_zone_data", return_value={"lthr": 195}):
+        assert _hf160_too_hard(streams) is False
+
+
+def test_hf160_too_hard_without_heartrate_is_not_rejected():
+    """Ohne HF-Stream entscheidet spaeter _hf160_pace (liefert dann None)."""
+    from generate import _hf160_too_hard
+    assert _hf160_too_hard([{"type": "velocity_smooth", "data": [2.5] * 1000}]) is False
