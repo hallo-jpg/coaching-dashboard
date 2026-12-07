@@ -338,8 +338,15 @@ Am 20.4.2026 wurde ein Montag als Sonntag angenommen → 10 Workouts neu angeleg
 **Immer** `date "+%A, %d. %B %Y – KW%V"` als erste Aktion; CLAUDE.md-Daten sind nie Tagesquelle.
 
 ### Am Ende jeder Planung committen und pushen – direkt auf `main`
-Ohne Erinnerung: `git add` → `git commit` → `git pull --rebase` → `git push` auf `main`. Das Dashboard liest
-aus `main`; alles andere ist für Stefan unsichtbar.
+Ohne Erinnerung: `git add` → `git commit` → `git pull --rebase origin main` → `git push origin HEAD:main`.
+Das Dashboard liest aus `main`; alles andere ist für Stefan unsichtbar.
+**In Cloud-Sessions zusätzlich den Session-Branch nachziehen (7.12.2026):** Die Cloud-Session legt beim Start
+einen Branch `claude/<name>` an, auch auf dem Remote. Der Stop-Hook des Harness (`stop-hook-git-check.sh`,
+liegt außerhalb des Repos und wird jede Session neu erzeugt – Editieren bringt nichts) vergleicht gegen
+`origin/claude/<name>` und meldet nach jedem Turn „N unpushed commits", obwohl alles längst auf `main` liegt.
+Deshalb nach dem Push auf `main` **einmal** `git push origin HEAD:claude/<branch>` hinterher – dann ist der
+Branch synchron und der Hook still. Kein PR daraus machen. Nicht verwirren lassen: die Meldung ist immer ein
+Fehlalarm, solange `git log origin/main..HEAD` leer ist.
 
 ### Einzelne Intervalle auswerten: intervals.icu-Streams direkt abrufen (6.10.2026)
 Das MCP liefert nur Aktivitäts-Summen. Für Intervall-/Lap-Auswertung die Sekundendaten direkt holen –
