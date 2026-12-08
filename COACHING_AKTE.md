@@ -1,8 +1,15 @@
 # Coaching-Akte – Logs & Notizen
 
-*Letzte Aktualisierung: 7. Dezember 2026*
+*Letzte Aktualisierung: 8. Dezember 2026*
 
 ---
+
+## 8. Dezember 2026 – KW50 zweite Umplanung: Sa Ruhetag, Longrun So, LIT Do
+
+Stefan: Sa zu stressig für den Longrun → Sa Ruhetag. Longrun (wieder progressiv, 2 Tage nach dem Lauf-VO2max)
++ Kraft L So nachmittags = Kern-WE-Einheit. Die 3h15 Rolle entfällt, Ersatz **Do LIT 45min–2h** (Stefans Vorschlag,
+passt: LIT-Rad am Vortag kostet die Lauf-Qualität nichts). Verlorene ~70–100 TSS nicht kompensiert (Regel), die lange
+Radeinheit kommt KW51 zurück. ~365 TSS · Lauf 17,7 km.
 
 ## 7. Dezember 2026 – KW50 Ad-hoc: lange Einheit Sa → So, Ruhetag Mo ↔ Do
 
