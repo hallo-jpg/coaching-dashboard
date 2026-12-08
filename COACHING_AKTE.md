@@ -4,6 +4,14 @@
 
 ---
 
+## 8. Dezember 2026 – 5-km-Test KW05/27: Szenarien + Stefans Ziel
+
+Prognose aus Stefans Zahlen (Rechenweg): Riegel aus 1,5 km (8:10) → 29:14 · aus VO2max-3min (~5:30, 92–94 %) →
+29:15–29:55 · aus Schwellenläufen (~6:05–6:10 ×104 %) → ~29:30 · aus 10 km Sept. → 31:14 (veraltet, Untergrenze).
+Bis Februar +1–3 %. **Best 28:15–28:45 · realistisch 29:00–29:45 (~29:20) · Worst 30:30–31:15.**
+**Stefans Ziel: unter 28:15** (≤ 5:39/km). Nicht kleinrechnen (Seelauf-Lehre) – mit Entscheidungspunkt absichern:
+km 1 ≤ 5:45, Halbzeit 2,5 km entscheidet (HF ≤ 185 und kontrolliert → auf 5:35 gehen, sonst 5:42 halten).
+
 ## 8. Dezember 2026 – KW50 zweite Umplanung: Sa Ruhetag, Longrun So, LIT Do
 
 Stefan: Sa zu stressig für den Longrun → Sa Ruhetag. Longrun (wieder progressiv, 2 Tage nach dem Lauf-VO2max)
