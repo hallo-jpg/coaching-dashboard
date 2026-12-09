@@ -40,6 +40,20 @@ def test_zerlege_listenpunkt_mit_folgezeile():
     assert [e.text for e in einheiten] == ["Punkt weiter", "Zwei"]
 
 
+def test_zerlege_hash_ohne_leerzeichen_ist_einheit():
+    einheiten = zerlege("x.md", "# Titel\n\n#1 Punkt\n\n#hashtag\n")
+    assert [e.text for e in einheiten] == ["#1 Punkt", "#hashtag"]
+
+
+def test_zerlege_codeblock_ist_eine_einheit():
+    text = "Davor\n\n```bash\n# kommentar\n---\n- x\n| a |\n\nnoch\n```\nDanach\n"
+    einheiten = zerlege("x.md", text)
+    assert [e.zeile for e in einheiten] == [1, 3, 11]
+    block = einheiten[1].text
+    for teil in ("```bash", "# kommentar", "---", "- x", "| a |", "noch"):
+        assert teil in block
+
+
 def test_zerlege_ids_fortlaufend_ueber_quellen():
     a = zerlege("a.md", "Eins\n\nZwei\n")
     b = zerlege("b.md", "Drei\n", start=len(a) + 1)

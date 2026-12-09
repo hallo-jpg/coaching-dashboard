@@ -14,7 +14,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-INVENTAR = "planung/regelinventar.md"
+INVENTAR = "docs/superpowers/specs/2026-12-09-regelinventar.md"
 ARTEN = {"Regel", "Hintergrund", "Kennzahl", "Skill", "Profil", "Routine", "Duplikat",
          "Gestrichen (Stefan)"}
 FESTE_QUELLEN = ["CLAUDE.md", "COACH_MEMORY.md", "athlete/profil.md", ".claude/skills/coach/SKILL.md"]
@@ -24,6 +24,8 @@ QUELLEN = FESTE_QUELLEN + sorted(glob.glob(str(ROOT / MODULE_GLOB))) + [ROUTINE_
 QUELLEN[len(FESTE_QUELLEN):-1] = [str(Path(p).relative_to(ROOT))
                                   for p in QUELLEN[len(FESTE_QUELLEN):-1]]
 
+UEBERSCHRIFT = re.compile(r"^#{1,6}(\s|$)")
+FENCE = re.compile(r"^\s*(`{3,}|~{3,})")
 LISTE = re.compile(r"^\s*(?:[-*+]|\d+[.)])\s+")
 TRENNER = re.compile(r"^\s*(?:-{3,}|\*{3,}|_{3,})\s*$")
 TABELLEN_TRENNER = re.compile(r"^\s*\|?[\s:|-]*-[\s:|-]*\|?\s*$")
@@ -53,9 +55,22 @@ def zerlege(pfad: str, text: str, start: int = 1) -> list[Einheit]:
             roh.append((aktuell[0], _norm(" ".join(aktuell[2]))))
         aktuell = None
 
+    fence: tuple[str, int, int, list[str]] | None = None  # (Zeichen, Länge, Startzeile, Zeilen)
     for i, z in enumerate(zeilen, 1):
         s = z.strip()
-        if not s or s.startswith("#") or TRENNER.match(z) or s.startswith("```"):
+        if fence:
+            fence[3].append(z)
+            m = FENCE.match(z)
+            if m and m.group(1)[0] == fence[0] and len(m.group(1)) >= fence[1] and s == m.group(1):
+                roh.append((fence[2], _norm(" ".join(fence[3]))))
+                fence = None
+            continue
+        m = FENCE.match(z)
+        if m:
+            abschluss()
+            fence = (m.group(1)[0], len(m.group(1)), i, [z])
+            continue
+        if not s or UEBERSCHRIFT.match(s) or TRENNER.match(z):
             abschluss()
         elif s.startswith("|"):
             abschluss()
@@ -74,6 +89,9 @@ def zerlege(pfad: str, text: str, start: int = 1) -> list[Einheit]:
             abschluss()
             aktuell = (i, "absatz", [s])
     abschluss()
+    if fence:  # nicht geschlossener Block: trotzdem als eine Einheit erhalten
+        roh.append((fence[2], _norm(" ".join(fence[3]))))
+        roh.sort(key=lambda r: r[0])
     return [Einheit(f"I-{start + n:04d}", pfad, zl, t) for n, (zl, t) in enumerate(roh)]
 
 
