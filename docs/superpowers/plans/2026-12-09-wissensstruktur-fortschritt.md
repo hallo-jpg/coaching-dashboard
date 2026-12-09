@@ -62,3 +62,8 @@ Task 6: implementer DONE a20862e (29 findings real repo); review dispatched
 Task 6: review Approved (0 Critical; 1 Important = CLAUDE.md:40 "/coach neues FTP: 318W" example — already known from T4, Ruling: handled in T9 by rewording the example — pre-existing T4 pattern, not T6 code — cost if wrong: T10 blocks commits until reworded)
 Task 6: minor (deferred → T9/T10): test_pruefe_repo_heute_rot COACH_MEMORY assertion loose + cwd-dependent (T9 replaces test); `.`-prefixed tokens (.claude/skills/coach/…) skipped by pruefe_verweise = false negative; rglob walks .git; `in_zonen_tabelle and False`; `| LIT |` table rows no longer checked; profil zone rows "| Z1 Easy |" not matched by _ZONE; pruefe_abgeloest in_tabelle persists to next heading
 Task 6: complete (commits a78c04e..a20862e, review clean)
+Task 7: BASE 3d38f94, dispatching implementer
+Task 7: implementer DONE 5dc5d31; review dispatched
+Task 7: review Approved (0 Critical/Important)
+Task 7: minor (deferred): Y-column rename/copy field parsing; /usr/bin/git, (git commit), bash -c not detected (fail-open, per ruling); argparse error exit 2 on misconfig; no direct main(--hook) stdin test. Ruling: whole-tree status may block a pipeline commit only if a checked file is dirty+red in the same checkout — routines run in fresh containers with clean trees — cost if wrong: one routine commit retried after fix.
+Task 7: complete (commits 3d38f94..5dc5d31, review clean)
