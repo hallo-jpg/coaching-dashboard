@@ -1,7 +1,9 @@
 """Tests für consistency_check.py – Kennzahlen gegen den Kennzahlen-Block in athlete/profil.md."""
 import pytest
 
-from consistency_check import Befund, lade_kennzahlen, pruefe_kennzahlen
+from datetime import date
+
+from consistency_check import Befund, kw_zeilen_ab, lade_kennzahlen, pruefe_abgeleitet, pruefe_kennzahlen
 
 PROFIL = """# Profil
 
@@ -104,3 +106,70 @@ def test_prozent_umrechnung_ist_keine_nennung(kz):
     assert befunde(kz, "~55% FTP = 174W") == []
     assert befunde(kz, "60–72% HFmax = 123–148 bpm") == []
     assert len(befunde(kz, "FTP = 305")) == 1
+
+
+# --- Task 5: abgeleitete Werte ---
+
+def _abg(zeilen, kz):
+    return pruefe_abgeleitet({"x.md": zeilen}, kz)
+
+
+def test_prozent_watt_passt(kz):
+    assert _abg("LIT auf der Rolle mit **60 % FTP** (bei FTP 310 = **186W**)", kz) == []
+
+
+def test_prozent_watt_falsch(kz):
+    b = _abg("mit **60% FTP = 180W** planen", kz)
+    assert len(b) == 1
+    assert "186" in b[0].text and "180" in b[0].text
+
+
+def test_zielwatt_tabelle(kz):
+    ok = "| SwSp (Sweetspot) | 89% | 276W | 85–95rpm |\n| HIT_EB (VO2max Dauer) | 106–112% | 329–347W | 100–110rpm |"
+    assert _abg(ok, kz) == []
+    assert len(_abg("| MIT (Schwelle) | 101% | 305W | frei |", kz)) == 1
+    assert _abg("| LIT (Grundlage) | **60%** | **186W** | frei |", kz) == []
+
+
+def test_lit_zeile(kz):
+    assert _abg("| Do | 🚴 LIT 45min–2h – 186W (Rolle) | 72 |", kz) == []
+    assert len(_abg("| Mo | 🚴 LIT 1h – 180W (Rolle) |", kz)) == 1
+    assert _abg("Beine schwer: 55 % (170W)", kz) == []
+    assert _abg("🕓 LIT 1h – 180W (alt)", kz) == []
+
+
+def test_keine_ftp_prozente(kz):
+    assert _abg("Dateien innerhalb ±0,6 % (Gesamt-Ø 214,0 vs. 213,3W)", kz) == []
+    assert _abg("~48 % KH", kz) == []
+
+
+def test_laufzonen(kz):
+    ok = "Z1 7:25–8:40 · Z2 6:55–7:25 · Z3 6:10–6:40 · Z4 5:25–6:10 /km"
+    assert _abg(ok, kz) == []
+    assert len(_abg("Z4 5:20–6:10/km", kz)) == 1
+    assert _abg("100% = 6:28/km", kz) == []
+    assert len(_abg("100% = 6:03/km", kz)) == 1
+
+
+KW = """# KW50
+
+## Wochenplan
+
+| Tag | Einheit | TSS | Dauer | Kern | Notiz |
+|---|---|---|---|---|---|
+| Mo | 🚴 LIT 1h – 180W | 50 | 1h | | |
+| Mi | 🚴 LIT 1h – 186W | 50 | 1h | | |
+| **Total** | | 100 | | | |
+
+## Warum
+LIT 1h – 180W alt
+"""
+
+
+def test_kw_zeilen_ab_vergangene_tage(kz):
+    roh = KW.replace("| Mi | 🚴 LIT 1h – 186W", "| Do | 🚴 LIT 1h – 186W")
+    assert len(_abg(roh, kz)) == 2
+    neu = kw_zeilen_ab(roh, 50, date(2026, 12, 9))
+    assert len(neu.splitlines()) == len(roh.splitlines())
+    assert "| Mo |" not in neu and "| Do |" in neu and "**Total**" in neu
+    assert _abg(neu, kz) == []
