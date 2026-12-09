@@ -4,6 +4,15 @@
 
 ---
 
+
+## 9. Dezember 2026 – LIT auf der Rolle = 60 % FTP
+
+**Anlass:** Beim Design der Wissensstruktur fiel ein Widerspruch auf: `COACH_MEMORY` „60 % FTP = 180W“ (stimmte bei
+FTP 300), `profil.md` seit dem FTP-Update „180W fest, empirisch, 58 %“. **Stefan:** „%-FTP macht doch viel mehr Sinn“ –
+entschieden: **60 % FTP**, bei 310W = 186W; HF > 150 auf langen Einheiten → 55 % (170W).
+**Umgesetzt:** Do 10.12. LIT bis 2h neu angelegt (60 %, Load 72 statt 67, Fueling-Note neu), alte Events gelöscht ·
+`kw50.md` Do + Total ~374 · `kw52.md` Mo, `kw1.md` Do auf 186W · `profil.md` Zielwatt-Tabelle · COACH_MEMORY 6 ersetzt.
+
 ## 8. Dezember 2026 – 5-km-Test KW05/27: Szenarien + Stefans Ziel
 
 Prognose aus Stefans Zahlen (Rechenweg): Riegel aus 1,5 km (8:10) → 29:14 · aus VO2max-3min (~5:30, 92–94 %) →

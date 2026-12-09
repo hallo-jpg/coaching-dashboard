@@ -157,15 +157,15 @@ Ab KW10 wird der Frühjahrsplan **rückwärts von der Étape** gerechnet (Rahmen
 
 | Workout-Typ | % FTP | Zielwatt | Kadenz |
 |---|---|---|---|
-| LIT (Grundlage) | 58% | **180W** | frei |
+| LIT (Grundlage) | **60%** | **186W** | frei |
 | SwSp (Sweetspot) | 89% | 276W | 85–95rpm |
 | KA (Kraftausdauer) | 91% | 282W | **55rpm** Intervall / 65rpm Pause |
 | MIT (Schwelle) | 101% | 313W | frei |
 | HIT_EB (VO2max Dauer) | 106–112% | 329–347W | 100–110rpm |
 | HIT_IE (VO2max Intervall) | 125% | 388W | 100–110rpm |
 
-*LIT ist ein **empirischer** Wert, kein FTP-Prozentsatz: Stefan fährt auf der Rolle faktisch 176–186W
-(COACH_MEMORY 6). Bleibt bei 180W, auch wenn 55 % FTP rechnerisch 171W wären.*
+*LIT auf der Rolle = **60 % FTP** (Stefan, 9.12.2026) – skaliert mit der FTP. HF driftet auf langen Einheiten
+über 150 → 55 % (170W). Details COACH_MEMORY 6.*
 *⚠️ Erste Kontrolle der neuen Zonen: die SwSp 3×20 @ 275W in KW47 liefen bei RPE 7-8-8 und +11 bpm Drift –
 mit FTP 310 sind das 88,7 %, also das untere Ende des Sweetspot-Bands. Läuft die erste SwSp-Einheit mit 276W
 spürbar schwerer als erwartet, ist 310 zu hoch gegriffen; der Test KW05/27 entscheidet.*

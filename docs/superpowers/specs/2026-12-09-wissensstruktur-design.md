@@ -118,8 +118,8 @@ ein Datum vor dem `gültig_seit` der Kennzahl …) sind erlaubt – genaue Regel
 FTP-Update (Test KW05/27) keine Altlasten hinterlässt:
 - „X% FTP … Y W“ in einer Zeile → Y muss X % × `ftp_w` sein (Toleranz ±2 W bzw. Rundung auf 5 W).
 - Laufzonen-Paces und „100% = m:ss/km“ → aus `schwellenpace` gerechnet (Zonengrenzen aus `profil.md`).
-- Werte, die **bewusst nicht** aus der FTP folgen (LIT Rolle 180 W, empirisch), sind eigene Kennzahlen im Block
-  (`lit_rolle_w`) und werden als solche geprüft – nicht als Prozentwert.
+- LIT auf der Rolle ist **60 % FTP** (Stefan, 9.12.2026 – vorher widersprüchlich „60 % = 180 W“ / „58 %, 180 W
+  fest“). Kennzahl `lit_rolle_pct = 60`; jede LIT-Wattangabe in geprüften Dateien wird daraus nachgerechnet.
 - Die Tabelle „Workout-Zielwattwerte“ in `profil.md` wird ebenfalls nachgerechnet.
 
 **b) Abgelöste Begriffe.** Eine Liste in der Zuständigkeitskarte: Begriff → ersetzt durch → seit.
@@ -203,6 +203,7 @@ Warmup-Ausnahmen aus dem Warmup-Check. Damit ist es kein Widerspruch mehr, sonde
 ## Was Stefan entschieden hat
 
 - Konnektor nicht verfolgen.
+- LIT auf der Rolle = 60 % FTP, skaliert mit der FTP (9.12., bereits umgesetzt).
 - Weg B.
 - Qualität vor Kürze; Änderungen müssen überall nachgezogen werden.
 
@@ -214,7 +215,7 @@ Warmup-Ausnahmen aus dem Warmup-Check. Damit ist es kein Widerspruch mehr, sonde
 - CLAUDE.md-KW-Abweichung nur als Hinweis.
 - Akte, Archiv, Fortschritt bleiben unangetastet.
 - Trennlinie: Methodik bleibt im Skill, Stefan-Spezifisches ins Memory.
-- Abgeleitete Werte (Watt aus %FTP, Laufzonen aus Schwellenpace) werden mitgeprüft; LIT 180 W wird eigene Kennzahl.
+- Abgeleitete Werte (Watt aus %FTP, Laufzonen aus Schwellenpace) werden mitgeprüft.
 - Hook blockiert nur Commits mit geprüften Dateien; GitHub-Actions-Schritt als sichtbares Warnsignal ohne
   Build-Stopp.
 - `KA_1x10` bleibt in der Bibliothek, wird dokumentierte Ausnahme.

@@ -508,13 +508,15 @@ Gilt als Entwarnung auf Nachfrage, **nicht als Empfehlung**: Standard bleibt, wa
 der ⛽-Note steht. Keine Gewohnheit daraus machen (Stefan, 9.12.: „das war nur eine
 generelle Frage“).
 
-### 🚴 LIT-Vorgabe auf der Rolle = 60% FTP / 180W (Stefan, 1.11.2026)
-Die `.zwo`-Bibliothek gibt LIT mit **55% = 165W** vor, Stefan fährt faktisch **176–186W** (3.10. 177 · 11.10. 181 ·
-17.10. 186 · 24.10. 181 · 27.10. 176 · 1.11. 181). Dadurch rechnete intervals.icu für geplante LIT-Einheiten
-~18% zu wenig Load (Sa 2h30: Soll 76 vs. real 91) – Plan, Dashboard-Soll und Realität liefen auseinander.
-**Anwenden:** LIT auf der Rolle mit **60% FTP = 180W** planen (obere Hälfte Z2, Zone endet bei 62% = 186W), nicht
-mit 55%. Die `.zwo`-Dateien in `Workout-Library/` sind unverändert bei 55% – bei Verwendung über `workout_steps`
-mit 60% ersetzen oder die Load-Abweichung im Plan benennen. Driftet die HF auf langen Einheiten über 150: 170W.
+### 🚴 LIT auf der Rolle = 60 % FTP – skaliert mit der FTP (Stefan, 1.11. / 9.12.2026)
+**Anwenden:** LIT auf der Rolle mit **60 % FTP** planen (bei FTP 310 = **186W**), im Workout als `power_pct: 60`,
+nicht mit den 55 % der `.zwo`-Bibliothek (dort unverändert – bei Verwendung über `workout_steps` auf 60 % setzen oder
+die Load-Abweichung im Plan benennen). Im Namen den aktuellen Wattwert nennen. Driftet die HF auf langen Einheiten
+über 150 oder sind die Beine schwer: 55 % (170W).
+**Warum:** Stefan fuhr LIT faktisch bei 59–62 % (176–186W bei FTP 300, HF Ø 131–138); mit 55 % rechnete intervals.icu
+~18 % zu wenig Load (Sa 2h30: Soll 76 vs. real 91). Prozent statt fester Watt, weil die LIT-Intensität mit der
+Leistungsfähigkeit wächst (Stefan, 9.12.: „%-FTP macht viel mehr Sinn“). Nach dem FTP-Update 29.11. stand
+zwischenzeitlich „180W fest / 58 %“ in `profil.md` und „60 % = 180W“ hier – beides abgelöst.
 
 ### 🥶 Lange Einheiten im Winter auf die Rolle – draußen ist bei Kälte nach ~1h45 Schluss (6.12.2026)
 Sa 5.12. stand LIT 3h30 auf der Rolle im Plan, Stefan fuhr stattdessen draußen und war nach **1h44 / 47 km** fertig
@@ -528,7 +530,7 @@ zugute. Nebenbefund: draußen liegen 20–25 % der Zeit in Z4 (Anstiege, Wind) �
 normal und **kein** Sweetspot-Drift.
 
 **Kein Warm-up bei LIT (Stefan, 16.11.2026):** LIT-Radeinheiten – egal ob 1h oder lang – ohne Warm-up-/Cooldown-Rampe
-planen, **direkt mit 180W einsteigen** (ein einziger Steady-Schritt). Warm-up nur vor Qualität (SwSp/HIT/Test).
+planen, **direkt mit 60 % FTP einsteigen** (ein einziger Steady-Schritt). Warm-up nur vor Qualität (SwSp/HIT/Test).
 Gilt auch für schon geplante, noch nicht gefahrene Einheiten – das „nicht anpassen" vom 16.11. bezog sich nur auf die Einheit
 des Tages (Stefan, 16.11.). Umgesetzt KW47 Sa LIT 3h.
 
