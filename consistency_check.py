@@ -6,10 +6,15 @@ abweichendem Wert. Zeilen mit dem Marker 🕓 sind bewusst Historie und werden �
 Schlüssel ohne verlässliches Label (kraft_modell, kadenz_ziel) haben kein Muster.
 """
 import argparse
+import fnmatch
+import json
 import re
+import shlex
+import subprocess
 import sys
 from dataclasses import dataclass
 from datetime import date, timedelta
+from typing import Callable
 from pathlib import Path
 
 from fueling_check import TAGE, _week_monday
@@ -350,12 +355,90 @@ def pruefe_repo(root: Path, today: date) -> tuple[list[Befund], list[str]]:
     return befunde, [hinweis] if hinweis else []
 
 
+def _ist_commit(befehl: str) -> bool:
+    """Enthält der Shell-Befehl ein `git [Optionen] commit`? (Fail-safe: lieber zu viel erkennen.)"""
+    for segment in re.split(r"&&|\|\||[;|\n]", befehl):
+        try:
+            tok = shlex.split(segment)
+        except ValueError:
+            tok = segment.split()
+        for i, t in enumerate(tok):
+            if t != "git":
+                continue
+            j = i + 1
+            while j < len(tok) and tok[j].startswith("-"):
+                j += 2 if tok[j] in ("-C", "-c", "--git-dir", "--work-tree", "--namespace") else 1
+            if j < len(tok) and tok[j] == "commit":
+                return True
+    return False
+
+
+def hook(stdin_json: str, root: Path, today: date, status: Callable[[], list[str]]) -> tuple[int, str]:
+    """PreToolUse-Hook auf Bash: (0, "") = durchlassen, (2, Meldung) = `git commit` blockieren."""
+    try:
+        befehl = json.loads(stdin_json)["tool_input"]["command"]
+    except (ValueError, KeyError, TypeError):
+        return 0, ""
+    if not isinstance(befehl, str) or not _ist_commit(befehl):
+        return 0, ""
+    pfade = status()
+    try:
+        geprueft = set(gepruefte_dateien(root, today))
+        betroffen = [p for p in pfade if p in geprueft]
+        if not betroffen:
+            return 0, ""
+        befunde, _ = pruefe_repo(root, today)
+    except Exception as e:  # fail closed, sobald eine geprüfte Datei betroffen sein kann
+        if not any(fnmatch.fnmatch(p, m) for p in pfade for m in GEPRUEFT):
+            return 0, ""
+        return 2, f"Konsistenz-Check abgestürzt ({type(e).__name__}: {e}) – Commit blockiert. Check reparieren, dann erneut committen."
+    if not befunde:
+        return 0, ""
+    zeilen = [f"[WIDERSPRUCH] {b.datei}:{b.zeile} – {b.text}" for b in befunde]
+    return 2, "\n".join(
+        ["Commit blockiert: die geprüften Dateien enthalten Widersprüche."] + zeilen
+        + ["Den Wert an jeder genannten Stelle korrigieren oder die einzige Quelle ändern "
+           "(Kennzahlen-Block in athlete/profil.md bzw. Begriffs-Tabelle in CLAUDE.md), dann erneut committen."]
+    )
+
+
+def status_pfade(roh: str) -> list[str]:
+    """Pfade aus `git status --porcelain=v1 -z` (bei Umbenennung der neue Pfad)."""
+    felder = roh.split("\0")
+    out, i = [], 0
+    while i < len(felder):
+        f = felder[i]
+        i += 1
+        if len(f) < 4:
+            continue
+        out.append(f[3:])
+        if f[0] in "RC":
+            i += 1  # alter Pfad
+    return out
+
+
+def _git_status(root: Path) -> list[str]:
+    try:
+        r = subprocess.run(["git", "status", "--porcelain=v1", "-z", "--untracked-files=all"],
+                           cwd=root, capture_output=True, text=True, check=True)
+    except (OSError, subprocess.CalledProcessError):
+        return []
+    return status_pfade(r.stdout)
+
+
 def main(argv: list[str]) -> int:
     ap = argparse.ArgumentParser(description="Konsistenz-Check der Wissensstruktur")
     ap.add_argument("--root", default=str(Path(__file__).resolve().parent))
     ap.add_argument("--today", default=None, help="YYYY-MM-DD (Test)")
+    ap.add_argument("--hook", action="store_true", help="PreToolUse-Hook: JSON auf stdin, Exit 2 blockiert")
     args = ap.parse_args(argv)
     today = date.fromisoformat(args.today) if args.today else date.today()
+    if args.hook:
+        root = Path(args.root)
+        code, meldung = hook(sys.stdin.read(), root, today, lambda: _git_status(root))
+        if meldung:
+            print(meldung, file=sys.stderr)
+        return code
     befunde, hinweise = pruefe_repo(Path(args.root), today)
     for b in befunde:
         print(f"[WIDERSPRUCH] {b.datei}:{b.zeile} – {b.text}")

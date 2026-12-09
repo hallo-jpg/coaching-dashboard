@@ -7,8 +7,9 @@ import shutil
 from pathlib import Path
 
 from consistency_check import (
-    GEPRUEFT, Befund, gepruefte_dateien, kw_hinweis, kw_zeilen_ab, lade_abgeloest, lade_kennzahlen, main,
+    GEPRUEFT, Befund, gepruefte_dateien, hook, kw_hinweis, kw_zeilen_ab, lade_abgeloest, lade_kennzahlen, main,
     pruefe_abgeleitet, pruefe_abgeloest, pruefe_kennzahlen, pruefe_repo, pruefe_verweise,
+    status_pfade,
 )
 
 PROFIL = """# Profil
@@ -291,3 +292,79 @@ def test_main_exit_codes(tmp_path, capsys):
     (root / "COACH_MEMORY.md").write_text("FTP 305\n")
     assert main(["--root", str(root), "--today", "2026-12-09"]) == 1
     assert "[WIDERSPRUCH] COACH_MEMORY.md:1" in capsys.readouterr().out
+
+
+# --- Hook-Modus -------------------------------------------------------------
+
+HEUTE = date(2026, 12, 9)
+
+
+def _mini_repo(tmp_path, rot, profil=PROFIL):
+    root = tmp_path / "mini"
+    (root / "athlete").mkdir(parents=True)
+    (root / "athlete" / "profil.md").write_text(profil)
+    (root / "CLAUDE.md").write_text(CLAUDE_MD + "\n| **Aktuelle KW** | KW50 |\n")
+    (root / "COACH_MEMORY.md").write_text("FTP 305\n" if rot else "FTP 310\n")
+    (root / "data").mkdir()
+    (root / "data" / "coros_wellness.json").write_text("{}")
+    return root
+
+
+def _cmd(befehl):
+    import json
+    return json.dumps({"tool_input": {"command": befehl}})
+
+
+def test_hook_kein_commit(tmp_path):
+    root = _mini_repo(tmp_path, rot=True)
+    assert hook(_cmd("git status"), root, HEUTE, lambda: ["COACH_MEMORY.md"]) == (0, "")
+
+
+def test_hook_kein_commit_git_log_grep(tmp_path):
+    root = _mini_repo(tmp_path, rot=True)
+    assert hook(_cmd("git log --oneline"), root, HEUTE, lambda: ["COACH_MEMORY.md"])[0] == 0
+    assert hook(_cmd("git log --grep commit"), root, HEUTE, lambda: ["COACH_MEMORY.md"])[0] == 0
+
+
+def test_hook_git_option_vor_commit(tmp_path):
+    root = _mini_repo(tmp_path, rot=True)
+    assert hook(_cmd("git -C /x commit -m y"), root, HEUTE, lambda: ["COACH_MEMORY.md"])[0] == 2
+
+
+def test_hook_commit_ohne_gepruefte_dateien(tmp_path):
+    root = _mini_repo(tmp_path, rot=True)
+    code, msg = hook(_cmd("git add data/coros_wellness.json && git commit -m x"), root, HEUTE,
+                     lambda: ["data/coros_wellness.json"])
+    assert (code, msg) == (0, "")
+
+
+def test_hook_add_und_commit_in_einem_befehl(tmp_path):
+    root = _mini_repo(tmp_path, rot=True)
+    code, msg = hook(_cmd("git add COACH_MEMORY.md && git commit -m x"), root, HEUTE,
+                     lambda: ["COACH_MEMORY.md"])
+    assert code == 2
+    assert "WIDERSPRUCH" in msg and "COACH_MEMORY.md:1" in msg
+    assert "blockiert" in msg
+
+
+def test_hook_gruen(tmp_path):
+    root = _mini_repo(tmp_path, rot=False)
+    assert hook(_cmd("git commit -m x"), root, HEUTE, lambda: ["COACH_MEMORY.md"]) == (0, "")
+
+
+def test_hook_absturz_fail_closed(tmp_path):
+    root = _mini_repo(tmp_path, rot=False, profil="# Profil\n")
+    code, msg = hook(_cmd("git commit -m x"), root, HEUTE, lambda: ["COACH_MEMORY.md"])
+    assert code == 2 and msg.startswith("Konsistenz-Check abgestürzt")
+    assert hook(_cmd("git commit -m x"), root, HEUTE, lambda: ["data/coros_wellness.json"]) == (0, "")
+
+
+def test_hook_ungueltiges_json(tmp_path):
+    root = _mini_repo(tmp_path, rot=True)
+    assert hook("kein json", root, HEUTE, lambda: ["COACH_MEMORY.md"]) == (0, "")
+    assert hook("{}", root, HEUTE, lambda: ["COACH_MEMORY.md"]) == (0, "")
+
+
+def test_status_pfade_rename_und_untracked():
+    roh = "R  neu.md\0alt.md\0?? planung/kw52.md\0 M COACH_MEMORY.md\0"
+    assert status_pfade(roh) == ["neu.md", "planung/kw52.md", "COACH_MEMORY.md"]
