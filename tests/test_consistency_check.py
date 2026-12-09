@@ -3,7 +3,13 @@ import pytest
 
 from datetime import date
 
-from consistency_check import Befund, kw_zeilen_ab, lade_kennzahlen, pruefe_abgeleitet, pruefe_kennzahlen
+import shutil
+from pathlib import Path
+
+from consistency_check import (
+    GEPRUEFT, Befund, gepruefte_dateien, kw_hinweis, kw_zeilen_ab, lade_abgeloest, lade_kennzahlen, main,
+    pruefe_abgeleitet, pruefe_abgeloest, pruefe_kennzahlen, pruefe_repo, pruefe_verweise,
+)
 
 PROFIL = """# Profil
 
@@ -173,3 +179,115 @@ def test_kw_zeilen_ab_vergangene_tage(kz):
     assert len(neu.splitlines()) == len(roh.splitlines())
     assert "| Mo |" not in neu and "| Do |" in neu and "**Total**" in neu
     assert _abg(neu, kz) == []
+
+
+def test_lit_fenster_endet_am_trenner(kz):
+    assert _abg("| Mo | 🚴 LIT 1h + Di SwSp 275W |", kz) == []
+    assert _abg("| Mo | 🚴 LIT 1h · MIT 305W |", kz) == []
+    assert len(_abg("| Mo | 🚴 LIT 1h – 180W + Di SwSp 275W |", kz)) == 1
+
+
+def test_laufzonen_nur_pace_zeilen(kz):
+    assert _abg("| Z2 2:00–3:00 | Dauer |", kz) == []
+    assert len(_abg("| Z4 | 5:20–6:10 | /km |", kz)) == 1
+    tab = "## Laufzonen\n\n| Zone | Pace |\n|---|---|\n| Z4 5:20–6:10 | schnell |\n\n| Z2 2:00–3:00 | Dauer |\n"
+    assert len(_abg(tab, kz)) == 1
+
+
+def test_kw_zeilen_ab_unterabschnitt_beendet_plan_nicht(kz):
+    roh = "## Wochenplan\n\n### Details\n| Do | 🚴 LIT 1h – 180W | 50 |\n\n## Warum\nLIT 1h – 180W alt\n"
+    neu = kw_zeilen_ab(roh, 50, date(2026, 12, 9))
+    assert "| Do |" in neu and "alt" not in neu and "### Details" in neu
+
+
+CLAUDE_MD = """# X
+
+### Abgelöste Begriffe (der Check blockiert sie außerhalb von 🕓-Zeilen)
+
+| Begriff | ersetzt durch | seit |
+|---|---|---|
+| Kraft A | Kraft O / Kraft L | 2026-11-29 |
+| Kraft B | Kraft O / Kraft L | 2026-11-29 |
+
+## Weiter
+"""
+
+
+def _ab(text):
+    return pruefe_abgeloest({"x.md": text}, lade_abgeloest(CLAUDE_MD))
+
+
+def test_abgeloest_kraft():
+    assert lade_abgeloest(CLAUDE_MD)[0] == ("Kraft A", "Kraft O / Kraft L", "2026-11-29")
+    assert len(_ab("2× pro Woche Kraft A + B")) == 1
+    assert len(_ab("| Mo | 🚴 LIT locker (Rolle) + 💪 Kraft A |")) == 1
+    assert _ab("Kraft O ohne Beine") == []
+    assert _ab("🕓 bis 28.11. Kraft A/B") == []
+    assert len(_ab("Kraft A/B")) == 1
+    assert pruefe_abgeloest({"CLAUDE.md": CLAUDE_MD}, lade_abgeloest(CLAUDE_MD)) == []
+
+
+def test_verweise(tmp_path):
+    (tmp_path / "modules").mkdir()
+    (tmp_path / "modules" / "retro.md").write_text("x")
+    (tmp_path / "Workout-Library").mkdir()
+    (tmp_path / "Workout-Library" / "a.zwo").write_text("x")
+    v = lambda t: pruefe_verweise({"x.md": t}, tmp_path)
+    assert v("siehe `modules/retro.md`") == []
+    assert len(v("siehe `modules/fehlt.md`")) == 1
+    assert v("`planung/kw[N].md` und `/Users/stefan/x.py` und `a b.md`") == []
+    assert v("`a.zwo`") == []
+    assert v("`retro.md` und `.zwo`") == []
+    assert len(v("`fehlt.md`")) == 1
+    assert v("https://x.de/y.html") == []
+    # IDs: erst prüfen, wenn COACH_MEMORY.md Überschriften hat
+    assert v("R-2.1") == []
+    (tmp_path / "COACH_MEMORY.md").write_text("### R-1.1 Titel\n")
+    assert len(v("R-2.1")) == 1
+    assert v("R-1.1") == []
+    (tmp_path / "COACH_MEMORY_HINTERGRUND.md").write_text("### H-1.1 x\n### H-3.3 y\n")
+    (tmp_path / "COACH_MEMORY_HINTERGRUND.md").write_text("### H-1.1 x\n")
+    assert len(v("H-9.9")) == 1
+    assert v("H-1.1") == []
+    (tmp_path / "COACH_MEMORY_HINTERGRUND.md").write_text("### H-1.1 x\n### H-3.3 y\n")
+    assert len(v("")) == 1  # H-3.3 ohne R-3.3
+
+
+def test_kw_hinweis():
+    t = "| **Aktuelle KW** | KW50 (7. – 13. Dezember 2026) · Block 2 |"
+    assert kw_hinweis(t, date(2026, 12, 9)) is None
+    assert "KW50" in kw_hinweis(t, date(2026, 12, 14))
+
+
+def _repo(tmp_path):
+    root = tmp_path / "repo"
+    for muster in GEPRUEFT + ["COACH_MEMORY_HINTERGRUND.md"]:
+        for f in Path(".").glob(muster):
+            ziel = root / f
+            ziel.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(f, ziel)
+    return root
+
+
+def test_pruefe_repo_heute_rot(tmp_path):
+    root = _repo(tmp_path)
+    befunde, _ = pruefe_repo(root, date(2026, 12, 9))
+    def da(datei, teil):
+        return any(b.datei.endswith(datei) and teil in b.text for b in befunde)
+    assert da("SKILL.md", "FTP 305")
+    assert da("SKILL.md", "Kraft A")
+    assert da("COACH_MEMORY.md", "Kraft A")
+    assert da("kw51.md", "Kraft A")
+    assert "planung/kw50.md" in gepruefte_dateien(root, date(2026, 12, 9))
+    assert "planung/kw1.md" in gepruefte_dateien(root, date(2026, 12, 9))
+
+
+def test_main_exit_codes(tmp_path, capsys):
+    root = tmp_path
+    (root / "athlete").mkdir()
+    (root / "athlete" / "profil.md").write_text(PROFIL)
+    (root / "CLAUDE.md").write_text(CLAUDE_MD + "\n| **Aktuelle KW** | KW50 |\n")
+    assert main(["--root", str(root), "--today", "2026-12-09"]) == 0
+    (root / "COACH_MEMORY.md").write_text("FTP 305\n")
+    assert main(["--root", str(root), "--today", "2026-12-09"]) == 1
+    assert "[WIDERSPRUCH] COACH_MEMORY.md:1" in capsys.readouterr().out

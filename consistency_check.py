@@ -5,9 +5,12 @@ zitieren. Dieser Check findet gekennzeichnete Nennungen ("FTP 305", "LTHR 179") 
 abweichendem Wert. Zeilen mit dem Marker 🕓 sind bewusst Historie und werden übersprungen.
 Schlüssel ohne verlässliches Label (kraft_modell, kadenz_ziel) haben kein Muster.
 """
+import argparse
 import re
+import sys
 from dataclasses import dataclass
 from datetime import date, timedelta
+from pathlib import Path
 
 from fueling_check import TAGE, _week_monday
 
@@ -96,6 +99,7 @@ _PROZ_WATT = re.compile(r"(?<![\d,.])" + _BEREICH + r"\s?%\s?FTP\b[^|\n]{0,25}?(
 # Tabelle: | 106–112% | 329–347W |
 _TAB_PROZ_WATT = re.compile(r"\|\s*\**" + _BEREICH + r"\s?%\**\s*\|\s*\**(\d{3})(?:[–-](\d{3}))?\s?W\**\s*\|")
 _LIT = re.compile(r"\bLIT\b")
+_LIT_ENDE = re.compile(r"[+·|]|\b(?:SwSp|MIT|HIT|KA)\b")   # nächster Trenner / andere Einheit beendet das LIT-Fenster
 _WATT = re.compile(r"(?<![\d,.])(\d{3})\s?W\b")
 _ZONE = re.compile(r"Z([1-4])[\s:|*]*(\d:\d\d)\s*[–-]\s*(\d:\d\d)")
 _HUNDERT = re.compile(r"100\s?%\s?=\s?(\d:\d\d)")
@@ -135,7 +139,11 @@ def pruefe_abgeleitet(dateien: dict[str, str], kz: dict[str, str]) -> list[Befun
         in_zonen_tabelle = False
         for nr, zeile in enumerate(text.splitlines(), 1):
             if zeile.startswith("#"):
-                in_zonen_tabelle = False
+                in_zonen_tabelle = "laufzonen" in zeile.lower()
+            elif zeile.startswith("|") and re.search(r"/km|\bPace\b", zeile, re.I) and "---" not in zeile:
+                in_zonen_tabelle = True   # Kopfzeile einer Pace-Tabelle
+            elif not zeile.strip():
+                in_zonen_tabelle = in_zonen_tabelle and False
             if HISTORIE in zeile:
                 continue
             # 1. Prozent ↔ Watt
@@ -146,12 +154,16 @@ def pruefe_abgeleitet(dateien: dict[str, str], kz: dict[str, str]) -> list[Befun
             # 2. LIT-Watt
             if not re.search(r"55\s?%", zeile):
                 for lm in _LIT.finditer(zeile):
-                    wm = _WATT.search(zeile, lm.end(), lm.end() + 40)
+                    ende = lm.end() + 40
+                    em = _LIT_ENDE.search(zeile, lm.end(), ende)
+                    if em:
+                        ende = em.start()
+                    wm = _WATT.search(zeile, lm.end(), ende)
                     if wm and zeile[max(0, wm.start() - 4):wm.start()] != "FTP " and abs(int(wm.group(1)) - lit_w) > 2:
                         befunde.append(Befund(datei, nr, f"LIT {lit_pct} % FTP → {lit_w} W erwartet, {wm.group(1)} W gefunden"))
                         break
             # 3. Laufzonen
-            if "/km" in zeile or zeile.startswith("|"):
+            if "/km" in zeile or (in_zonen_tabelle and zeile.startswith("|")):
                 for m in _ZONE.finditer(zeile):
                     lo_off, hi_off = ZONEN_OFFSET[m.group(1)]
                     for gef, off in ((m.group(2), lo_off), (m.group(3), hi_off)):
@@ -173,7 +185,7 @@ def kw_zeilen_ab(text: str, kw: int, today: date) -> str:
     out = []
     im_plan = False
     for zeile in text.splitlines():
-        if zeile.startswith("#"):
+        if zeile.startswith("#") and not zeile.startswith("###"):
             im_plan = zeile.startswith("## Wochenplan")
             out.append(zeile if im_plan else "")
             continue
@@ -187,3 +199,170 @@ def kw_zeilen_ab(text: str, kw: int, today: date) -> str:
                 continue
         out.append(zeile)
     return "\n".join(out) + ("\n" if text.endswith("\n") else "")
+
+
+# --- Abgelöste Begriffe, Verweise, Gesamtlauf ---------------------------------------------
+
+ABGELOEST_UEBERSCHRIFT = "### Abgelöste Begriffe"
+
+
+def lade_abgeloest(claude_md: str) -> list[tuple[str, str, str]]:
+    """Liest die Tabelle unter '### Abgelöste Begriffe' in CLAUDE.md: (Begriff, ersetzt durch, seit)."""
+    out = []
+    im_block = False
+    for zeile in claude_md.splitlines():
+        if zeile.startswith("#"):
+            im_block = zeile.startswith(ABGELOEST_UEBERSCHRIFT)
+            continue
+        if im_block and zeile.startswith("|"):
+            z = [c.strip() for c in zeile.strip().strip("|").split("|")]
+            if len(z) >= 3 and z[0] != "Begriff" and not set(z[0]) <= set("-: "):
+                out.append((z[0], z[1], z[2]))
+    return out
+
+
+def pruefe_abgeloest(dateien: dict[str, str], begriffe: list[tuple[str, str, str]]) -> list[Befund]:
+    """Findet abgelöste Begriffe (Wortgrenzen) außerhalb von 🕓-Zeilen und der Begriffs-Tabelle selbst."""
+    befunde: list[Befund] = []
+    muster = [(b, ers, seit, re.compile(r"\b" + re.escape(b) + r"\b")) for b, ers, seit in begriffe]
+    for datei, text in dateien.items():
+        in_tabelle = False
+        for nr, zeile in enumerate(text.splitlines(), 1):
+            if zeile.startswith("#"):
+                in_tabelle = zeile.startswith(ABGELOEST_UEBERSCHRIFT)
+            if in_tabelle or HISTORIE in zeile:
+                continue
+            for b, ers, seit, m in muster:
+                if m.search(zeile):
+                    befunde.append(Befund(datei, nr, f"abgelöster Begriff „{b}“ (seit {seit}) → {ers}"))
+    return befunde
+
+
+_BACKTICK = re.compile(r"`([^`\n]+)`")
+_ENDUNG = re.compile(r"\.(?:md|py|zwo|json|html)$")
+_ID = re.compile(r"(?<![\w.-])([RH])-(\d+\.\d+)\b")
+_ID_UEBERSCHRIFT = re.compile(r"^###\s+([RH])-(\d+\.\d+)\b", re.M)
+VERWEIS_BASEN = ("", ".claude/skills/coach/")
+
+
+def _pfad_kandidat(tok: str) -> bool:
+    return bool(_ENDUNG.search(tok)) and not re.search(r"[$…<\[*\s]", tok) and not tok.startswith(("/", ".")) and "://" not in tok
+
+
+def _ueberschrift_ids(root: Path, name: str, art: str) -> set[str] | None:
+    f = root / name
+    if not f.is_file():
+        return None
+    ids = {m.group(2) for m in _ID_UEBERSCHRIFT.finditer(f.read_text(encoding="utf-8")) if m.group(1) == art}
+    return ids or None
+
+
+def pruefe_verweise(dateien: dict[str, str], root: Path) -> list[Befund]:
+    """Backtick-Pfade müssen existieren; R-/H-Verweise brauchen eine Überschrift (erst nach der Migration)."""
+    befunde: list[Befund] = []
+    r_ids = _ueberschrift_ids(root, "COACH_MEMORY.md", "R")
+    h_ids = _ueberschrift_ids(root, "COACH_MEMORY_HINTERGRUND.md", "H")
+    namen: set[str] | None = None   # Dateinamen im Repo, für Verweise ohne Verzeichnis (`profil.md`)
+    for datei, text in dateien.items():
+        for nr, zeile in enumerate(text.splitlines(), 1):
+            if HISTORIE in zeile:
+                continue
+            for m in _BACKTICK.finditer(zeile):
+                tok = m.group(1)
+                if not _pfad_kandidat(tok):
+                    continue
+                kandidaten = [root / (b + tok) for b in VERWEIS_BASEN]
+                if tok.endswith(".zwo"):
+                    kandidaten.append(root / "Workout-Library" / Path(tok).name)
+                if "/" not in tok:
+                    if namen is None:
+                        namen = {f.name for f in root.rglob("*") if f.is_file() and not {".git", ".superpowers"} & set(f.parts)}
+                    if tok in namen:
+                        continue
+                if not any(k.is_file() for k in kandidaten):
+                    befunde.append(Befund(datei, nr, f"Verweis `{tok}` existiert nicht"))
+            if _ID_UEBERSCHRIFT.match(zeile):
+                continue
+            for m in _ID.finditer(zeile):
+                art, nummer = m.groups()
+                ids = r_ids if art == "R" else h_ids
+                if ids is not None and nummer not in ids:
+                    ziel = "COACH_MEMORY.md" if art == "R" else "COACH_MEMORY_HINTERGRUND.md"
+                    befunde.append(Befund(datei, nr, f"Verweis {art}-{nummer}: keine Überschrift ### {art}-{nummer} in {ziel}"))
+    if h_ids is not None:
+        for nummer in sorted(h_ids):
+            if r_ids is None or nummer not in r_ids:
+                befunde.append(Befund("COACH_MEMORY_HINTERGRUND.md", 1, f"### H-{nummer} ohne passendes ### R-{nummer} in COACH_MEMORY.md"))
+    return befunde
+
+
+def kw_hinweis(claude_md: str, today: date) -> str | None:
+    """Hinweis, wenn die 'Aktuelle KW'-Zeile in CLAUDE.md nicht die ISO-Woche von today nennt."""
+    for zeile in claude_md.splitlines():
+        if "Aktuelle KW" in zeile:
+            m = re.search(r"\bKW\s?(\d{1,2})\b", zeile)
+            heute = today.isocalendar().week
+            if m and int(m.group(1)) != heute:
+                return f"CLAUDE.md nennt als aktuelle KW{int(m.group(1))}, heute ist KW{heute}"
+            return None
+    return None
+
+
+GEPRUEFT = [
+    "CLAUDE.md", "COACH_MEMORY.md", ".claude/skills/coach/SKILL.md", ".claude/skills/coach/modules/*.md",
+    "planung/checkins/ROUTINE.md", "athlete/profil.md", "planung/periodisierung.md",
+    "planung/langfristplan.md", "planung/workout_index.md", "planung/kw*.md",
+]
+
+
+def gepruefte_dateien(root: Path, today: date) -> dict[str, str]:
+    """Inhalte aller geprüften Dateien (relativ zu root). Fehlende werden übersprungen;
+    Wochenpläne nur ab der aktuellen Woche und nur der Wochenplan-Abschnitt ab heute."""
+    heute_montag = today - timedelta(days=today.weekday())
+    out: dict[str, str] = {}
+    for muster in GEPRUEFT:
+        for f in sorted(root.glob(muster)):
+            if not f.is_file():
+                continue
+            rel = f.relative_to(root).as_posix()
+            text = f.read_text(encoding="utf-8")
+            km = re.fullmatch(r"planung/kw(\d+)\.md", rel)
+            if km:
+                kw = int(km.group(1))
+                if _week_monday(kw, today) < heute_montag:
+                    continue
+                text = kw_zeilen_ab(text, kw, today)
+            out[rel] = text
+    return out
+
+
+def pruefe_repo(root: Path, today: date) -> tuple[list[Befund], list[str]]:
+    dateien = gepruefte_dateien(root, today)
+    kz = lade_kennzahlen((root / "athlete" / "profil.md").read_text(encoding="utf-8"))
+    claude_md = dateien.get("CLAUDE.md", "")
+    befunde = (
+        pruefe_kennzahlen(dateien, kz)
+        + pruefe_abgeleitet(dateien, kz)
+        + pruefe_abgeloest(dateien, lade_abgeloest(claude_md))
+        + pruefe_verweise(dateien, root)
+    )
+    hinweis = kw_hinweis(claude_md, today)
+    return befunde, [hinweis] if hinweis else []
+
+
+def main(argv: list[str]) -> int:
+    ap = argparse.ArgumentParser(description="Konsistenz-Check der Wissensstruktur")
+    ap.add_argument("--root", default=str(Path(__file__).resolve().parent))
+    ap.add_argument("--today", default=None, help="YYYY-MM-DD (Test)")
+    args = ap.parse_args(argv)
+    today = date.fromisoformat(args.today) if args.today else date.today()
+    befunde, hinweise = pruefe_repo(Path(args.root), today)
+    for b in befunde:
+        print(f"[WIDERSPRUCH] {b.datei}:{b.zeile} – {b.text}")
+    for h in hinweise:
+        print(f"[HINWEIS] {h}")
+    return 1 if befunde else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))
