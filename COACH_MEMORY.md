@@ -458,6 +458,23 @@ Gruppe kommt aus dem Workout-**Namen** (LIT/Grundlage · KA · SwSp/MIT/Schwelle
 deshalb immer mit einem dieser Kürzel benennen, sonst Befund „Gruppe nicht erkennbar". Ohne intervals.icu
 (offline, Key fehlt) wird übersprungen, nicht blockiert – dann steht ein `[HINWEIS]` in der Ausgabe.
 
+### 🍬 Pre-Workout-Snack: Gummibärchen sind okay (Stefan gefragt, 9.12.2026)
+
+Was einen Snack vor der Einheit problematisch macht, ist **Fett, Ballaststoffe,
+Eiweiß und Volumen** – Gummibärchen haben davon nichts (100 g = 77 g KH, 0 g Fett,
+0 g Ballaststoffe). Praktisch ein kaubares Gel. **~40 g = ~30 g KH** trifft genau die
+Vorgabe „30–45 min vorher: 20–30 g KH“. Nicht mehr als eine kleine Handvoll – 100 g
+auf einmal sind osmotisch unangenehm.
+
+Die Sorge vor dem Zuckereinbruch bei Snack 30–60 min vorher ist bekannt, aber der
+Effekt ist klein, vorübergehend und ohne belegten Leistungsnachteil; 15 min Warmup
+erledigen ihn. Bei HIT/VO2max noch weniger ein Thema als bei langen ruhigen Einheiten.
+
+Für Stefan zusätzlich passend: Qualitätseinheiten liegen abends, und sein Magen war
+im Herbst das Thema beim Schlafen – fettfrei und klein ist in einer Stunde durch.
+Marginal besser wären Banane oder Reiswaffel mit Honig (Kalium, weniger reine
+Saccharose), aber nur marginal: **nicht zum Thema machen.**
+
 ### 🚴 LIT-Vorgabe auf der Rolle = 60% FTP / 180W (Stefan, 1.11.2026)
 Die `.zwo`-Bibliothek gibt LIT mit **55% = 165W** vor, Stefan fährt faktisch **176–186W** (3.10. 177 · 11.10. 181 ·
 17.10. 186 · 24.10. 181 · 27.10. 176 · 1.11. 181). Dadurch rechnete intervals.icu für geplante LIT-Einheiten
