@@ -1,7 +1,8 @@
 # Regelinventar
 
-*Entwurf Task 2 (9.12.2026). Ziel/Art sind Vorschläge für die Migration (Task 8/9); offene Widersprüche
-stehen unten unter „Widersprüche“, die Fragen an Stefan in `.superpowers/sdd/2026-12-09-wissensstruktur/fragen-an-stefan.md`.*
+*Task 2 (9.12.2026). Ziel/Art sind die Zuordnung für die Migration (Task 8/9). Alle Widersprüche sind entschieden
+(unten unter „Widersprüche“, Stefans Antworten vom 9.12. eingearbeitet); was dadurch inhaltlich neu zu formulieren ist,
+steht unter „Inhaltliche Änderungen (Stefan 9.12.)“.*
 
 ## Legende
 
@@ -356,8 +357,8 @@ H-IDs folgen derselben Nummer wie die zugehörige Regel.
 | I-0259 | athlete/profil.md:135 | \| HIT / VO2max \| ✅ Gute Erfahrung indoor + outdoor (Ötztaler-Vorbereitung 2025) \| | athlete/profil.md | Profil |
 | I-0260 | athlete/profil.md:136 | \| Schwellenausdauer (MIT/SwSp) \| Gut, ausbaufähig \| | athlete/profil.md | Profil |
 | I-0261 | athlete/profil.md:137 | \| Kraftausdauer (KA) \| Eingeführt KW16 · aktiv \| | athlete/profil.md | Profil |
-| I-0262 | athlete/profil.md:138 | \| Zeitfahren (TT-Spezifik) \| 🎯 Primärfokus RadRace \| | athlete/profil.md | Profil |
-| I-0263 | athlete/profil.md:139 | \| Laktatclearance (LC) \| Einführung ab KW18 \| | athlete/profil.md | Profil |
+| I-0262 | athlete/profil.md:138 | \| Zeitfahren (TT-Spezifik) \| 🎯 Primärfokus RadRace \| | — Frage 7 | Gestrichen (Stefan) |
+| I-0263 | athlete/profil.md:139 | \| Laktatclearance (LC) \| Einführung ab KW18 \| | — Frage 7 | Gestrichen (Stefan) |
 | I-0264 | athlete/profil.md:140 | \| Laufen \| Solide Basis, Steigerungspotenzial \| | athlete/profil.md | Profil |
 | I-0265 | athlete/profil.md:146 | \| Z0 \| Recovery \| 0–160W \| 4–54 \| 9–44 \| | athlete/profil.md | Profil |
 | I-0266 | athlete/profil.md:147 | \| Z1 \| Base \| 161–192W \| 55–74 \| 44–47 \| | athlete/profil.md | Profil |
@@ -402,8 +403,8 @@ H-IDs folgen derselben Nummer wie die zugehörige Regel.
 | I-0305 | athlete/profil.md:244 | \| Canyon Aeroad (alt, ohne Powermeter) \| Indoor-Rad auf der Rolle \| – \| | athlete/profil.md | Profil |
 | I-0306 | athlete/profil.md:245 | \| **COROS DURA** \| Radcomputer – Aufzeichnung der XCadey-Leistung \| ANT+/BLE · geplante Workouts kommen automatisch an \| | athlete/profil.md | Profil |
 | I-0307 | athlete/profil.md:246 | \| Tacx Flux S \| Smart Trainer Indoor – liefert die Indoor-Leistung · **max. 4h am Stück** \| **MyWhoosh** (seit 17.10.2026, Tacx-App brach zu oft ab) \| | athlete/profil.md | Profil |
-| I-0308 | athlete/profil.md:247 | \| ~~4iiii Precision (Kurbel)~~ \| Altes Setup – Basis von FTP 305W (Test 4.4.2026) \| – \| | athlete/profil.md, athlete/fortschritt.md | Profil |
-| I-0309 | athlete/profil.md:248 | \| ~~Wahoo ELEMNT ROAM~~ \| **nicht mehr vorhanden** (Stand 21.9.2026) · ERG-Steuerung darüber hat ohnehin nicht gut funktioniert \| – \| | athlete/profil.md | Profil |
+| I-0308 | athlete/profil.md:247 | \| ~~4iiii Precision (Kurbel)~~ \| Altes Setup – Basis von FTP 305W (Test 4.4.2026) \| – \| | — Frage 9 | Gestrichen (Stefan) |
+| I-0309 | athlete/profil.md:248 | \| ~~Wahoo ELEMNT ROAM~~ \| **nicht mehr vorhanden** (Stand 21.9.2026) · ERG-Steuerung darüber hat ohnehin nicht gut funktioniert \| – \| | — Frage 9 | Gestrichen (Stefan) |
 | I-0310 | athlete/profil.md:249 | \| **COROS Pace 3** \| Laufen + Schlaf + HRV · geführte Intervall-Workouts kommen dort an \| COROS ↔ intervals.icu (automatisch) \| | athlete/profil.md | Profil |
 | I-0311 | athlete/profil.md:250 | \| TrainingPeaks \| Planung + PMC (CTL/ATL/TSB) \| – \| | athlete/profil.md | Profil |
 | I-0312 | athlete/profil.md:251 | \| Garmin Connect \| war Bindeglied zur Tacx-App (bis 10/2026) \| mit intervals.icu verbunden \| | athlete/profil.md | Profil |
@@ -807,40 +808,47 @@ Stefan entschieden, Task 8/9 setzt um. „Offen – Stefan“ = steht als Frage 
   Neu: `planung/periodisierung.md:31` (Block 2 bis KW52, KW52 = 4. Belastungswoche, 29.11.) · **Gilt: periodisierung.md**,
   KW51 ist Woche 3, nicht der Abschluss · Warum: führende Datei, mit Stefans Zustimmung geändert. (Wochenstand, wird
   ohnehin bei der nächsten Planung nachgezogen.)
-### Neu gefunden – nicht per Datum entscheidbar
+### Neu gefunden – entschieden von Stefan am 9.12.2026 (Fragen 1–6)
 
 - **W-20 HFmax 205: Rad oder Laufen?** · `athlete/profil.md:89` (I-0244 Laufprofil „HFmax 205 bpm – gemessen“),
-  `COACH_MEMORY.md:40` (I-0071 „in intervals.icu übernommen: … HFmax 205“ für die Laufzonen), `CLAUDE.md:21` (I-0014) vs.
+  `COACH_MEMORY.md:40` (I-0071 „in intervals.icu übernommen: … HFmax 205“), `CLAUDE.md:21` (I-0014) vs.
   `athlete/profil.md:112` und `:128` (I-0257 „von der **Rad**-HFmax 205 abgeleitet“ · „Rad-HFmax 205 ist für Laufzonen
-  nicht verwendbar … Die Lauf-HFmax liegt vermutlich 5–10 bpm höher“); `modules/krank.md:32` (I-0519 „< 148 bpm = 72%
-  HFmax“, Rad) · **Offen – Stefan (1)** · Warum offen: Messfrage, aus den Dateien nicht zu klären; die Kennzahl `hfmax`
-  braucht eine eindeutige Bedeutung.
-- **W-21 Skippings in der Plyometrie vs. „kein Lauf-ABC“** · `athlete/profil.md:207–209` (I-0292 Plyometrie ab KW51 „…
-  Skippings 3 × 20 m“) vs. `COACH_MEMORY.md:669` (I-0185 „kein Lauf-ABC (Stefan, 28.9.2026: gefällt ihm nicht – nicht
-  wieder vorschlagen)“), `.claude/skills/coach/SKILL.md:176` (I-0389) · **Offen – Stefan (2)** · Warum offen: Skippings
-  sind eine klassische Lauf-ABC-Übung; ob Stefan beim Hybrid (29.11.) ausdrücklich zugestimmt hat, ist nicht belegt.
-  Startet in KW51 – Antwort vor der KW51-Kraft L nötig.
+  nicht verwendbar … Die Lauf-HFmax liegt vermutlich 5–10 bpm höher“) · **Entschieden – Stefan (1):** „Puls war mal 205
+  beim Laufen ja, aber wir haben nie auf Max-Puls gemacht. Auf dem Rad war er aber auch schon mal höher.“ · **Gilt:**
+  HFmax 205 ist ein **beim Laufen beobachteter** Wert (kein Max-Test), auf dem Rad wurde schon mehr gesehen. Die Sätze in
+  I-0257 („Rad-HFmax 205“, „Lauf-HFmax vermutlich 5–10 höher“) sind falsch und werden ersetzt; die Laufzonen hängen an
+  LTHR 185, nicht an der HFmax. Neuer Wortlaut: unten „Inhaltliche Änderungen“.
+- **W-21 Skippings in der Plyometrie vs. „kein Lauf-ABC“** · `athlete/profil.md:207–209` (I-0292 „… Skippings 3 × 20 m“)
+  vs. `COACH_MEMORY.md:669` (I-0185 „kein Lauf-ABC (Stefan, 28.9.2026: gefällt ihm nicht – nicht wieder vorschlagen)“),
+  `.claude/skills/coach/SKILL.md:176` (I-0389 „Kein Lauf-ABC (Stefan, 28.9.2026)“) · **Entschieden – Stefan (2):**
+  „Lauf-ABC sollten wir einbauen, denke das macht auf jeden Fall Sinn. Dass ich das nicht mag ist Quatsch und ein falscher
+  Stand.“ · **Gilt: Umkehrung, keine Streichung** – die Regel „kein Lauf-ABC“ war ein falscher Stand und wird ersetzt durch
+  „Lauf-ABC ist erwünscht (Stefan, 9.12.2026) – einbauen“. Skippings in Kraft L bleiben. Der Einbau in die Pläne gehört
+  zur KW51-Planung, nicht zu diesem Projekt.
 - **W-22 Kadenz als „wichtigstes Laufprojekt“** · `CLAUDE.md:23` (I-0016 „wichtigstes Laufprojekt der nächsten 6–8
   Wochen“), `athlete/profil.md:79` (I-0239), `COACH_MEMORY.md:162` (I-0094 „wichtigstes Laufprojekt Herbst 2026“) vs.
-  `COACH_MEMORY.md:155–157` (I-0093, 25.11.2026 „173 spm ohne darauf zu achten … automatisiert. Nicht mehr in jedem
-  Check-in nach Kadenz-Fokus fragen; nur noch auf Drift achten“) · **Offen – Stefan (3)** · Warum offen: Dass die Kadenz
-  automatisiert ist, ist datiert; was jetzt das wichtigste Laufprojekt ist, ist eine Prioritätsentscheidung.
-- **W-23 TrainingPeaks** · `athlete/profil.md:250` (I-0311 „TrainingPeaks · Planung + PMC (CTL/ATL/TSB)“) vs.
-  `CLAUDE.md:74` (I-0041 CTL/ATL/TSB aus intervals.icu), gesamter Planungsweg über intervals.icu · **Offen – Stefan (4)** ·
-  Warum offen: Ausstattungs-/Praxisfrage (R-5.1); unklar, ob TP noch genutzt wird.
-- **W-24 Zwei Lauf-HF-Zonentabellen** · `athlete/profil.md:101–104` (I-0252–I-0255: Z2 Aerob 165–176 · Z3 Schwelle
-  176–189 · Z4 VO2max 189–200+) vs. `COACH_MEMORY.md:45` (I-0073 intervals.icu: Z3 166–174 · Z4 175–184 · Z5 185–189 …)
-  und `.claude/skills/coach/modules/retro.md:56` (I-0551 Polarisation Lauf: Grauzone 166–174, HIT ≥ 175) · Ein Lauf mit
-  HF 180 ist laut profil.md „Schwelle“, in der Retro-Polarisation „HIT“ · **Offen – Stefan (6)** · Warum offen: keine
-  datierte Entscheidung, welche Tabelle führt; Empfehlung: intervals.icu-Zonen führend (Uhr, Dashboard und Retro rechnen
-  damit), die HF-Spalte in profil.md daraus ableiten.
-
+  `COACH_MEMORY.md:155–157` (I-0093, 25.11.2026 „automatisiert … nur noch auf Drift achten“) · **Entschieden – Stefan (3):**
+  „Nein, wir sollten das im Kopf behalten aber aktuell laufe ich gut mit 170er Kadenz ohne große nachzudenken, das wäre
+  also nicht mehr das Hauptprojekt und gilt als erreicht“ · **Gilt:** Kadenz gilt als erreicht (~170 automatisch), im Blick
+  behalten: Abfall bei langen und schnellen Läufen. „Wichtigstes Laufprojekt“ entfällt an allen drei Stellen. **Kein neues
+  Hauptprojekt festlegen** – der Vorschlag „Laufumfang“ ist von Stefan nicht bestätigt.
+- **W-23 TrainingPeaks** · `athlete/profil.md:250` (I-0311 „TrainingPeaks · Planung + PMC (CTL/ATL/TSB)“) vs. `CLAUDE.md:74`
+  (I-0041) · **Entschieden – Stefan (4):** „Nein“ (nutzt TrainingPeaks nicht mehr) · **Gilt:** TrainingPeaks „nicht mehr
+  genutzt“; CTL/ATL/TSB und Planung laufen über intervals.icu. Die Quellenangabe in I-0243 („TrainingPeaks-Auto-Erkennung
+  nach dem Seelauf“) ist Historie und bleibt richtig.
+- **W-24 Zwei Lauf-HF-Zonentabellen** · `athlete/profil.md:101–104` (I-0252–I-0255: Z2 Aerob 165–176 · Z3 Schwelle 176–189
+  · Z4 VO2max 189–200+) vs. `COACH_MEMORY.md:45` (I-0073 intervals.icu: Z3 166–174 · Z4 175–184 · Z5 185–189 …),
+  `.claude/skills/coach/modules/retro.md:56` (I-0551 Grauzone 166–174, HIT ≥ 175) · Stefan (6): „Das weiß ich nicht.“ ·
+  **Entschieden – Coach-Ruling** (keine Stefan-Entscheidung): Die intervals.icu-HF-Bereiche gelten, weil Uhr, Dashboard und
+  Auswertung damit rechnen; die HF-Spalte der Laufzonen in `profil.md` wird daraus abgeleitet. Am Training ändert sich
+  nichts.
 - **W-25 Korridor-Route vs. `workout_steps`** · `.claude/skills/coach/SKILL.md:162` (I-0383 „Korridor ist Standard
   (Description-Route)“), `COACH_MEMORY.md:616–619` (I-0172, Stefan 21.9.2026 „Korridor ist Standard, überall“) vs.
-  `COACH_MEMORY.md:630–634` (I-0176, 1.11.2026 „Intervall-Workouts bevorzugt über `workout_steps` mit `reps` … Indoor ist
-  der Korridor-Verlust egal“) und `COACH_MEMORY.md:689–691` (I-0195, §8 „ERG + Korridor“ offen) · **Offen – Stefan (5)** ·
-  Warum offen: Die jüngere Fassung ist eine Coach-Entscheidung gegen Stefans ausdrückliche Vorgabe „überall“; seit 6.12.
-  ist alles Rolle, also betrifft sie jetzt jede Radeinheit. Praxisfrage → fragen (R-5.1).
+  `COACH_MEMORY.md:630–634` (I-0176, 1.11.2026 „Intervall-Workouts bevorzugt über `workout_steps` mit `reps`“),
+  `COACH_MEMORY.md:689–691` (I-0195, §8 „ERG + Korridor“) · **Entschieden – Stefan (5):** „Vorschlag folgen wir. Drinnen
+  Fixer Wert in der Mitte, draußen Bereich dann.“ · **Gilt:** Drinnen (Rolle/ERG) Intervalle mit **festem Wert = Mitte des
+  Zielbereichs** (über `workout_steps`, prüfbar); draußen Korridor/Bereich (Description-Route). Der offene Punkt §8 „ERG +
+  Korridor“ ist damit geschlossen und wird Rahmenentscheidung in §7.
 
 ### Hinweise ohne Entscheidungsbedarf
 
@@ -855,5 +863,80 @@ Stefan entschieden, Task 8/9 setzt um. „Offen – Stefan“ = steht als Frage 
   ergänzen, damit es nicht wie einer aussieht.
 - `CLAUDE.md:14` (I-0007 „Ruhetag Sa“) vs. `COACH_MEMORY.md:208` (I-0100 „Ruhetag immer unter der Woche“): Umplanung der
   KW50 (8.12.), keine Regeländerung.
-- Streichungs-Vorschläge (zeitgebundene, abgelaufene Aussagen) stehen in `fragen-an-stefan.md` (7–9); bis zur Antwort
-  behalten alle Einheiten ihre Zuordnung, keine hat die Art `Gestrichen (Stefan)`.
+- **Streichungen (Stefan 9.12.: „7. Streichen. 8. Streichen. 9. Streichen.“):** Frage 7 – I-0262 („Zeitfahren –
+  Primärfokus RadRace“), I-0263 („Laktatclearance – Einführung ab KW18“); Frage 9 – I-0308 (4iiii-Kurbel), I-0309 (Wahoo
+  ELEMNT ROAM) → Art `Gestrichen (Stefan)`. Der alte FTP-Wert 305W/4iiii steht weiter in `athlete/fortschritt.md`, „Wahoo nie
+  wieder vorschlagen“ bleibt Regel R-6.1 (I-0132). Frage 8 betrifft nur **Halbsätze** in Einheiten, deren Rest gültig bleibt
+  (I-0105, I-0374, I-0371) – diese Einheiten behalten Ziel und Art, der gestrichene Halbsatz steht unter „Inhaltliche
+  Änderungen“.
+
+## Inhaltliche Änderungen (Stefan 9.12.)
+
+*Diese Einheiten behalten ihr Ziel; bei der Migration (Task 8/9) wird statt des alten Wortlauts der neue verwendet. Die
+alte Fassung ist kein Hintergrund-Material, das als gültig gelesen werden darf – wo eine Geschichte erhalten bleibt, mit
+„falscher Stand, korrigiert 9.12.2026“ kennzeichnen.*
+
+**Frage 1 – HFmax 205 (W-20)**
+- I-0244 (`athlete/profil.md:89`, „HFmax · 205 bpm · gemessen“) → „HFmax 205 bpm · beim Laufen beobachtet (kein Max-Test,
+  Stefan 9.12.2026) · auf dem Rad schon höher gesehen · Laufzonen hängen an LTHR 185, nicht an der HFmax“.
+- I-0257 (`athlete/profil.md:110–128`) → Satz „Die frühere HF%-Spalte … war von der **Rad**-HFmax 205 abgeleitet“ ersetzen
+  durch „Die frühere HF%-Spalte (60–72 % HFmax = 123–148 bpm für Z1) war für das Laufen falsch – Lauf-HF und Rad-HF liegen
+  bei gleicher Belastung 25–30 bpm auseinander“; Satz „Rad-HFmax 205 ist für Laufzonen nicht verwendbar (Rad-Max
+  beobachtet: 201 im RR120-Prolog). Die Lauf-HFmax liegt vermutlich 5–10 bpm höher.“ ersetzen durch „HFmax 205 ist ein
+  beim Laufen beobachteter Wert ohne Max-Test; auf dem Rad wurde schon mehr gesehen (Stefan, 9.12.2026). Laufzonen
+  werden aus LTHR 185 abgeleitet, nie aus einer HFmax.“ Rest der Einheit (Easy-Run-Historie, „Nie einen Easy-Run-HF-Cap
+  unter 160 bpm“) unverändert.
+- I-0014, I-0071 (HFmax 205 in intervals.icu) bleiben richtig. Hinweis zu I-0519 (`modules/krank.md:32` „< 148 bpm = 72%
+  HFmax“, Rad): der absolute Deckel 148 bleibt; „= 72% HFmax“ ist nicht mehr belegbar (Rad-HFmax > 205) → Prozentangabe
+  weglassen.
+
+**Frage 2 – Lauf-ABC (W-21) – Umkehrung, keine Streichung**
+- I-0185 (`COACH_MEMORY.md:669`, §7 Kraft) → „**Lauf-ABC ist erwünscht** (Stefan, 9.12.2026: „Lauf-ABC sollten wir einbauen
+  … Dass ich das nicht mag ist Quatsch und ein falscher Stand“) – einbauen“; „kein Lauf-ABC (Stefan, 28.9.2026: gefällt
+  ihm nicht – nicht wieder vorschlagen)“ entfällt als Regel (im Hintergrund nur als „falscher Stand, korrigiert 9.12.“).
+  Zusammen mit W-1 (A/B → L/O).
+- I-0389 (`.claude/skills/coach/SKILL.md:176`, „Kein Lauf-ABC (Stefan, 28.9.2026). Kein Fueling bei Läufen (außer
+  Wettkampf).“) → „Lauf-ABC ist erwünscht (Stefan, 9.12.2026, → R-7.2) – einbauen. Kein Fueling bei Läufen (außer
+  Wettkampf).“
+- I-0292 (Plyometrie mit Skippings) bleibt unverändert. Einbau des Lauf-ABC in die Pläne: KW51-Planung, nicht Migration.
+
+**Frage 3 – Kadenz (W-22)**
+- I-0016 (`CLAUDE.md:23`) → „· **wichtigstes Laufprojekt der nächsten 6–8 Wochen**“ ersetzen durch „· **gilt als erreicht**
+  (~170 automatisch, Stefan 9.12.) – im Blick behalten: Abfall bei langen/schnellen Läufen“.
+- I-0239 (`athlete/profil.md:79`, „Laufkadenz-Projekt 140 → 165–170: wichtigstes Laufthema der nächsten 6–8 Wochen …“) →
+  „Laufkadenz 140 → ~170: **erreicht** (läuft automatisch, Stefan 9.12.2026) – im Blick behalten: Abfall bei langen und
+  schnellen Läufen“.
+- I-0094 (`COACH_MEMORY.md:158–162`) → letzter Satz „Umstellung braucht 6–8 Wochen – wichtigstes Laufprojekt Herbst 2026.“
+  ersetzen durch „Kadenz gilt als erreicht (Stefan, 9.12.2026) – im Kopf behalten, auf Abfall bei langen und schnellen
+  Läufen achten.“ Kein neues Hauptprojekt eintragen.
+
+**Frage 4 – TrainingPeaks (W-23)**
+- I-0311 (`athlete/profil.md:250`, „TrainingPeaks · Planung + PMC (CTL/ATL/TSB)“) → „~~TrainingPeaks~~ · **nicht mehr
+  genutzt** (Stefan, 9.12.2026) – Planung und CTL/ATL/TSB über intervals.icu“.
+
+**Frage 5 – Korridor vs. fester Wert (W-25)**
+- I-0172 (`COACH_MEMORY.md:616–619`, „Korridor ist Standard, überall (Stefan, 21.9.2026)“) → „**Drinnen fester Wert = Mitte
+  des Zielbereichs, draußen Korridor** (Stefan, 9.12.2026: „Drinnen Fixer Wert in der Mitte, draußen Bereich dann“).
+  `workout_steps` kann keine Korridore – für Outdoor-Korridore die Description-Route (`- 70m 52-69%`) …“ (Rest der
+  Einheit unverändert).
+- I-0176 (`COACH_MEMORY.md:624–634`) → Schluss „Deshalb: Intervall-Workouts bevorzugt über `workout_steps` mit `reps` …
+  Indoor ist der Korridor-Verlust egal …“ ersetzen durch „Deshalb: Indoor-Intervalle über `workout_steps` mit `reps` und
+  festem Wert in der Mitte des Zielbereichs (Stefan, 9.12.2026); die Description-Route bleibt für Outdoor-Einheiten mit
+  Wattkorridor und für Schritte < 1 min.“
+- I-0383 (`.claude/skills/coach/SKILL.md:161–163`) → „Korridor ist Standard (Description-Route)“ ersetzen durch „Indoor:
+  fester Wert = Mitte des Zielbereichs (`workout_steps`), outdoor: Korridor (Description-Route) – R-6.13“; „offener
+  ERG-Punkt“ streichen (geschlossen). Zusammen mit W-2 (FTP-305-Satz).
+- I-0195 (`COACH_MEMORY.md:689–691`, §8 „ERG + Korridor“ offen) → geschlossen; wird Rahmenentscheidung in §7: „Indoor fester
+  Wert in der Mitte, outdoor Korridor (Stefan, 9.12.2026)“. Ziel bleibt R-8.3, bis Task 8 die ID festlegt (dann R-7.x).
+
+**Frage 6 – Lauf-HF-Zonen (W-24, Coach-Ruling)**
+- I-0252–I-0255 (`athlete/profil.md:101–104`, HF-Spalte) → aus den intervals.icu-HF-Zonen (LTHR 185, I-0073) ableiten:
+  Z1 Easy ≤ 165 (icu Z1+Z2) · Z2 Aerob 166–174 (icu Z3) · Z3 Schwelle 175–189 (icu Z4+Z5) · Z4 VO2max ≥ 190 (icu Z6+Z7).
+  Pace-Spalte unverändert. Zuordnung analog zur Pace-Zuordnung in I-0072.
+
+**Frage 8 – gestrichene Halbsätze (Einheit bleibt)**
+- I-0105 (`COACH_MEMORY.md:215`) → „**Lauf-Qualität** (Standard Fr)“ – „– bis KW44 ist das der Easy-Lauf mit Kadenz-Fokus“
+  entfällt.
+- I-0374 (`.claude/skills/coach/SKILL.md:136`, Duplikat von I-0105) → „– bis KW44 der Easy-Lauf mit Kadenz-Fokus“ entfällt.
+- I-0371 (`.claude/skills/coach/SKILL.md:128–130`) → „· Qualität max. 1×/Woche bis KW47“ entfällt; Rest unverändert (Easy-Band
+  dort nach W-10).
