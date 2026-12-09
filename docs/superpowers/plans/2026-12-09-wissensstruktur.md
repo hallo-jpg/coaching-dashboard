@@ -29,11 +29,15 @@ GitHub Actions.
 - **Check erst scharf schalten (validate_plans, Hook, CI), wenn er auf dem bereinigten Repo grün ist** – sonst
   blockiert er die laufende Wochenplanung (KW51) mitten im Umbau.
 - Die Datenpipeline (COROS-Commits `data/`, Check-in-Logs `planung/checkins/`) darf der Check nie anhalten.
-- Historische Nennungen in geprüften Dateien sind nur mit dem Marker `🕓` in derselben Zeile erlaubt (Entscheidung
-  des Plans zur „Historienmarker-Regel“ der Spec: explizit statt heuristisch, damit null Fehlalarme **und** keine
-  übersehenen Altwerte).
+- **Geprüfte Dateien enthalten nur aktuelle Werte** (Stefan, 9.12.: die Historie sieht man im Dashboard). Der Verlauf
+  von Kennzahlen lebt in `athlete/fortschritt.md` (Quelle des FTP-Verlauf-Charts im Dashboard), Begründungen mit alten
+  Werten in `COACH_MEMORY_HINTERGRUND.md`, Ereignisse in der Akte. Alte Werte in geprüften Dateien werden bei der
+  Migration dorthin verschoben (Art `Duplikat`, falls dort schon vorhanden) – nicht markiert. Der Marker `🕓` in einer
+  Zeile bleibt nur als seltener Notausgang (z.B. eine Regel, die ohne den alten Wert unverständlich wäre); der
+  Nachweis in Task 11 zählt die `🕓`-Zeilen, Ziel 0.
 - Kennzahlen-Startwerte (Stand 9.12.2026): `ftp_w 310` · `gewicht_kg 93,6` · `schwellenpace 6:28` · `lthr 185` ·
-  `hfmax 205` · `easy_cap 165` · `offset_rolle 1,00` · `lit_rolle_pct 60` · `kraft_modell L+O` · `kadenz_ziel 165–170`.
+  `hfmax 205` · `easy_cap 165` · `offset_rolle 1,00` · `lit_rolle_pct 60` · `kraft_modell L+O` · `kadenz_ziel 165–170` ·
+  `ftp_baseline_w 300` (KW40-Baseline, Bezug des Winterziels +8–12 % – eine Kennzahl, keine Historie).
 
 ## Review Focus
 
@@ -95,7 +99,8 @@ GitHub Actions.
 - [ ] **Step 1:** Routine-Prompt lesen und wörtlich nach `planung/checkins/routine_alt.md` schreiben
   (Kopf: „Kopie des Routine-Prompts vom 9.12.2026 – wird durch `ROUTINE.md` ersetzt“).
 - [ ] **Step 2:** `python3 -m tools.regelinventar erzeugen` → Inventar mit allen Einheiten. Erwartung: einige hundert Zeilen.
-- [ ] **Step 3:** Für jede Einheit Ziel + Art eintragen (Entwurf). Trennlinie aus der Spec: Methodik → `Skill`,
+- [ ] **Step 3:** Für jede Einheit Ziel + Art eintragen (Entwurf). Alte Werte in geprüften Dateien (z.B. CLAUDE.md
+  „vorher 305W (4iiii)“) → Ziel `athlete/fortschritt.md`/Hintergrund, Art `Duplikat` bzw. `Hintergrund`. Trennlinie aus der Spec: Methodik → `Skill`,
   Stefan-Spezifisches → `Regel` (+ `Hintergrund` für Geschichten), Zahlen → `Kennzahl`, Athletendaten → `Profil`,
   Check-in-Ablauf → `Routine`. Doppelte Aussagen → `Duplikat` auf die führende Einheit.
 - [ ] **Step 4:** Widerspruchsliste als Abschnitt unten im Inventar: je Fall beide Fundstellen, was gilt, warum.
@@ -159,8 +164,8 @@ GitHub Actions.
   - `test_ftp_abweichung` – `"Wattvorgabe: bis zum Baseline-Test alte Zonen FTP 305; danach neue FTP"` →
     1 Befund, Text enthält `"305"` und `"310"` (heutiger Fehler im Coach-Skill)
   - `test_ftp_passt` – `"→ **FTP 310W** gesetzt"` → 0
-  - `test_ftp_keine_kennzahl` – `"FTP-Test So 29.11. ✅ (10min 331W"`, `"FTP-Baseline KW40 ✅ 300W"`,
-    `"FTP + 5km **KW05/27**"` → 0
+  - `test_ftp_keine_kennzahl` – `"FTP-Test So 29.11. ✅ (10min 331W"`, `"FTP + 5km **KW05/27**"` → 0
+  - `test_ftp_baseline` – `"FTP-Baseline KW40 ✅ 300W"` → 0 (eigene Kennzahl `ftp_baseline_w`), `"FTP-Baseline KW40 305W"` → 1
   - `test_historie_marker` – `"🕓 vorher FTP 305W (4iiii)"` → 0
   - `test_schwellenpace_lthr_easycap` – `"Schwellenpace 6:30/km"`, `"LTHR 179"`, `"Easy-Cap **160 bpm**"` → 3 Befunde
   - `test_kraft_modell` – `"2× pro Woche Kraft A + B"` wird **nicht** hier, sondern in Task 6 gefunden (0 Befunde)
@@ -349,7 +354,8 @@ GitHub Actions.
 - [ ] **Step 2:** Probe-Planung KW51 nach dem Coach-Skill **ohne Commit und ohne Kalender** gegen die bestehende
   KW51-Vorlage: gleiche Kern-Einheiten, Module-Zeile vollständig, angewendete Regeln per ID nachvollziehbar.
   Abweichungen erklären oder beheben.
-- [ ] **Step 3:** Zeichenzahl „was der Coach vor einer Planung liest“ vorher/nachher berichten (Information, kein Ziel).
+- [ ] **Step 3:** `grep -c 🕓` über die geprüften Dateien berichten (Ziel 0; jede verbleibende Zeile begründen).
+  Zeichenzahl „was der Coach vor einer Planung liest“ vorher/nachher berichten (Information, kein Ziel).
 - [ ] **Step 4:** Routine-Prompt des Morgen-Check-ins auf „Repo vorbereiten (wie bisher Abschnitt 1), dann
   `planung/checkins/ROUTINE.md` lesen und befolgen“ kürzen – **erst nach Stefans Okay** zur Probe, per
   `update_trigger`; am nächsten Morgen den Lauf kontrollieren.
