@@ -20,12 +20,12 @@ _SEP = r"\s*(?:=\s*|:\s*)?\**\s*"   # Trenner zwischen Bezeichner und Wert
 
 # Gruppe 1 = Wert. Nur gekennzeichnete Nennungen (Bezeichner unmittelbar vor dem Wert).
 MUSTER: dict[str, re.Pattern] = {
-    "ftp_w": re.compile(r"\bFTP\b(?![-‑ ]?(?:Test|Baseline|\+))\s*(?:von\s*|=\s*|:\s*)?\**\s*(\d{3})(?!\d)"),
+    "ftp_w": re.compile(r"(?<!%)(?<!% )\bFTP\b(?![-‑ ]?(?:Test|Baseline|\+))\s*(?:von\s*|=\s*|:\s*)?\**\s*(\d{3})(?!\d)"),
     "ftp_baseline_w": re.compile(r"FTP[-‑ ]Baseline(?:\s*KW\d+)?\s*(?:✅\s*)?\**\s*(\d{3})(?!\d)"),
     "gewicht_kg": re.compile(r"(?<![\d,])(\d{2,3},\d)\s*kg\b(?!/)"),
     "schwellenpace": re.compile(r"Schwellenpace" + _SEP + r"(\d:\d{2})"),
     "lthr": re.compile(r"\bLTHR\b" + _SEP + r"(\d{3})(?!\d)"),
-    "hfmax": re.compile(r"\bHFmax\b" + _SEP + r"(\d{3})(?!\d)"),
+    "hfmax": re.compile(r"(?<!%)(?<!% )\bHFmax\b" + _SEP + r"(\d{3})(?!\d)"),
     "easy_cap": re.compile(r"Easy-Cap" + _SEP + r"(\d{3})(?!\d)"),
     "offset_rolle": re.compile(r"\bOffset\b[^\n=]{0,40}=\s*\**\s*(\d[,.]\d{2})(?!\d)"),
     "lit_rolle_pct": re.compile(r"LIT-Anteil[^\n\d]{0,30}(\d{2,3})\s*%"),

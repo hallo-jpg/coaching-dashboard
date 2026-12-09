@@ -97,4 +97,10 @@ def test_weitere_schluessel(kz):
 
 
 def test_kennzahlen_block_ausgenommen(kz):
-    assert pruefe_kennzahlen({"athlete/profil.md": PROFIL.replace("| ftp_w | 310", "| ftp_w | 310").replace("FTP in Watt", "FTP 999")}, kz) == []
+    assert pruefe_kennzahlen({"athlete/profil.md": PROFIL.replace("FTP in Watt", "FTP 999")}, kz) == []
+
+
+def test_prozent_umrechnung_ist_keine_nennung(kz):
+    assert befunde(kz, "~55% FTP = 174W") == []
+    assert befunde(kz, "60–72% HFmax = 123–148 bpm") == []
+    assert len(befunde(kz, "FTP = 305")) == 1
