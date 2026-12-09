@@ -53,6 +53,9 @@ Task 4: minor (deferred): "neues FTP: 318W" example CLAUDE.md:40 flagged → nee
 Task 4: minor (deferred): gewicht_kg accepts any NN,N kg; ftp_baseline_w misses "Baseline-FTP 300W"; no-op .replace in test:208; no tests for lit_rolle_pct real text / ‑ hyphen
 Task 4: note for T8/T9: history lines profil:35,:122,:263, COACH_MEMORY:295,:516 must move to fortschritt/Hintergrund (not 🕓)
 Task 2: Step 6 done (commit 1ba48ad) — all 25 W decided; Q8 = half-sentences listed in 'Inhaltliche Änderungen', not Gestrichen units. Task 2 complete (47ccae0..1ba48ad).
+Task 4: fix round 1/5 (1 addressed, 0 open; commits c5a5aaa..caa507d)
+Task 4: minor (deferred): lookbehind misses "55%-FTP" and NBSP/U+202F between % and label (no occurrence in repo)
+Task 4: complete (commits afae222..caa507d, review clean)
 
 ## Stefans Antworten 9.12.
 # Stefans Antworten 9.12.2026 (wörtlich) + Umsetzung
