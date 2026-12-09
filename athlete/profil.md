@@ -2,6 +2,22 @@
 
 *Stand: 1. Oktober 2026*
 
+## Kennzahlen (einzige Quelle – alle anderen Dateien zitieren nur)
+
+| Schlüssel | Wert | gültig seit | Bedeutung |
+|---|---|---|---|
+| ftp_w | 310 | 2026-11-29 | FTP in Watt (Modellwert, Test KW05/27) |
+| gewicht_kg | 93,6 | 2026-09-20 | Körpergewicht in kg (Ø 30d) |
+| schwellenpace | 6:28 | 2026-09-20 | Schwellenpace Lauf (min/km) |
+| lthr | 185 | 2026-09-20 | Laktatschwelle-Herzfrequenz Lauf (bpm) |
+| hfmax | 205 | 2026-09-20 | Maximale Herzfrequenz (bpm) |
+| easy_cap | 165 | 2026-09-28 | Easy-Cap in bpm |
+| offset_rolle | 1,00 | 2026-11-29 | Offset Rolle ÷ XCadey |
+| lit_rolle_pct | 60 | 2026-12-09 | LIT-Anteil auf der Rolle (%) |
+| kraft_modell | L+O | 2026-11-29 | Kraftmodell: Kraft L + Kraft O |
+| kadenz_ziel | 165–170 | 2026-09-20 | Lauf-Kadenzziel (spm) |
+| ftp_baseline_w | 300 | 2026-10-01 | FTP-Baseline KW40 (Bezug des Winterziels +8–12 %) |
+
 ## ⚠️ Aktueller Status (21. September 2026)
 
 | | |

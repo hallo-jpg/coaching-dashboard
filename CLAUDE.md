@@ -62,6 +62,13 @@ plane mir die nächste Woche
 | `COACHING_AKTE.md` | Änderungs-Log, Coach-Notizen, Retro-Einträge (neueste oben) | Skill |
 | `COACH_MEMORY.md` | **Gelernte Regeln & Korrekturen des Coaches** – gilt lokal und in der Claude-App | Skill (bei jeder neuen Erkenntnis) |
 
+### Abgelöste Begriffe (der Check blockiert sie außerhalb von 🕓-Zeilen)
+
+| Begriff | ersetzt durch | seit |
+|---|---|---|
+| Kraft A | Kraft O / Kraft L | 2026-11-29 |
+| Kraft B | Kraft O / Kraft L | 2026-11-29 |
+
 ## Live Dashboard
 
 Das Coaching-Dashboard wird **automatisch** aus intervals.icu-Daten generiert — der Skill muss es **nicht manuell anfassen**.
