@@ -458,6 +458,33 @@ Gruppe kommt aus dem Workout-**Namen** (LIT/Grundlage · KA · SwSp/MIT/Schwelle
 deshalb immer mit einem dieser Kürzel benennen, sonst Befund „Gruppe nicht erkennbar". Ohne intervals.icu
 (offline, Key fehlt) wird übersprungen, nicht blockiert – dann steht ein `[HINWEIS]` in der Ausgabe.
 
+### ⚠️ Selbst gebaute Workouts müssen den Bibliotheksstandard halten (Stefan, 9.12.2026)
+
+> „Es ist nicht akzeptabel, wenn du ein Workout selber baust statt dich aus der Bibliothek zu bedienen –
+> dann muss das hieb- und stichfest sein. Das hatten wir mehrfach besprochen.“
+
+Auslöser: HIT_EB 4×5 am 9.12. hatte als Warmup nur eine flache Rampe 50–80% FTP und ging direkt in das
+erste 5-Minuten-Intervall à 110%. Stefan hat das **während des Warmups** selbst gemerkt. Jedes HIT_EB der
+`.zwo`-Bibliothek hat Primer – ich hatte sie beim Handbau weggelassen, ohne die Bibliothek zu öffnen.
+
+**Regel: Wird ein Workout nicht aus der Bibliothek genommen, vorher die nächstliegende `.zwo` öffnen und
+die Struktur übernehmen.** Nicht aus dem Kopf bauen. Abweichungen nur bewusst und in der Beschreibung begründet.
+
+**Warmup-Standard vor Qualität** (aus der Bibliothek abgelesen, nicht erfunden):
+
+| | Struktur |
+|---|---|
+| **Rad HIT/VO2max** | Rampe → Primer **3min 60% · 3min 75% · 3min 90%** → **5min locker** → Intervalle (`HIT_EB_4x4`, `_4x6`) · Variante: 2×30s 90% + 2×60s 95% + 10min locker (`HIT_EB_5x3`) |
+| **Lauf VO2max/Tempo** | 8–10min locker → **4×20s Steigerungen @118–122% Pace, 40s Pause** → 2min locker → Intervalle |
+| **LIT / Longrun** | kein Primer nötig |
+
+Begründung, die auch in die Workout-Beschreibung gehört: ohne Primer verbringt das erste Intervall seine
+ersten 60–90 Sekunden damit, VO2 hochzufahren – diese Zeit fehlt oben. Das erste Intervall wird dann zum
+Aufwärmen und fühlt sich härter an als Intervall 2 und 3, bei gleichen Watt.
+
+**Gegenprobe vor dem Melden:** `get_planned_events` aufrufen und die Schrittliste gegen die Bibliotheks-`.zwo`
+halten – nicht nur prüfen, ob überhaupt Schritte da sind.
+
 ### 🍬 Pre-Workout-Snack: Zucker ist nicht das Problem (allgemein, 9.12.2026)
 
 Was einen Snack vor der Einheit problematisch macht, ist **Fett, Ballaststoffe,
