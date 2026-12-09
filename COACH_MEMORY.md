@@ -485,6 +485,16 @@ Aufwärmen und fühlt sich härter an als Intervall 2 und 3, bei gleichen Watt.
 **Gegenprobe vor dem Melden:** `get_planned_events` aufrufen und die Schrittliste gegen die Bibliotheks-`.zwo`
 halten – nicht nur prüfen, ob überhaupt Schritte da sind.
 
+**Mechanisch abgesichert (9.12.):** `validate_plans.py` prüft über `workout_check.py` alle noch nicht
+absolvierten Workouts der Planwochen in intervals.icu und **blockiert**: Rad-Qualität (Spitze ≥ 85% FTP) ohne
+Primer ≥ 85% + Erholung ≤ 60% vor dem ersten Intervall · Lauf-Qualität (≥ 2 Intervalle ≥ 97% Pace) mit
+weniger als 3 Steigerungen davor. Bewusste Abweichung: `Warmup-Abweichung: <Grund>` in die Description –
+dann läuft das Workout durch. Rückwirkend hätte der Check alle 8 fehlerhaften Workouts seit September
+gefunden (25.9., 3./10./13./17./20.11., 4.12., 9.12.). Bibliothek: 47 von 50 Qualitäts-`.zwo` bestehen,
+Ausnahmen `KA_1x10_SwSp_3x12`, `IE_SwSp-FatMax-nüchtern`, `5x12LC` – vor Einsatz prüfen.
+**Nicht prüfbar:** ob ein Workout aus der Bibliothek stammt (intervals.icu speichert das nicht) – die
+Regel „Eigenbau endet auf · Coach und steht im Index“ bleibt meine Disziplin.
+
 ### 🍬 Pre-Workout-Snack: Zucker ist nicht das Problem (allgemein, 9.12.2026)
 
 Was einen Snack vor der Einheit problematisch macht, ist **Fett, Ballaststoffe,

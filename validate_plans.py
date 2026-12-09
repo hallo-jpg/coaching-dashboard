@@ -3,8 +3,10 @@
 
 Nutzt parse_kw_plan() und parse_periodisierung() aus generate.py, damit die
 Pruefung nicht vom Parser abdriften kann. Dazu der Fueling-Check (fueling_check.py):
-⛽-Angaben gegen Dauer + Intensitaet des geplanten intervals.icu-Workouts. Exit 1 wenn eine
-Datei leer geparst wird oder eine ⛽-Angabe nicht passt – bei der Periodisierung faellt das sonst erst auf, wenn die Saisonleiste
+⛽-Angaben gegen Dauer + Intensitaet des geplanten intervals.icu-Workouts. Und der Workout-Check
+(workout_check.py): jedes kuenftige Qualitaets-Workout braucht einen Primer (Rad) bzw.
+Steigerungen (Lauf) vor dem ersten Intervall. Exit 1 wenn eine
+Datei leer geparst wird, eine ⛽-Angabe nicht passt oder ein Primer fehlt – bei der Periodisierung faellt das sonst erst auf, wenn die Saisonleiste
 im Dashboard "offen" zeigt.
 
     python3 validate_plans.py
@@ -16,6 +18,7 @@ from datetime import date
 from pathlib import Path
 
 import fueling_check
+import workout_check
 
 
 def load_generator():
@@ -40,6 +43,21 @@ def fueling_problems(files, fetch, today):
         kw = int(re.search(r"kw(\d+)", path.name).group(1))
         befunde, skip = fueling_check.check_plan(path.read_text(encoding="utf-8"), kw, fetch, today)
         probleme += [(path.name, f"Fueling {b}") for b in befunde]
+        if skip:
+            hinweise.append(f"{path.name}: {skip}")
+    return probleme, hinweise
+
+
+def workout_problems(files, fetch, today):
+    """Kuenftige Qualitaets-Workouts auf Primer/Steigerungen pruefen (workout_check.py).
+
+    Liefert (probleme, hinweise) wie fueling_problems.
+    """
+    probleme, hinweise = [], []
+    for path in files:
+        kw = int(re.search(r"kw(\d+)", path.name).group(1))
+        befunde, skip = workout_check.check_plan(kw, fetch, today)
+        probleme += [(path.name, f"Workout {b}") for b in befunde]
         if skip:
             hinweise.append(f"{path.name}: {skip}")
     return probleme, hinweise
@@ -114,6 +132,13 @@ def main() -> int:
     for h in fuel_hinweise:
         print(f"[HINWEIS] {h}")
     problems += fuel_problems
+
+    work_problems, work_hinweise = workout_problems(files, fueling_check.fetch_events, date.today())
+    for name, issue in work_problems:
+        print(f"[FEHLER] {name:12s} -> {issue}")
+    for h in work_hinweise:
+        print(f"[HINWEIS] {h}")
+    problems += work_problems
 
     print()
     if problems:

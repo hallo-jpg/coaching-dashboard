@@ -26,8 +26,8 @@
 |---|---|---|---|
 | SwSp_3x10.zwo | 1:30h | 72 | KW15 – SwSp Einstieg |
 | 🤖 SwSp 3×12min – 267W · Coach (Description-Route) | 1:30h | ~86 | KW43 – SwSp_3x10 mit 12-min-Blöcken, Ausfahren 13min |
-| 🤖 SwSp 3×15min – 270W (workout_steps, reps) | 1:30h | 91 | KW45 – 15min WU, 3×15min 90% FTP, 5min Pause, 12min aus |
-| 🤖 SwSp 4×15min – 270W (workout_steps, reps) | 1:45h | 113 | KW46 – 15min WU, 4×15min 90% FTP, 5min Pause, 10min aus |
+| 🤖 SwSp 3×15min – 270W (workout_steps, reps) | 1:30h | 91 | KW45 – 15min WU, 3×15min 90% FTP, 5min Pause, 12min aus · ⚠️ WU ohne Primer – bei Wiederverwendung Primer aus `SwSp_3x15` übernehmen |
+| 🤖 SwSp 4×15min – 270W (workout_steps, reps) | 1:45h | 113 | KW46 – 15min WU, 4×15min 90% FTP, 5min Pause, 10min aus · ⚠️ WU ohne Primer – bei Wiederverwendung Primer aus `SwSp_3x15` übernehmen |
 | 3x8min.SwSp.zwo | 1:30h | 68 | KW15 – kurze SwSp |
 | SwSp_2x10.zwo | 2:00h | 85 | KW15–16 – mit Antritt-Stimulus |
 | SwSp_3x15.zwo | 2:15h | 88 | KW16 – Schwellenausdauer aufbauen |
@@ -78,6 +78,7 @@
 | HIT-HIT_EB_7x2.zwo | 1:45h | 111 | KW20–21 – glykolytische Kapazität |
 | HIT-HIT_EB_4x6_3x3.zwo | 2:00h | 147 | KW20–21 – fortgeschrittenes HIT |
 | HIT_EB_8x1_Glykolyse_Aktivierung.zwo | 1:45h | 96 | KW21 – Glykolyse-Aktivierung |
+| 🤖 HIT_EB 4×5min – 340W · Coach (workout_steps) | ~1:15h | ~85 | KW50 – 4×5 @ 110%, 3min Pause · ⚠️ Version 9.12. ohne Primer – bei Wiederverwendung Warmup aus `HIT_EB_4x4` (3min 60/75/90% + 5min locker) |
 
 ---
 

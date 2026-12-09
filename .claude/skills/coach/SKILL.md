@@ -155,7 +155,9 @@ setzen, wie es die Reise zulässt, und das im Plan sagen.
    Dateinamen exakt übernehmen.
 3. Keine passende Datei oder bewusst modifiziert → per `workout_steps` bzw. Description-Route bauen,
    Name endet auf **„· Coach"** (keine Emojis im Namen – Tacx-App), Begründung im Output, Eintrag in
-   `workout_index.md` (dort darf `🤖` stehen).
+   `workout_index.md` (dort darf `🤖` stehen). **Vorher die nächstliegende `.zwo` öffnen und deren Warmup
+   übernehmen** (Primer 3min 60/75/90% + 5min locker) – `validate_plans.py` blockiert Qualität ohne Primer
+   (COACH_MEMORY 9.12.2026, `workout_check.py`).
 4. **Wattvorgabe:** bis zum Baseline-Test alte Zonen FTP 305; danach neue FTP, indoor × Offset-Faktor.
    **Absolute Watt in Zeile 1** der Description. Korridor ist Standard (Description-Route) –
    Details, Fallen und offener ERG-Punkt: COACH_MEMORY Abschnitt 6.
@@ -166,6 +168,8 @@ setzen, wie es die Reise zulässt, und das im Plan sagen.
 - `create_planned_workout(type: "Run")` mit `workout_steps` + `pace_pct_low/high` (100% = 6:28/km).
   **Easy:** 75–87% (7:25–8:40) · HF-Cap 165 · Kadenz-Ziel in Name **und** Zeile 1 („Kadenz 165 nach Gefühl").
   **Schwelle:** 97–105% (6:10–6:40) · **VO2max:** 105–119% (5:25–6:10).
+- **Qualität (VO2max/Schwelle/Tempo): Warmup 8–10min locker → 4×20s @118–122% / 40s → 2min locker** –
+  `validate_plans.py` blockiert < 3 Steigerungen vor dem ersten Intervall (COACH_MEMORY 9.12.2026).
 - **Strides / Schritte < 1 min** → Description-Route (`- 20s 120% Pace`), Hinweis „einmal öffnen".
 - **Distanz-Intervalle** über `distance_m` (Server schreibt `0.4km`). `m` = Minuten! Freitext nie mit `- `.
   Bei Distanz-Workouts kein `duration_secs`. Gegenprobe mit `get_planned_events`.
