@@ -1,4 +1,4 @@
-<!-- Kopie des SDD-Ledgers (das Original liegt git-ignoriert unter .superpowers/sdd/). Für die Wiederaufnahme nach Abbruch: Plan + diese Datei + git log. -->
+<!-- Kopie des SDD-Ledgers (Original git-ignoriert unter .superpowers/sdd/). Wiederaufnahme: Plan + diese Datei + git log. -->
 # SDD ledger — plan: docs/superpowers/plans/2026-12-09-wissensstruktur.md
 Spec: docs/superpowers/specs/2026-12-09-wissensstruktur-design.md (reachable)
 Workspace: main branch (CLAUDE.md standing rule: commit directly on main, pull --rebase before push). Controller pushes after each task (origin main + claude/loving-galileo-otqqfj).
@@ -56,6 +56,9 @@ Task 2: Step 6 done (commit 1ba48ad) — all 25 W decided; Q8 = half-sentences l
 Task 4: fix round 1/5 (1 addressed, 0 open; commits c5a5aaa..caa507d)
 Task 4: minor (deferred): lookbehind misses "55%-FTP" and NBSP/U+202F between % and label (no occurrence in repo)
 Task 4: complete (commits afae222..caa507d, review clean)
+Task 5: complete (commits 74c5dc1..62610f4, review clean)
+Task 5: minor (carried into T6 dispatch): LIT 40-char window can catch foreign wattage ("Mo LIT 1h + Di SwSp 275W"); Laufzonen rule applies to every table row + dead var in_zonen_tabelle; kw_zeilen_ab treats ### as section end
+Task 5: note for T9: workout_index.md:9/23/42 stale watt values (FTP 305/316) must be corrected
 
 ## Stefans Antworten 9.12.
 # Stefans Antworten 9.12.2026 (wörtlich) + Umsetzung
