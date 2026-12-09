@@ -1,4 +1,3 @@
-<!-- Kopie des SDD-Ledgers (Original git-ignoriert unter .superpowers/sdd/). Wiederaufnahme: Plan + diese Datei + git log. -->
 # SDD ledger — plan: docs/superpowers/plans/2026-12-09-wissensstruktur.md
 Spec: docs/superpowers/specs/2026-12-09-wissensstruktur-design.md (reachable)
 Workspace: main branch (CLAUDE.md standing rule: commit directly on main, pull --rebase before push). Controller pushes after each task (origin main + claude/loving-galileo-otqqfj).
@@ -59,19 +58,7 @@ Task 4: complete (commits afae222..caa507d, review clean)
 Task 5: complete (commits 74c5dc1..62610f4, review clean)
 Task 5: minor (carried into T6 dispatch): LIT 40-char window can catch foreign wattage ("Mo LIT 1h + Di SwSp 275W"); Laufzonen rule applies to every table row + dead var in_zonen_tabelle; kw_zeilen_ab treats ### as section end
 Task 5: note for T9: workout_index.md:9/23/42 stale watt values (FTP 305/316) must be corrected
-
-## Stefans Antworten 9.12.
-# Stefans Antworten 9.12.2026 (wörtlich) + Umsetzung
-
-1. "Puls war mal 205 beim Laufen ja, aber wir haben nie auf Max-Puls gemacht. Auf dem Rad war er aber auch schon mal höher."
-   → hfmax 205 = beim Laufen beobachtet, kein Max-Test; Rad schon höher gesehen. Der Satz "Rad-HFmax 205 ist für Laufzonen nicht verwendbar … Lauf-HFmax vermutlich 5–10 höher" ist falsch → ersetzen durch die korrekte Aussage. Laufzonen hängen an LTHR 185.
-2. "Lauf-ABC sollten wir einbauen, denke das macht auf jeden Fall Sinn. Dass ich das nicht mag ist Quatsch und ein falscher Stand."
-   → Regel "kein Lauf-ABC / nicht wieder vorschlagen" (COACH_MEMORY §2/§7, SKILL) ist FALSCH und wird ersetzt: "Lauf-ABC ist erwünscht (Stefan, 9.12.2026) – einbauen". Skippings in Kraft L bleiben. (Einbau in Pläne = KW51-Planung, nicht dieses Projekt.)
-3. "Nein, wir sollten das im Kopf behalten aber aktuell laufe ich gut mit 170er Kadenz ohne große nachzudenken, das wäre also nicht mehr das Hauptprojekt und gilt als erreicht"
-   → Kadenz gilt als erreicht (~170 automatisch), im Blick behalten: Abfall bei langen/schnellen Läufen beachten. "wichtigstes Laufprojekt" streichen. KEIN neues Hauptprojekt festlegen (nicht bestätigt).
-4. "Nein" (TrainingPeaks nutzt er nicht mehr) → Profil: TrainingPeaks "nicht mehr genutzt".
-5. "Vorschlag folgen wir. Drinnen Fixer Wert in der Mitte, draußen Bereich dann."
-   → Rolle: Intervalle mit festem Wert = Mitte des Zielbereichs; draußen Korridor/Bereich.
-6. "Das weiß ich nicht."
-   → Ruling (Coach): intervals.icu-HF-Bereiche gelten (Uhr, Dashboard, Auswertung rechnen damit); Profil-Tabelle wird daraus abgeleitet.
-7. Streichen. 8. Streichen. 9. Streichen. → Art "Gestrichen (Stefan)" für die betroffenen Einheiten.
+Task 6: implementer DONE a20862e (29 findings real repo); review dispatched
+Task 6: review Approved (0 Critical; 1 Important = CLAUDE.md:40 "/coach neues FTP: 318W" example — already known from T4, Ruling: handled in T9 by rewording the example — pre-existing T4 pattern, not T6 code — cost if wrong: T10 blocks commits until reworded)
+Task 6: minor (deferred → T9/T10): test_pruefe_repo_heute_rot COACH_MEMORY assertion loose + cwd-dependent (T9 replaces test); `.`-prefixed tokens (.claude/skills/coach/…) skipped by pruefe_verweise = false negative; rglob walks .git; `in_zonen_tabelle and False`; `| LIT |` table rows no longer checked; profil zone rows "| Z1 Easy |" not matched by _ZONE; pruefe_abgeloest in_tabelle persists to next heading
+Task 6: complete (commits a78c04e..a20862e, review clean)
