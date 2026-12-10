@@ -46,8 +46,8 @@ einzeln gegen den Plan prüfen – Ablauf: `modules/retro.md` → Intervall-Chec
 
 ### R-1.4 Lauf-Referenz: 10 km in 1:05:08 @ Ø HF 183 (Seelauf 20.9.2026)
 **Anwenden:** Ankerpunkt für jede Lauf-Leistungsaussage – kein Trainingslauf mit Confoundern überstimmt ihn. Daraus
-gesetzt und **in intervals.icu übernommen**: Schwellenpace 6:28, LTHR 185, HFmax 205. HF-Obergrenzen in Rennplänen
-nie unter 185.
+gesetzt: Schwellenpace 6:28, LTHR 185; **in intervals.icu übernommen**, dazu HFmax 205 (beim Laufen beobachtet, kein
+Max-Test – R-1.1). HF-Obergrenzen in Rennplänen nie unter 185.
 - **Tempozonen intervals.icu (Schwelle 6:28):** Z1 >8:21 · Z2 7:22–8:20 · Z3 6:51–7:21 · Z4 6:28–6:50 ·
   Z5a 6:15–6:27 · Z5b 5:48–6:14 · Z5c <5:47. Unser Z1 Easy (7:25–8:40) = deren Z1+Z2 · unser Z2 Aerob =
   deren Z3 · unser Z3 Schwelle = deren Z4+Z5a · unser Z4 VO2max = deren Z5b+Z5c.
@@ -147,7 +147,7 @@ erfüllt und Abfall (Leistung/Pace erstes → letztes Intervall, Anstieg der Max
   Alles ✅ und HF-Anstieg ≤ 5 → Reserve, Progression passt.
 - VO2max: HF-Anstieg über die Intervalle ist erwünscht; entscheidend ist, dass die Leistung/Pace hält. Abfall > 5 %
   ab Intervall n → nur n−1 waren wirklich wirksam.
-- Lauf-Intervalle: Pace gegen Soll, HF gegen LTHR 185, Kadenz gegen Wochenziel.
+- Lauf-Intervalle: Pace gegen Soll, HF gegen LTHR 185, Kadenz auf Abfall prüfen (lange/schnelle/müde Läufe, R-2.2).
 - ❌ fehlt / deutlich kürzer → nicht werten, sondern nachfragen (abgebrochen? Lap-Taste vergessen?).
 
 **Warum:** Nur das einzelne Intervall zeigt, ob der Reiz gewirkt hat und ob die Progression der nächsten Woche passt.
@@ -166,26 +166,26 @@ ausgehen, wenn nichts erwähnt wird.
 
 ### R-2.2 Kadenz: Ziel 165–170 im Training, Rückmeldung nach Gefühl
 **Anwenden:**
-- Arbeitsbereich **165–170 im Training**, damit im Wettkampf ~160 steht. Nicht höher als 170 ansetzen. Pläne nennen
-  nur die Zielzahl.
+- Ziel **165–170** – im Training wie im Wettkampf und im Test (5-km-Test KW05/27: ≥ 165 halten). Nicht höher als
+  170 ansetzen. Pläne nennen nur die Zielzahl.
 - **Werkzeug nach Gefühl** (Stefan, 24.9.2026) – schneller laufen, bewusst kurze Schritte, hohe Frequenz. Kein
   Metronom, keine Musik, kein Kadenzalarm vorschreiben.
 - Kadenz gilt als erreicht (Stefan, 9.12.2026) – im Kopf behalten, auf Abfall bei langen und schnellen Läufen
   achten. Nicht mehr in jedem Check-in nach Kadenz-Fokus fragen.
-- In jeder Easy-Einheit ist die Kadenz die Hauptaufgabe, nicht die Pace. Es geht um Stabilität über längere Dauer
-  (170 über 48min im Longrun halten), nicht um eine höhere Zahl. Wirkt 165 nach 10min verkrampft → lieber
-  konsequent 160 als verkrampft 170. Im Wettkampf kein Zahlenjagen, aber ein Cue alle 2–3 km („kürzere Schritte,
-  Fuß unter den Körper“). Im 5-km-Test KW05/27 gilt Ziel ≥ 165 unter Wettkampfstress.
+- Im Easy-Lauf steuert die HF; die Kadenz läuft automatisch mit (~170) – auf Abfall bei langen, schnellen und müden
+  Läufen achten (Ermüdung, Tempo/Wettkampf). Es geht um Stabilität über die ganze Dauer, auch im Longrun, nicht um
+  eine höhere Zahl. Im Wettkampf kein Zahlenjagen, aber ein Cue alle 2–3 km („kürzere Schritte, Fuß unter den
+  Körper“).
 
-**Warum:** Unter Wettkampfstress driftet die Kadenz ~6 spm unter den Trainingswert, und der Zielwert wurde schon
-zweimal falsch kalibriert.
+**Warum:** Unter Wettkampfstress und Ermüdung driftet die Kadenz ab (Seelauf 20.9.2026: 154 spm), und der Zielwert
+wurde schon zweimal falsch kalibriert.
 → H-2.2
 
 ### R-2.3 „Langsames Laufen ist orthopädisch teuer“ – die fünf Regeln
-**Anwenden:** (1) Kein langsames Trotten; Easy = ~7:05–7:42/km @ HF 155–165, die HF steuert (R-3.5). (2) Kadenz ist in
-jeder Easy-Einheit die Hauptaufgabe (nach Gefühl, R-2.2). (3) Aerobes Volumen kommt vom Rad. (4) Jeder Lauf hat einen
-Zweck – keine Füllkilometer. (5) 1× Kraft L + 1× Kraft O pro Woche (Kraft L enthält die Läufer-Übungen für Wade und
-Hüfte, R-2.4).
+**Anwenden:** (1) Kein langsames Trotten; Easy = ~7:05–7:42/km @ HF 155–165, die HF steuert (R-3.5). (2) Im Easy-Lauf
+steuert die HF; die Kadenz läuft automatisch mit (~170) – auf Abfall bei langen, schnellen und müden Läufen achten
+(R-2.2). (3) Aerobes Volumen kommt vom Rad. (4) Jeder Lauf hat einen Zweck – keine Füllkilometer. (5) 1× Kraft L
++ 1× Kraft O pro Woche (Kraft L enthält die Läufer-Übungen für Wade und Hüfte, R-2.4).
 Gegenmaßnahme ist **nicht** „mehr Tempo statt Easy“: Tibia- und Achillessehnenlast skalieren mit dem Tempo. Nie
 wieder mit „Spitzenkraft ist langsam niedriger“ argumentieren – das ist die widerlegte Fassung.
 **Warum:** Langsam steigen Bodenkontaktzeit und Zeit-unter-Spannung des Soleus, und Knochenbelastung akkumuliert
@@ -294,8 +294,8 @@ werktags vorschlagen. Die Test-Taper-Logik verschiebt sich mit (T+1-Ruhetag dann
 
 ### R-4.2 Rad→Lauf-Transfer: die Lücke ist Volumen, nicht Talent
 **Anwenden:** Ursachen in dieser Reihenfolge: **1. Lauf-Volumen/Durability · 2. Körpergewicht · 3. Ökonomie/Kadenz
-(3–6%)**. Nie als Talentfrage rahmen und Ökonomie nicht als alleiniges „Problem“ bestätigen – den Verdacht ernst
-nehmen und den Hebel nennen (R-4.3), mit der Volumenzahl antworten. Zielkorridor bei 25–40 km/Woche über
+(3–6%)**. **Nie bestätigen**, dass Ökonomie „das Problem“ ist – aber auch nicht pauschal verneinen, sondern den
+Hebel nennen (R-4.3); nie als Talentfrage rahmen. Mit der Volumenzahl antworten. Zielkorridor bei 25–40 km/Woche über
 6–12 Monate: 5:45–6:05/km (57:30–61:00).
 **Warum:** Stefan lief den 10er mit 62–73 % seiner Radkapazität bei nur ~6,5 km/Woche – die Lücke ist Volumen.
 → H-4.2
