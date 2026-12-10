@@ -1,8 +1,31 @@
 # Coaching-Akte – Logs & Notizen
 
-*Letzte Aktualisierung: 8. Dezember 2026*
+*Letzte Aktualisierung: 10. Dezember 2026*
 
 ---
+
+
+## 10. Dezember 2026 – Stefans Entscheidungen zur Wissensstruktur
+
+**Anlass:** Offene Punkte aus dem Umbau der Wissensstruktur. Stefan: „Gerne alles Updates ja“.
+1. **Kraft L/O:** „egal, 24h sind auch okay“ → L und O dürfen 24 h auseinander liegen, die ≥48h-Regel entfällt (R-2.4).
+   Übrige Lage-Regeln bleiben (nicht an Lauftage, nie nach langen Einheiten, Kraft L nicht vor Qualität, Plyo frisch).
+2. **Kadenz:** „kadenz 170 immer das Ziel aber nicht mehr Hauptgrund“ → Kennzahl `kadenz_ziel` 165–170 → **~170**;
+   läuft automatisch, im Blick behalten, aber kein Hauptthema eines Laufs mehr (R-2.2).
+3. **Easy und Schwelle:** „Easy Tempo wie es sinnvoll ist. Das Ding ist ja die Schwelle stimmt aktuell nicht und ich
+   laufe easy eher nach HF Cap 165“ → Easy nach HF ≤ 165, Pace ergibt sich, Band 84–91 % nur fürs km-Budget (R-3.5);
+   bis zum 5-km-Test KW05/27 Paces nur Orientierung, Lauf über HF, Schwellenpace 6:28 bleibt bis zum Test (R-1.6).
+4. **Saison- und Langfristplan aktualisiert** (ohne Struktur-, Block- oder TSS-Änderung): FTP-Stand (Baseline 300W,
+   310W seit 29.11.), FTP-Test KW05/27 statt KW01 (Urlaub), Kadenz- und Easy-Zeilen, abgelaufene Fenster („bis KW44
+   Kadenz-Easy“, „max. 1×/Woche bis KW47“) entfernt, Wings for Life 9.5.2027 in die Event-Liste, MyWhoosh statt
+   Tacx-App, Zustellung wie R-6.12, Testaufbau nur DURA-Datei + Offset 1,00, Winter indoor (R-6.7), 305W (4iiii) und
+   „Split Squat“ aus dem Langfristplan.
+5. **MyWhoosh:** „ja tut es und dann zählt die reale Strecke“ → `freeride` schaltet ERG ab, dann zählt das
+   Streckenprofil (R-6.12) → FTP-Test auf flacher Strecke; „ja bestimmt“ → konkrete Strecke vor KW05/27 auswählen
+   (R-8.1 bleibt offen). **Indoor-Zielwert:** „leicht oberhalb der Mitte ist gut“ → fester Wert leicht oberhalb der
+   Mitte des Zielbereichs, z.B. HIT_EB ~110 % (R-7.10, R-6.13); welchen Wert MyWhoosh aus einem Bereich hält, ist
+   ungeklärt – deshalb immer ein fester Wert über `workout_steps` (R-6.12).
+Alte Wortlaute: `COACH_MEMORY_HINTERGRUND.md` H-1.6, H-2.2, H-2.4, H-3.5, H-6.12, H-7.10, H-8.1 („überholt 10.12.2026“).
 
 
 ## 9. Dezember 2026 – LIT auf der Rolle = 60 % FTP

@@ -35,7 +35,7 @@ Leere Aktivitäten (alle Felder `null`) sind Strava-Hüllen (R-5.7) → nicht al
 | 1 | **Kern-Einheiten** | erfüllte `🎯 Kern`-Einheiten / geplante (verschoben & gefahren = erfüllt) | 3/3 | 2/3 | ≤1/3 |
 | 2 | **Lauf-km** | Σ `distanz_km` der Woche vs. **Basis = höherer Wert aus Vorwoche und Ø der 4 Wochen davor** | ≤ +10% | +10–20% | > +20% |
 | 3 | **Längster Lauf** | längster Einzellauf vs. längster Lauf der 30 Tage davor | ≤ +10% | +10–20% | > +20% |
-| 4 | **Kadenz Easy** | Ø `kadenz` der Easy-Läufe (Pace langsamer als 6:50/km), nach Dauer gewichtet | ≥ Wochenziel aus dem Plan | bis 5 spm darunter | > 5 spm darunter |
+| 4 | **Kadenz Easy** | Ø `kadenz` der Easy-Läufe (Pace langsamer als 6:50/km), nach Dauer gewichtet | ≥ Ziel ~170 (Kennzahl `kadenz_ziel`) | bis 5 spm darunter | > 5 spm darunter |
 | 5 | **Kraft** | Kraft L + Kraft O (intervals.icu `WeightTraining` oder Stefans Meldung) | 2/2 | 1/2 | 0/2 |
 | 6 | **Beschwerden** | nur aus Stefans Meldungen – ohne Meldung = beschwerdefrei (nicht jede Woche abfragen) | keine | leicht, gemeldet | Verletzung gemeldet |
 
@@ -43,8 +43,9 @@ Hinweise:
 - **Lauf-km:** Basis < 15 km/Woche → +3 km absolut gelten als ✅ (sonst blockiert die Regel den Einstieg).
   Die Ø-4-Wochen-Basis verhindert, dass eine einzelne Ausfall- oder Entlastungswoche die Grenze auf null
   drückt. Identische Rechnung wie die Dashboard-Karte „Lauf-Aufbau" (`generate.py` → `_run_km_limit`).
-- **Kadenz:** Das Wochenziel steht in der Workout-Spalte des Plans (z.B. „Kadenz-Fokus 165"). Qualitätsläufe
-  und Rennen fließen nicht ein (dort ist die Kadenz ohnehin höher bzw. driftet).
+- **Kadenz:** Ziel ist die Kennzahl `kadenz_ziel` (~170) – im Blick behalten (Abfall bei langen/schnellen Läufen),
+  aber nicht mehr Hauptthema eines Laufs (R-2.2). Qualitätsläufe und Rennen fließen nicht ein (dort ist die Kadenz
+  ohnehin höher bzw. driftet).
 - Fehlt eine Datengrundlage (kein Lauf in der Woche): Kennzahl `–`, zählt nicht in die Note.
 - Pläne vor KW39 haben keine `🎯 Kern`-Markierungen → Kennzahl 1 = `–`, Note ohne Zeile 2.
 
@@ -65,7 +66,7 @@ Hinweise:
 | Rad LIT | IF < 0,73, RPE ≤ 5 | IF 0,73–0,77 oder RPE 6 | IF ≥ 0,78 |
 | Rad HIT / VO2max | IF ≥ 0,90, RPE ≥ 7 | IF 0,85–0,89 | IF < 0,85 |
 | Rad Schwelle / SwSp / KA | IF 0,85–1,00, RPE 6–8 | ±0,05 daneben | deutlich daneben |
-| Lauf Easy | HF ≤ 165, Kadenz ≥ Ziel (Easy-Band ~7:05–7:42 nur Orientierung – schneller unter dem Cap ist kein Fehler, R-3.5) | eins davon knapp verfehlt | HF > 170 |
+| Lauf Easy | HF ≤ 165, Kadenz ~170 (Easy-Band ~7:05–7:42 nur Orientierung – schneller unter dem Cap ist kein Fehler, R-3.5) | eins davon knapp verfehlt | HF > 170 |
 | Lauf Qualität | Zielpace ±10 s/km, RPE 7–8 | ±10–20 s/km | deutlich verfehlt |
 
 Kein IF (Lauf) → Pace/HF/Kadenz. Kein RPE → nur Messwerte.
@@ -104,7 +105,7 @@ Plans → als eigener Hinweis „Mehrbelastung" in der Bewertung erwähnen (kein
 | 🎯 Kern-Einheiten | 3/3 | ✅ |
 | Lauf-km | 18,4 km (Vorwoche 16,5 · +12%) | ⚠️ |
 | Längster Lauf | 8,2 km (30 Tage davor: 7,5 · +9%) | ✅ |
-| Kadenz Easy | Ø 163 spm (Ziel 165) | ⚠️ |
+| Kadenz Easy | Ø 166 spm (Ziel ~170) | ⚠️ |
 | Kraft | 2/2 | ✅ |
 | Beschwerden | keine | ✅ |
 
@@ -172,7 +173,7 @@ Antwort in der Akte dokumentieren (`→ periodisierung.md angepasst: …` bzw. `
 | Ziel (periodisierung.md) | Start | jetzt | Tendenz |
 |---|---|---|---|
 | Laufvolumen 28–32 km/Woche | 6,5 | [Ø letzte 4 Wochen] | ↗/→/↘ |
-| Kadenz 165–170 | 154 (Rennen) | [Ø Easy] | |
+| Kadenz ~170 | 154 (Rennen) | [Ø Easy] | |
 | Pace @ HF 160 | 7:30 | [Dashboard-Chart, Trend letzte 4 Wochen] | |
 | FTP +8–12% | [Baseline KW40] | [letzter Test/Indikator] | |
 | CTL 60–68 | 23 | [aktuell] | |
