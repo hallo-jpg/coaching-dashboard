@@ -2007,6 +2007,51 @@ def build_fitness_chart(history: list[tuple], planned_by_day: dict, horizon: dat
     }
 
 
+def is_training_day(day: dict) -> bool:
+    """Trainingstag = nicht Ruhetag und mindestens eine Einheit, die weder leer,
+    noch Urlaub, noch „optional“ ist (Einheiten getrennt an „·“ und „+“)."""
+    if day.get("rest"):
+        return False
+    for part in re.split(r"[·+]", day.get("workout") or ""):
+        part = part.strip()
+        if part and "urlaub" not in part.lower() and "optional" not in part.lower():
+            return True
+    return False
+
+
+def planned_load_by_day(weeks: list, icu_by_day: dict, after: date) -> tuple:
+    """Geplante Last je Tag nach `after`: ICU-Workout, sonst kw-Tages-TSS, sonst
+    Anteil am Wochenwert (Total minus Tageswerte, min. 0, gleichmäßig auf die
+    Trainingstage ohne Tageswert). Rückgabe: ({iso: load}, {iso mit Anteil})."""
+    load: dict = {}
+    rough: set = set()
+    for plan, monday in weeks:
+        values: dict = {}
+        open_days: list = []
+        for i, day in enumerate(plan.get("days", [])):
+            iso = (monday + timedelta(days=i)).isoformat()
+            icu = icu_by_day.get(iso) or 0
+            kw = day.get("tss_plan") or 0
+            if icu > 0:
+                values[iso] = float(icu)
+            elif kw > 0:
+                values[iso] = float(kw)
+            elif is_training_day(day):
+                open_days.append(iso)
+        share = 0.0
+        if open_days:
+            share = max(0.0, (plan.get("tss_plan") or 0) - sum(values.values())) / len(open_days)
+        for iso, v in values.items():
+            if date.fromisoformat(iso) > after:
+                load[iso] = v
+        if share > 0:
+            for iso in open_days:
+                if date.fromisoformat(iso) > after:
+                    load[iso] = share
+                    rough.add(iso)
+    return load, rough
+
+
 def get_fitness_chart(kw: int, monday: date, weeks: int = 26) -> dict:
     """6 Monate CTL/ATL/TSB aus intervals.icu + Prognose bis Ende naechster Woche.
 
