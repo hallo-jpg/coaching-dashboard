@@ -76,3 +76,15 @@ Task 8: minor (deferred): Hintergrund readability (fragments H:127/150/165/198/3
 Task 8: fix round 1/5 (3 addressed, 0 open — R-4.2 nie, Kadenz W-22, R-1.4 HFmax; commits e5294e4..e2582dc)
 Task 8: minor (deferred): R-2.2 Warum lost "~6 spm" figure (still in CLAUDE.md/Hintergrund)
 Task 8: complete (commits 8210881..e2582dc, review clean) — test_pruefe_repo_heute_rot red until T9
+Task 9: BASE 1de6b26, dispatching implementer (opus)
+Task 9: implementer DONE d17853e (check 0, nachweis 0, 301 passed); concerns: files longer, TSS conversion own, test date-dependent, kw51 Kraft L So→O Mo 24h; review dispatched
+Note: session-branch pushes paused (diverged by merge commit after rebase); sync once at end via temp-worktree merge
+Task 9: review round 0 → Needs fixes (0 Critical; Important: ftp-test.md MyWhoosh/freeride ERG claim unverified; Zuständigkeitskarte Schwellenpace row incomplete + check blind to SKILL paces/R-2.3/R-3.5/retro/checks/profil zone rows; L/O ≥48h vs kw51/periodisierung So L → Mo O)
+Ruling: Schwellenpace pattern gaps fixed in this round (extend consistency_check with tests), not deferred — Stefan's core requirement "Änderungen überall nachziehen", next pace change KW05/27 — cost if wrong: extra round
+Ruling: CLAUDE.md KW51 "~440" vs periodisierung/kw51 460 = contradiction introduced by this task → fixed in this round
+Ruling: L/O ≥48h vs So-L/Mo-O pattern → Stefan decides (asked at end, before KW51 planning); rule R-2.4 unchanged meanwhile — cost if wrong: KW51 Kraft days shift
+Task 9: minor (deferred): "erzeugt" exemption skips all paths after the word on the line; checks.md:14 new Sa default; profil.md:132 stray '>' + stale "Aktueller Status (21. September 2026)" heading; workout_index 270W/90% custom names; 🕓 in Begriffe heading counts in T11 tally; test_pruefe_repo_gruen date.today() comment
+Task 9: fix round 1 implementer DONE 38920f1 (310 passed; probe 6:15 → 49 findings); workout_index Lauf section recalculated from 6:03 → 6:28 (content change); generate.py HF bands differ from profil (Nicht anfassen → report to Stefan)
+Task 9: fix round 1/5 (3 addressed, 0 open — MyWhoosh ERG ungeprüft, Schwellenpace Karte+Check, KW51 460; commits d17853e..38920f1)
+Task 9: minor (deferred → final review / KW51 planning): workout_index.md:244-249 Qualitätsläufe library % rows (95–103 %, 110–120 %) predate the 97–105/105–119 zone bands; `Easy ~` label pattern flags wider easy ranges in future plans (intended per R-3.5)
+Task 9: complete (commits 1de6b26..38920f1, review clean)
