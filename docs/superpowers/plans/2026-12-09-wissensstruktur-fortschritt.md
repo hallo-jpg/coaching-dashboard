@@ -98,3 +98,17 @@ Ruling: P1, P2 (workout_index only), P4, P5, P6, P7 fixed now by resuming T9 imp
 Task 11: dry-run fixes 5f32318 (312 passed); concern: kw51 So Longrun+Kraft L vs R-2.4 P1 → Stefan Q1
 Task 11: dry-run fixes re-review → all 6 addressed, 0 Critical/Important. Plyo "eine Woche flach" verified verbatim in profil.md:232. Open for Stefan: HIT_EB middle 109 % (338W) vs KW50 340W/110 %; strides pause 62 % / 120 % example (minor)
 Task 11: minor (deferred): "einzige Lauftag-Ausnahme"/"oder So" wording ambiguous in SKILL; R-6.13 bullet one long line; Tapering rule (profil) without R-ID; "entfällt" skip also hides existing IDs
+KW50 check: icu Kraft L 13.12 fixed (166754900), Longrun 13.12 rebuilt HF-steered (166756401). TODO after agent: kw50.md So row note → 'nach HF (Schwelle nicht aussagekräftig)'; ROUTINE.md header line 'Umstellung erst mit Stefans Ok' → done 10.12.; verify next check-in run with new prompt
+Stefan 10.12. decisions: implementer DONE 4eafcc8 (312 passed, check 0). Follow-up rulings:
+Ruling: R-1.6 "Paces nur Orientierung, Steuerung über HF" too broad — Easy/Longrun/steady by HF, short quality intervals still by pace (told Stefan 10.12., no objection) — cost if wrong: one line
+Ruling: R-2.4 "oder So" = Kraft L am So auch am Longrun-Tag (später am Tag) erlaubt — matches KW50/KW51 practice Stefan accepted + his "egal" — cost if wrong: Stefan corrects in KW51 planning
+Ruling: workout names "Easy – Kadenz 170" in kw51/kw52/kw1 → "Easy" (Kadenz not Hauptgrund) — cost: none
+Stefan 10.12. follow-up: 7eee82f (checks green). Next: review 73ba14f..7eee82f
+T11 Step 1: Stichprobe 10 Regeln done (3 inhaltsgleich, 4 präziser, 3 bewusst geändert, 0 Verlust) → docs/superpowers/plans/2026-12-09-wissensstruktur-stichprobe.md. R-6.13 indoor-Festwert = Stefan Antwort 11 (intended). Removed lines verified in Hintergrund (H-6.8:362, H-2.4).
+Review 10.12. (73ba14f..7eee82f): Spec ✅, Quality Changes needed — 3 Important (plyo vs Kraft L on Longrun-So; R-2.4 Longrun reading needs Coach-Ruling label + Warum; R-1.6 interval pace source ambiguous), 9 Minor.
+Ruling: plyo on Longrun-So → plyo block goes before the Longrun (after Warmup, low volume, fresh legs), rest of Kraft L later in day — keeps "frische Beine" rule, keeps KW51 plan shape — cost if wrong: Stefan moves it in KW51 planning.
+Ruling: fold cheap minors 4,5,6,7,8,9,11,12 into fix round 1 (same files, implementer already in context; final review would demand them) — cost: slightly bigger re-review.
+Ruling: minor 10 (periodisierung Mo Easy 45–60 + Kraft O vs "nicht an Lauftag") parked as question for Stefan — periodisierung change needs his consent — cost: none until KW1+ planning.
+Ruling: retro Kennzahl 4 pass mark ✅ ≥168 / 🟡 165–167 / ❌ <165 — Ziel ~170, Test-Untergrenze 165 — cost: one line.
+Stefan 10.12.: fix round 1/5 commit 3acf659 (all 3 Important + minors 4-9,11,12 claimed; #10 parked)
+Stefan 10.12.: fix round 1/5 (11 addressed, 0 open; commits 7eee82f..3acf659). Deferred minor: H-2.4:176 history wording 'dürfen 24 h' (history, ok). Review complete.
