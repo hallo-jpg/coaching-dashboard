@@ -62,11 +62,15 @@ Max-Test – R-1.1). HF-Obergrenzen in Rennplänen nie unter 185.
 3min → 114–119% (5:25–5:40) · 4min → 110–115% (5:37–5:52) · 5–6min → 106–112% (5:47–6:06) · ab 8min → 105–108%.
 `get_pace_curve` ist nur **Plausibilitätscheck**, nicht Quelle: eine Zielpace schneller als der 1,5-km-Bestwert
 (aktuell 5:27/km) ist zu schnell; langsamer als die 5-km-Bestpace ist zu langsam.
-**Schwellenpace 6:28 stimmt laut Stefan aktuell nicht (10.12.2026)** – bis zum 5-km-Test KW05/27 Easy, Longrun und gleichmäßige Abschnitte nach HF (Pace nur Orientierung); kurze Qualitätsintervalle (VO2max, Schwelle, Steigerungen) behalten Pace-Ziele, kalibriert an den letzten echten Daten (Pace/HF/RPE je Intervall,
-Plausibilitätscheck `get_pace_curve`), weil die HF dort zu träge reagiert. Neu setzen nach dem Test; bis dahin
-bleiben Schwellenpace 6:28 und LTHR 185 als Kennzahl stehen – nie aus einem Trainingslauf neu setzen oder vorab
-korrigieren. Die Schwellenläufe je Intervall
-beobachten (Pace/HF/RPE); Start der Intervalle trotzdem nicht schneller als Plan.
+**Schwellenpace 6:28 stimmt laut Stefan aktuell nicht (10.12.2026).** Bis zum 5-km-Test KW05/27 gilt:
+- Kurze Qualitätsintervalle (VO2max, Schwelle, Steigerungen) behalten Pace-Ziele, weil die HF dort zu träge
+  reagiert. **Pace-Ziele weiter aus der Zone nach Intervalldauer; die letzten Intervalldaten (Pace/HF/RPE) bestimmen
+  nur die Lage innerhalb der Zone; `get_pace_curve` nur Plausibilität.** Start der Intervalle nicht schneller als
+  Plan.
+- Gleichmäßige Abschnitte (Longrun, progressiver Schluss, Tempo-Dauer) nach HF, die Pace ist dort nur Orientierung.
+  Easy läuft dauerhaft nach HF, nicht nur bis zum Test (R-3.5).
+- Neu setzen nach dem Test; bis dahin bleiben Schwellenpace 6:28 und LTHR 185 als Kennzahl stehen – nie aus einem
+  Trainingslauf neu setzen oder vorab korrigieren.
 **Warum:** Die Zone war richtig, falsch war das langsame Ende für 3-min-Intervalle – Zielpaces aus der Pace-Kurve
 wären ein Workaround für eine vermutlich zu langsame Schwelle (Stefan hat widersprochen).
 → H-1.6
@@ -213,10 +217,10 @@ hoch potenziert mit Dehnung × Zyklenzahl – Stefan hat recht.
   Nachmittag ist Stefan hungrig und müde und isst erst, die Kraft fällt dann aus (1.11.2026). Nach langen Einheiten
   nie (nach 3h LIT keine Kraft, Stefan 16.11.2026; gemeint sind lange Radeinheiten, nicht der Longrun) – dann lieber
   an einen kurzen Lauftag (Mi nach Easy 30min ist für Stefan ok) oder So. **So auch am Longrun-Tag erlaubt, Kraft L
-  dann später am Tag** (Praxis KW50/KW51, von Stefan akzeptiert). Einzige Lauftag-Ausnahmen: kurzer Lauftag, So.
+  dann später am Tag** (Coach-Ruling 10.12.2026). Einzige Lauftag-Ausnahmen: kurzer Lauftag, So.
 - **Kraft O hat keine Beine** → darf an den Vortag einer Lauf-Qualität. **Kraft L hat Beine** → nicht am Vortag
-  einer Qualität, ab KW51 mit Plyometrie auf frische Beine. **L und O dürfen 24 h auseinander liegen** (Stefan,
-  10.12.2026: „egal, 24h sind auch okay“).
+  einer Qualität, ab KW51 mit Plyometrie auf frische Beine – am Longrun-Tag kommt der Plyo-Block vor den Longrun, nach dem Aufwärmen (wenig Volumen, frische Beine); der Rest von Kraft L kommt später am Tag (Coach-Ruling 10.12.2026).
+  **L und O mindestens 24 h auseinander (Folgetag ok)** (Stefan, 10.12.2026: „egal, 24h sind auch okay“).
 - **Plyometrie und Laufvolumen nie gleichzeitig steigern:** Steigerung der Plyometrie erst, wenn die Wochen-km eine
   Woche flach bleiben – Programm und Start KW51: `athlete/profil.md` → Krafttraining (Plyometrie).
 - Zustellung als `WeightTraining`-Einheit mit vollständiger Übungsliste als **Text** in intervals.icu – Stefan liest
@@ -224,7 +228,9 @@ hoch potenziert mit Dehnung × Zyklenzahl – Stefan hat recht.
   „nicht so wichtig“).
 
 **Warum:** Stefans eigener Gedanke beim Krafttraining war der Oberkörper; das alte Modell mit zwei gemischten
-Einheiten ist an der Lust gescheitert.
+Einheiten ist an der Lust gescheitert. Am Sonntag gibt es keinen Arbeitszeit-Druck: Kraft L kommt nach dem Essen,
+nicht direkt nach dem Lauf – so greift das Ausfallmuster vom 1.11.2026 nicht; fällt sie trotzdem aus, ist das ein
+Retro-Befund.
 → H-2.4
 
 ### R-2.5 Stefan läuft ohne Auto-Lap – Rennpläne nicht auf km-Piepser bauen
@@ -273,8 +279,8 @@ sonst sieht es aus wie vergessen.
 → H-3.4
 
 ### R-3.5 Easy-Läufe: HF steuert, Pace ergibt sich – km-Budget mit echter Pace planen (Stefan, 15.11. / 10.12.2026)
-**Anwenden:** Easy und Longrun-Grundteil **nach HF ≤ 165 (Easy-Cap)** – die Pace ergibt sich und ist nur
-Orientierung (Stefan, 10.12.2026: „Easy Tempo wie es sinnvoll ist … ich laufe easy eher nach HF Cap 165“). Das
+**Anwenden:** Easy und Longrun-Grundteil **nach HF ≤ 165 (Easy-Cap), Band 155–165** – nicht darunter trotten
+(R-2.3); die Pace ergibt sich und ist nur Orientierung (Stefan, 10.12.2026: „Easy Tempo wie es sinnvoll ist … ich laufe easy eher nach HF Cap 165“). Das
 Pace-Band **84–91 % (~7:05–7:42)** bleibt nur als Planungshilfe fürs km-Budget. Bei bindender km-Grenze die Distanz
 mit Stefans echter Easy-Pace (~7:05–7:10) rechnen und die km-Obergrenze in den Workout-Text schreiben. Schnellere
 Easy-Pace unter dem Cap nie als Fehler bewerten – sie ist ein aerober Fortschritt.
@@ -570,9 +576,9 @@ reiner Pacing-Fehler rechtfertigt keinen zusätzlichen Test.
 ### R-6.11 FTP-Test-Setup (entschieden, Stefan 24.9.2026)
 **Anwenden:**
 - **Tarmac mit XCadey auf den Flux**, **nur eine Datei:** XCadey → COROS DURA (seit 29.11.2026 keine
-  Parallelaufzeichnung). **Kein ERG-Modus** (Ausbelastung unmöglich) – Level-/Standardmodus, geschaltet wird am
-  Tarmac. In MyWhoosh über `freeride`-Schritte: sie schalten das ERG ab, dann zählt das reale Streckenprofil
-  (Stefan, 10.12.2026, R-6.12) → **flache Strecke Pflicht** (R-6.9, Auswahl R-8.1). Protokoll und Auswertung
+  Parallelaufzeichnung). **Kein ERG-Modus** (Ausbelastung unmöglich) – freie Fahrt (`freeride`, Sim-Modus, flache
+  Strecke), geschaltet wird am Tarmac: `freeride` schaltet das ERG ab, dann zählt das reale Streckenprofil (Stefan,
+  10.12.2026, R-6.12) → **flache Strecke Pflicht** (R-6.9, Auswahl R-8.1). Protokoll und Auswertung
   (FTP = XCadey-10min-Ø × 0,90, Sentiero 3+10min): `modules/ftp-test.md`.
 - Liegt doch eine zweite Datei vor: in intervals.icu löschen oder von der Belastungsrechnung ausnehmen (Häkchen
   „Exclude from fitness/Not on fitness chart“ in der Aktivität). Gleiche Watt machen sie nicht harmlos – intervals.icu
@@ -599,9 +605,7 @@ R-8.2); Regel 4 ist für MyWhoosh bestätigt, Regel 5 umgeht eine offene Frage:
    zählt die reale Strecke“): dann zählt das reale Streckenprofil (Sim-Modus, R-6.9), die Watt folgen dem Gang.
    Passt für den FTP-Test, verlangt aber eine flache Strecke (R-8.1). Normale Workouts ohne freie Schritte laufen
    weiter in ERG.
-5. **Indoor-Intervalle als fester Wert über `workout_steps` (ein `power_pct`), nie als Bereich:** Welchen Wert
-   MyWhoosh aus einem Wattbereich nimmt, ist nicht geprüft – eine Rolle im ERG kann nur einen Wert halten,
-   angeblich das untere Ende oder die Mitte, eine Quelle dafür gibt es nicht (offen: R-8.2). Welcher Wert: R-7.10.
+5. **Indoor-Intervalle: fester Wert, nie Bereich** – Umsetzung R-6.13, Wert R-7.10, offen R-8.2.
 
 **Warum:** Was in der App ankommt, entscheidet, ob Stefan das Workout so fährt wie geplant.
 → H-6.12

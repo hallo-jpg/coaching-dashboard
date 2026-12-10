@@ -35,7 +35,7 @@ Leere Aktivitäten (alle Felder `null`) sind Strava-Hüllen (R-5.7) → nicht al
 | 1 | **Kern-Einheiten** | erfüllte `🎯 Kern`-Einheiten / geplante (verschoben & gefahren = erfüllt) | 3/3 | 2/3 | ≤1/3 |
 | 2 | **Lauf-km** | Σ `distanz_km` der Woche vs. **Basis = höherer Wert aus Vorwoche und Ø der 4 Wochen davor** | ≤ +10% | +10–20% | > +20% |
 | 3 | **Längster Lauf** | längster Einzellauf vs. längster Lauf der 30 Tage davor | ≤ +10% | +10–20% | > +20% |
-| 4 | **Kadenz Easy** | Ø `kadenz` der Easy-Läufe (Pace langsamer als 6:50/km), nach Dauer gewichtet | ≥ Ziel ~170 (Kennzahl `kadenz_ziel`) | bis 5 spm darunter | > 5 spm darunter |
+| 4 | **Kadenz Easy** | Ø `kadenz` der Easy-Läufe (Plan-Typ Easy/Longrun oder Ø HF ≤ 165), nach Dauer gewichtet – Ziel ~170 (Kennzahl `kadenz_ziel`) | ≥ 168 | 165–167 | < 165 |
 | 5 | **Kraft** | Kraft L + Kraft O (intervals.icu `WeightTraining` oder Stefans Meldung) | 2/2 | 1/2 | 0/2 |
 | 6 | **Beschwerden** | nur aus Stefans Meldungen – ohne Meldung = beschwerdefrei (nicht jede Woche abfragen) | keine | leicht, gemeldet | Verletzung gemeldet |
 
