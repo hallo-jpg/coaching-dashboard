@@ -188,8 +188,7 @@ setzen, wie es die Reise zulässt, und das im Plan sagen.
 ### Lauf-Workouts
 - Kein `.zwo`: `create_planned_workout(type: "Run")` mit `workout_steps` + `pace_pct_low/high` (100% = 6:28/km,
   Schwellenpace aus `athlete/profil.md` → Kennzahlen); synchronisiert über intervals.icu auf die COROS Pace 3.
-  Die Schwellenpace stimmt laut Stefan aktuell nicht – bis zum 5-km-Test KW05/27 sind alle Paces nur Orientierung,
-  gesteuert wird über die HF (R-1.6).
+  Die Schwellenpace stimmt laut Stefan aktuell nicht – bis zum 5-km-Test KW05/27 Easy, Longrun und gleichmäßige Abschnitte nach HF (Pace nur Orientierung); kurze Qualitätsintervalle (VO2max, Schwelle, Steigerungen) behalten Pace-Ziele, kalibriert an den letzten echten Daten (R-1.6).
   **Easy:** nach **HF ≤ 165 (Easy-Cap)** steuern und das in Zeile 1 nennen – die Pace ergibt sich. Planungsband
   84–91 % (~7:05–7:42) nur fürs km-Budget (R-3.5; Zone Z1 Easy = 75–87 %) · Kadenz-Ziel höchstens als Erinnerung in
   Zeile 1 („Kadenz ~170 nach Gefühl“), nie als Zweck oder Name des Laufs (R-2.2).
@@ -209,8 +208,9 @@ setzen, wie es die Reise zulässt, und das im Plan sagen.
   `WeightTraining`-Einheit mit der Übungsliste aus `athlete/profil.md` → Krafttraining (Reise: Band-Variante).
   Im Wochenplan an die Workout-Zeile anhängen (`+ 💪 Kraft O`) oder als eigene Zeile `💪 Kraft L`.
 - Flexibel, kein Kern. Ruhetag bleibt frei. **Kraft-Tage setzen (R-2.4, gilt für L und O):** an eine lockere
-  Radeinheit, **nicht an einen Lauftag**, nie nach langen Einheiten – dann lieber an einen kurzen Lauftag oder So
-  (einzige Lauftag-Ausnahme, R-2.4). **Kraft O hat keine Beine** → darf an den Vortag einer Lauf-Qualität.
+  Radeinheit, **nicht an einen Lauftag**, nie nach langen Radeinheiten (3h LIT, nicht der Longrun) – dann lieber an
+  einen kurzen Lauftag oder So. **So auch am Longrun-Tag erlaubt, Kraft L dann später am Tag.** Einzige
+  Lauftag-Ausnahmen: kurzer Lauftag, So (R-2.4). **Kraft O hat keine Beine** → darf an den Vortag einer Lauf-Qualität.
   **Kraft L hat Beine** → nicht am Vortag einer Qualität oder eines FTP-Tests, ab KW51 mit Plyometrie auf frische
   Beine. Plyometrie und Laufvolumen nie gleichzeitig steigern (R-2.4).
 - **TSS-Schätzung (ICU-Skala, R-3.3):** Lauf 35min ~38 · 40min ~43 · 40min + Steigerungen ~45 · 45min ~49 ·
@@ -225,8 +225,7 @@ setzen, wie es die Reise zulässt, und das im Plan sagen.
 - Nur bei Befund einen Block „🔄 Plan optimiert" im Output (was, warum, wohin verschoben).
 
 ### Steuerung Watt / Pace / Puls
-Rad nach **Watt**, Lauf nach **HF** (Easy-Cap 165, nie unter 160 – R-1.1), Pace bis zum 5-km-Test KW05/27 nur
-als Orientierung (R-1.6, R-3.5), Kadenz ~170 als Technikziel im Blick (R-2.2). Puls hat Vorrang bei: Rückkehr nach
+Rad nach **Watt**. Lauf: bis zum 5-km-Test KW05/27 Easy, Longrun und gleichmäßige Abschnitte nach HF (Pace nur Orientierung); kurze Qualitätsintervalle (VO2max, Schwelle, Steigerungen) behalten Pace-Ziele, kalibriert an den letzten echten Daten (R-1.6, R-3.5) · Easy-Cap 165, nie unter 160 (R-1.1). Kadenz ~170 als Technikziel im Blick (R-2.2). Puls hat Vorrang bei: Rückkehr nach
 Krankheit (+1: < 148 bpm), Hitze > 30 °C, Höhe > 2000 m – dann das Limit in den **Workout-Namen**.
 
 ---

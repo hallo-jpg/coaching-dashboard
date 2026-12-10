@@ -62,9 +62,10 @@ Max-Test – R-1.1). HF-Obergrenzen in Rennplänen nie unter 185.
 3min → 114–119% (5:25–5:40) · 4min → 110–115% (5:37–5:52) · 5–6min → 106–112% (5:47–6:06) · ab 8min → 105–108%.
 `get_pace_curve` ist nur **Plausibilitätscheck**, nicht Quelle: eine Zielpace schneller als der 1,5-km-Bestwert
 (aktuell 5:27/km) ist zu schnell; langsamer als die 5-km-Bestpace ist zu langsam.
-**Schwellenpace 6:28 stimmt laut Stefan aktuell nicht (10.12.2026)** – bis zum 5-km-Test KW05/27 Paces nur als
-Orientierung, Lauf-Steuerung über HF; neu setzen nach dem Test. Bis dahin bleiben Schwellenpace 6:28 und LTHR 185 als
-Kennzahl stehen – nie aus einem Trainingslauf neu setzen oder vorab korrigieren. Die Schwellenläufe je Intervall
+**Schwellenpace 6:28 stimmt laut Stefan aktuell nicht (10.12.2026)** – bis zum 5-km-Test KW05/27 Easy, Longrun und gleichmäßige Abschnitte nach HF (Pace nur Orientierung); kurze Qualitätsintervalle (VO2max, Schwelle, Steigerungen) behalten Pace-Ziele, kalibriert an den letzten echten Daten (Pace/HF/RPE je Intervall,
+Plausibilitätscheck `get_pace_curve`), weil die HF dort zu träge reagiert. Neu setzen nach dem Test; bis dahin
+bleiben Schwellenpace 6:28 und LTHR 185 als Kennzahl stehen – nie aus einem Trainingslauf neu setzen oder vorab
+korrigieren. Die Schwellenläufe je Intervall
 beobachten (Pace/HF/RPE); Start der Intervalle trotzdem nicht schneller als Plan.
 **Warum:** Die Zone war richtig, falsch war das langsame Ende für 3-min-Intervalle – Zielpaces aus der Pace-Kurve
 wären ein Workaround für eine vermutlich zu langsame Schwelle (Stefan hat widersprochen).
@@ -210,8 +211,9 @@ hoch potenziert mit Dehnung × Zyklenzahl – Stefan hat recht.
   stehend, einbeinig auf Stufe, Knie 30–40° halten – nicht sitzend mit KH auf den Knien; Stefan, 7.12.2026).
 - Lage **jeder Kraft (L und O)**: an eine lockere Radeinheit hängen, **nicht an einen Lauftag** – nach einem Lauf am
   Nachmittag ist Stefan hungrig und müde und isst erst, die Kraft fällt dann aus (1.11.2026). Nach langen Einheiten
-  nie (nach 3h LIT keine Kraft, Stefan 16.11.2026) – dann lieber an einen kurzen Lauftag (Mi nach Easy 30min ist für
-  Stefan ok) oder So; das ist die einzige Lauftag-Ausnahme.
+  nie (nach 3h LIT keine Kraft, Stefan 16.11.2026; gemeint sind lange Radeinheiten, nicht der Longrun) – dann lieber
+  an einen kurzen Lauftag (Mi nach Easy 30min ist für Stefan ok) oder So. **So auch am Longrun-Tag erlaubt, Kraft L
+  dann später am Tag** (Praxis KW50/KW51, von Stefan akzeptiert). Einzige Lauftag-Ausnahmen: kurzer Lauftag, So.
 - **Kraft O hat keine Beine** → darf an den Vortag einer Lauf-Qualität. **Kraft L hat Beine** → nicht am Vortag
   einer Qualität, ab KW51 mit Plyometrie auf frische Beine. **L und O dürfen 24 h auseinander liegen** (Stefan,
   10.12.2026: „egal, 24h sind auch okay“).

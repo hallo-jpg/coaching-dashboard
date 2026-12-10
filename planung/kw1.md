@@ -15,7 +15,7 @@
 | Di | 🏖️ Urlaub | – | – | ⬜ |  |
 | Mi | Ruhetag | – | – | ⬜ | Rückreise |
 | Do | 🚴 LIT 1h – 186W (Rolle) | 36 | – | ⬜ | erste Radeinheit nach 11 Tagen |
-| Fr | 🏃 Easy 40min – Kadenz 170 | 45 | – | ⬜ | 🎯 Kern |
+| Fr | 🏃 Easy 40min | 45 | – | ⬜ | 🎯 Kern · Kadenz ~170 im Blick |
 | Sa | 🚴 LIT lang 2h30 (Rolle) + 💪 Kraft O | 90 | – | ⬜ | 🎯 Kern · Kraft O später am Tag |
 | So | 🏃 Longrun locker 60min + 💪 Kraft L | 65 | – | ⬜ | 🎯 Kern |
 | **Total** | | **~235** | | | |

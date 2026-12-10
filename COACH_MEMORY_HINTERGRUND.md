@@ -60,6 +60,10 @@ entscheidet – die Schwelle steht im Verdacht, zu langsam zu sein, wird aber ni
 oder vorab korrigiert.“ Stefan, 10.12.2026: „Das Ding ist ja die Schwelle stimmt aktuell nicht und ich laufe easy
 eher nach HF Cap 165.“ Seitdem: Paces bis zum Test nur Orientierung, Lauf-Steuerung über HF (R-1.6).
 
+*Nachgeschärft 10.12.2026 (Coach, Stefan hat nicht widersprochen):* Die erste Fassung vom selben Tag „bis zum
+5-km-Test KW05/27 Paces nur als Orientierung, Lauf-Steuerung über HF“ war zu breit. Gilt für Easy, Longrun und
+gleichmäßige Abschnitte; kurze Qualitätsintervalle behalten Pace-Ziele, weil die HF dort zu träge reagiert (R-1.6).
+
 ### H-1.7 Rennpace-Ableitung vor dem Seelauf
 Vor dem Seelauf leitete der Coach aus 3×7min (mit Trabpausen, ACWR 1,7, TSB −15, 2 Tage nach 5,5h Rad) 6:50/km
 ab. Stefan lief 6:31 – der Coach lag 20 sek/km daneben.
@@ -172,6 +176,10 @@ Qualität, ab KW51 mit Plyometrie auf frische Beine. L und O ≥48h auseinander.
 *Stefan, 10.12.2026: „egal, 24h sind auch okay“ – L und O dürfen seitdem 24 h auseinander liegen; die übrigen
 Lage-Regeln (nicht an Lauftage, nie nach langen Einheiten, Kraft L nicht am Vortag einer Qualität, Plyometrie auf
 frische Beine) gelten unverändert (R-2.4).*
+
+*Klargestellt 10.12.2026 (Coach):* „oder So; das ist die einzige Lauftag-Ausnahme“ war mehrdeutig. So ist auch am
+Longrun-Tag erlaubt, Kraft L dann später am Tag – so liefen KW50/KW51 und Stefan hat es akzeptiert; „nach langen
+Einheiten nie“ meint die lange Radeinheit (3h LIT) (R-2.4).
 
 ---
 
