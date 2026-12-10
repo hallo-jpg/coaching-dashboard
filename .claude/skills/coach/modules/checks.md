@@ -57,18 +57,21 @@ Update nur mit ausdrücklichem „ja" von Stefan.
 **Teil 1 – Schwellenpace:** Nur aus einem **Wettkampf oder formalen Zeitlauf** (≥ 5 km, Vollgas) ableiten –
 nie aus Intervallen oder Trainingsläufen mit Confoundern (R-1.7); bis zum 5-km-Test KW05/27 keine Vorab-Korrektur (R-1.6).
 Zeitlauf 10 km: Schwellenpace ≈ 10km-Pace × 1,00 (bei ~60–66 min Dauer ≈ Schwellendauer) ·
-5 km: ≈ 5km-Pace × 1,05. Liegt der neue Wert > 2% schneller als die gespeicherte Schwelle (6:28/km):
+5 km: ≈ 5km-Pace × 1,05. Liegt der neue Wert > 2% schneller als die gespeicherte Schwelle (Kennzahl `schwellenpace` in `athlete/profil.md`):
 
 ```
-🏃 Neue Schwellenpace: [pace]/km (bisher 6:28) aus [Lauf, Datum].
+🏃 Neue Schwellenpace: [pace]/km (bisher [Kennzahl schwellenpace]) aus [Lauf, Datum].
 Neue Zonen: Z1 Easy [S+57 … S+132] · Z2 Aerob [S+27 … S+57] · Z3 Schwelle [S−18 … S+12] · Z4 VO2max [S−63 … S−18]
 Übernehmen? → [ja] / [nein]
 ```
-**ja** → `athlete/profil.md` (Kennzahl `schwellenpace`, Laufzonen, intervals.icu-Tempozonen), `generate.py` →
-`get_zone_data()` (Lauf-Zonen), `athlete/fortschritt.md` (Lauf-Entwicklung), `CLAUDE.md` Zeile
-Lauf-Schwellenwerte, Akte-Eintrag. **Stefan bitten, die Schwelle auch in intervals.icu zu setzen** – sonst zielen
-alle `pace_pct` falsch. `COACH_MEMORY.md` → `pace_pct`-Umrechnung (R-6.13) und VO2max-Paces (R-1.6) nachziehen;
-`python3 consistency_check.py` zeigt übersehene Stellen.
+**ja** → alle Stellen der Zeile `schwellenpace` in der Tabelle „Kennzahlen – wo sie stehen“ (`CLAUDE.md`):
+`athlete/profil.md` (Kennzahl `schwellenpace`, Laufprofil mit 5-km-Prognose und Easy-Run-Tempo, Laufzonen,
+Herkunft in Sekunden, intervals.icu-Tempozonen), `CLAUDE.md` Zeile Lauf-Schwellenwerte, `COACH_MEMORY.md` → R-1.4,
+VO2max-Paces (R-1.6), Easy-Band (R-2.3, R-3.5), `pace_pct`-Umrechnung (R-6.13), Skill Schritt 4 (Lauf-Budget,
+Lauf-Workouts: 100 %, Easy, Schwelle, VO2max), `modules/retro.md` (Bewertung Lauf Easy, Easy-Grenze Kennzahl 4),
+`planung/workout_index.md` (Lauf-Abschnitt), `generate.py` → `get_zone_data()` (Lauf-Zonen), `athlete/fortschritt.md`
+(Lauf-Entwicklung), Akte-Eintrag. **Stefan bitten, die Schwelle auch in intervals.icu zu setzen** – sonst zielen
+alle `pace_pct` falsch. Danach `python3 consistency_check.py` – meldet übersehene ✔-Stellen; ✋-Stellen von Hand.
 
 **Teil 2 – Distanz-PR:** `get_pace_curve` (1,5 / 5 / 10 km) vs. „Lauf-PR-Referenz" in `fortschritt.md`.
 > 2% schneller → Hinweis + Frage „PR speichern?". Priorität 5 km → 10 km → 1,5 km.

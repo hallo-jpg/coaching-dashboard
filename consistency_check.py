@@ -106,8 +106,27 @@ _TAB_PROZ_WATT = re.compile(r"\|\s*\**" + _BEREICH + r"\s?%\**\s*\|\s*\**(\d{3})
 _LIT = re.compile(r"\bLIT\b")
 _LIT_ENDE = re.compile(r"[+·|]|\b(?:SwSp|MIT|HIT|KA)\b")   # nächster Trenner / andere Einheit beendet das LIT-Fenster
 _WATT = re.compile(r"(?<![\d,.])(\d{3})\s?W\b")
-_ZONE = re.compile(r"Z([1-4])[\s:|*]*(\d:\d\d)\s*[–-]\s*(\d:\d\d)")
+# Zonenname optional („| Z1 Easy | 7:25–8:40/km |“), nur die Namen aus der Laufzonen-Tabelle
+_ZONE = re.compile(r"Z([1-4])(?:\s+(?:Easy|Aerob|Schwelle|VO2max))?[\s:|*]*(\d:\d\d)\s*[–-]\s*(\d:\d\d)")
 _HUNDERT = re.compile(r"100\s?%\s?=\s?(\d:\d\d)")
+# umgekehrt: „6:03/km = 100%“, „388 s/km (6:28) = 100%“
+_HUNDERT_REV = re.compile(r"(?:(\d{3})\s?(?:s|sek)/km\s*\(\s*)?(\d:\d\d)(?:\s?/\s?km)?\)?\**\s?=\s?100\s?%")
+# Schwelle in Sekunden: „Schwellenpace 388 s/km“, „Pace = 388 sek / (pace_pct / 100)“
+_SCHWELLE_SEK = [
+    re.compile(r"Schwelle\w*\s+(\d{3})\s?(?:s|sek)/km"),
+    re.compile(r"(\d{3})\s?(?:s|sek)\s*/\s*\(\s*pace_pct"),
+]
+# %-der-Schwellengeschwindigkeit → Pace: „84–91 % (~7:05–7:42)“, „105% = 6:10“, „| 84–91% | 7:42–7:05/km |“
+_P = r"(?<![\d,.])(\d{2,3})(?:\s?[–-]\s?(\d{2,3}))?\s?%"
+_T = r"(?<!\d)(\d{1,2}:\d\d)(?:\s*[–-]\s*(\d{1,2}:\d\d))?"
+_PROZ_PACE = re.compile(_P + r"(?!\s?FTP)\**\s*(?:=\s*|\(\s*)~?\s?" + _T)
+_TAB_PROZ_PACE = re.compile(r"\|\s*\**" + _P + r"\**\s*\|\s*\**" + _T + r"\s?/km")
+# umgekehrt: „~7:05–7:42 (84–91 %)“
+_PACE_PROZ = re.compile(_T + r"(?:/km)?\s*\(\s*" + _P + r"\s*\)")
+# Easy-Band ohne Prozentangabe, nur mit Label: „Easy ~7:05–7:42“, „Easy = ~7:05–7:42/km“, „Easy-Band ~…“
+_EASY_BAND = re.compile(r"\bEasy(?:-Band)?\s*=?\s*~\s?(\d:\d\d)\s*[–-]\s*(\d:\d\d)(?!(?:/km)?\s*\(\s*\d)")
+EASY_BAND_PCT = (84, 91)   # Planungsband Easy in % der Schwellengeschwindigkeit (R-3.5)
+PACE_TOLERANZ_S = 3        # Rundung bei %-Umrechnung (75 % = 8:37, im Text 8:40)
 # Offsets (Sekunden) zur Schwellenpace, aus profil.md „Herkunft“: (schnellere, langsamere Grenze – Reihenfolge wie im Text)
 ZONEN_OFFSET = {"1": (57, 132), "2": (27, 57), "3": (-18, 12), "4": (-63, -18)}
 
@@ -134,7 +153,8 @@ def _paare(proz, watt, ftp, datei, nr):
 
 
 def pruefe_abgeleitet(dateien: dict[str, str], kz: dict[str, str]) -> list[Befund]:
-    """Prüft aus den Kennzahlen abgeleitete Werte: %FTP↔Watt, LIT-Watt, Laufzonen."""
+    """Prüft aus den Kennzahlen abgeleitete Werte: %FTP↔Watt, LIT-Watt, Laufzonen, 100-%-Basis,
+    %-Bänder der Schwellengeschwindigkeit ↔ Pace (inkl. Easy-Band)."""
     ftp = int(kz["ftp_w"])
     lit_pct = int(kz["lit_rolle_pct"])
     lit_w = round(lit_pct * ftp / 100)
@@ -178,7 +198,41 @@ def pruefe_abgeleitet(dateien: dict[str, str], kz: dict[str, str]) -> list[Befun
             for m in _HUNDERT.finditer(zeile):
                 if _sek(m.group(1)) != schwelle:
                     befunde.append(Befund(datei, nr, f"100 % = {m.group(1)} → Schwellenpace {kz['schwellenpace']} erwartet, {m.group(1)} gefunden"))
+            for m in _HUNDERT_REV.finditer(zeile):
+                sek, mmss = m.group(1, 2)
+                if _sek(mmss) != schwelle or (sek and int(sek) != schwelle):
+                    befunde.append(Befund(datei, nr, f"{m.group(0).strip('* ')} → Schwellenpace {kz['schwellenpace']} ({schwelle} s/km) erwartet"))
+            for muster in _SCHWELLE_SEK:
+                for m in muster.finditer(zeile):
+                    if int(m.group(1)) != schwelle:
+                        befunde.append(Befund(datei, nr, f"{m.group(1)} s/km → Schwellenpace {kz['schwellenpace']} = {schwelle} s/km erwartet"))
+            # 4. %-Bänder der Schwellengeschwindigkeit ↔ Pace
+            gesehen: set[tuple[int, int]] = set()
+            for muster, pi, ti in ((_PROZ_PACE, (1, 2), (3, 4)), (_TAB_PROZ_PACE, (1, 2), (3, 4)), (_PACE_PROZ, (3, 4), (1, 2))):
+                for m in muster.finditer(zeile):
+                    if (m.start(), m.end()) in gesehen or m.group(*pi) == ("100", None):
+                        continue   # „100% = m:ss“ prüft _HUNDERT
+                    gesehen.add((m.start(), m.end()))
+                    befunde += _pace_paare(m.group(*pi), m.group(*ti), schwelle, kz["schwellenpace"], datei, nr)
+            for m in _EASY_BAND.finditer(zeile):
+                befunde += _pace_paare(tuple(str(p) for p in EASY_BAND_PCT), m.group(1, 2), schwelle, kz["schwellenpace"], datei, nr)
     return befunde
+
+
+def _pace_paare(proz, pace, schwelle: int, schwelle_txt: str, datei, nr):
+    """proz/pace: (von, bis|None). Pace = Schwelle / (% / 100); Reihenfolge egal (höheres % = schneller)."""
+    if (proz[1] is None) != (pace[1] is None):
+        return []
+    p = [int(x) for x in proz if x]
+    if not all(40 <= x <= 140 for x in p):
+        return []
+    erwartet = sorted(round(schwelle * 100 / x) for x in p)
+    gefunden = sorted(_sek(x) for x in pace if x)
+    if all(abs(e - g) <= PACE_TOLERANZ_S for e, g in zip(erwartet, gefunden)):
+        return []
+    p_txt = "–".join(str(x) for x in p)
+    return [Befund(datei, nr, f"{p_txt} % der Schwelle {schwelle_txt} → {'–'.join(_mmss(e) for e in erwartet)} erwartet, "
+                              f"{'–'.join(_mmss(g) for g in gefunden)} gefunden")]
 
 
 def kw_zeilen_ab(text: str, kw: int, today: date) -> str:

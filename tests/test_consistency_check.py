@@ -158,6 +158,90 @@ def test_laufzonen(kz):
     assert len(_abg("100% = 6:03/km", kz)) == 1
 
 
+# --- Task 9 Fix: Schwellenpace in %-Bändern, umgekehrter 100-%-Satz, benannte Zonenzeilen ---
+
+def test_pace_prozent_band_passt(kz):
+    assert _abg("**Easy:** Planungsband 84–91 % (~7:05–7:42), HF-Cap 165", kz) == []
+    assert _abg("Easy und Longrun-Grundteil mit Pace **84–91 % (~7:05–7:42)**", kz) == []
+    assert _abg("**Schwelle:** 97–105% (6:10–6:40) · **VO2max:** 105–119% (5:25–6:10)", kz) == []
+    assert _abg("75–87% = 8:40–7:25 (Zone Z1 Easy; Planungsband Easy 84–91 %, R-3.5), 105% = 6:10, 119% = 5:25.", kz) == []
+    assert _abg("  Easy ~7:05–7:42 (84–91 %) @ HF 155–165, die HF entscheidet", kz) == []
+
+
+def test_pace_prozent_band_falsch(kz):
+    b = _abg("Planungsband 84–91 % (~7:00–7:42)", kz)
+    assert len(b) == 1 and "84–91" in b[0].text and "7:00" in b[0].text
+    assert len(_abg("VO2max: 105% = 6:20", kz)) == 1
+    assert len(_abg("  Easy ~7:05–7:30 (84–91 %) @ HF 155–165", kz)) == 1
+    assert len(_abg("**Schwelle:** 97–105% (6:00–6:30)", kz)) == 1
+
+
+def test_pace_prozent_band_keine_zonendefinition(kz):
+    assert _abg("- 15m 88-91% Pace · Zielpace 5:30–5:40/km", kz) == []
+    assert _abg("SwSp 89 % FTP (4:00 min Pause)", kz) == []
+    assert _abg("Fr Lauf-VO2max **5×3** (5:30–5:40/km) · 90 % der Zeit", kz) == []
+    assert _abg("🕓 Planungsband 84–91 % (~7:00–7:42)", kz) == []
+
+
+def test_pace_prozent_tabelle(kz):
+    assert _abg("| 84–91% | 7:42–7:05/km | **Easy Run** |", kz) == []
+    assert _abg("| 105–119% | 6:10–5:25/km | Z4 VO2max |", kz) == []
+    assert len(_abg("| 70–80% | 8:38–7:33/km | **Easy Run** |", kz)) == 1
+    assert _abg("| 55% | 11:45/km | **Gehen** |", kz) == []
+    assert len(_abg("| 55% | 11:00/km | **Gehen** |", kz)) == 1
+
+
+def test_easy_band_ohne_prozent(kz):
+    assert _abg("(1) Kein langsames Trotten; Easy = ~7:05–7:42/km @ HF 155–165", kz) == []
+    assert _abg("| Lauf Easy | HF ≤ 165 (Easy-Band ~7:05–7:42 nur Orientierung) |", kz) == []
+    assert len(_abg("Easy = ~7:15–7:45/km @ HF 155–165", kz)) == 1
+    assert len(_abg("(Easy-Band ~7:05–7:30 nur Orientierung)", kz)) == 1
+    # echte Ist-Paces sind keine Zonendefinition
+    assert _abg("mit Stefans echter Easy-Pace (~7:05–7:10) rechnen", kz) == []
+    assert _abg("Die belegten Easy-Läufe (7:10–7:35/km @ 155–163 bpm)", kz) == []
+
+
+def test_hundert_umgekehrt(kz):
+    assert _abg("- `pace_pct` = % der Schwellen*geschwindigkeit*, **388 s/km (6:28) = 100%**: 75–87% = 8:40–7:25", kz) == []
+    assert len(_abg("**388 s/km (6:15) = 100%**", kz)) == 1
+    assert len(_abg("**375 s/km (6:28) = 100%**", kz)) == 1
+    assert len(_abg("- Intensität in %Schwellenpace (Basis: **6:03/km = 100%**)", kz)) == 1
+    assert _abg("Basis: **6:28/km = 100%**", kz) == []
+
+
+def test_schwelle_sekunden(kz):
+    assert _abg("Pace-Bänder gerechnet aus Schwellenpace 388 s/km (Z1 +57…+132)", kz) == []
+    assert len(_abg("Pace-Bänder gerechnet aus Schwellenpace 363 s/km (Z1 +57…+132)", kz)) == 1
+    assert _abg("Pace = 388 sek / (pace_pct / 100)", kz) == []
+    assert len(_abg("Pace = 363 sek / (pace_pct / 100)        # 363 sek = 6:03/km", kz)) == 1
+
+
+def test_zonenzeile_mit_namen(kz):
+    ok = ("| Z1 Easy | 7:25–8:40/km | **≤ 165 bpm** |\n| Z2 Aerob | 6:55–7:25/km | 166–174 bpm |\n"
+          "| Z3 Schwelle | 6:10–6:40/km | 175–189 bpm |\n| Z4 VO2max | 5:25–6:10/km | ≥ 190 bpm |")
+    assert _abg(ok, kz) == []
+    assert len(_abg("| Z1 Easy | 7:20–8:40/km | **≤ 165 bpm** |", kz)) == 1
+    assert len(_abg("| Z3 Schwelle | 6:00–6:40/km | 175–189 bpm |", kz)) == 1
+    assert _abg("(Zone Z1 Easy = 75–87 %)", kz) == []
+
+
+def test_probe_schwellenpace(kz):
+    """Geänderte Schwellenpace: jede abgeleitete Stelle meldet sich."""
+    kz2 = dict(kz, schwellenpace="6:15")
+    zeilen = [
+        "Easy ~7:05–7:42 (84–91 %) @ HF 155–165",
+        "**Easy:** Planungsband 84–91 % (~7:05–7:42)",
+        "**Schwelle:** 97–105% (6:10–6:40)",
+        "Easy = ~7:05–7:42/km @ HF 155–165",
+        "(Easy-Band ~7:05–7:42 nur Orientierung)",
+        "**388 s/km (6:28) = 100%**",
+        "| Z1 Easy | 7:25–8:40/km | ≤ 165 |",
+        "Pace = 388 sek / (pace_pct / 100)",
+    ]
+    for z in zeilen:
+        assert _abg(z, kz2), z
+
+
 KW = """# KW50
 
 ## Wochenplan

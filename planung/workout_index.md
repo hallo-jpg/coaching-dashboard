@@ -143,7 +143,7 @@
 ## Laufen – Status & Workout-Bibliothek
 
 Lauf-Workouts werden via `create_planned_workout` (type: "Run") direkt in intervals.icu angelegt.
-- Intensität in %Schwellenpace (Basis: **6:03/km = 100%**)
+- Intensität in %Schwellenpace (Basis: Kennzahl `schwellenpace` in `athlete/profil.md`, derzeit **6:28/km = 100%**)
 - .zwo funktioniert NUR für Rad; Laufeinheiten via MCP-Text-Parser-Format
 
 ### ⚠️ Pace-Konvention (verifiziert 26.7.2026)
@@ -151,19 +151,20 @@ Lauf-Workouts werden via `create_planned_workout` (type: "Run") direkt in interv
 `pace_pct` = **% der Schwellen-Geschwindigkeit**, nicht der Pace-Zahl. Umrechnung:
 
 ```
-Pace = 363 sek / (pace_pct / 100)        # 363 sek = 6:03/km
+Pace = 388 sek / (pace_pct / 100)        # Schwellenpace 6:28/km in Sekunden (R-6.13)
 ```
 
-**Höherer Prozentwert = schneller.** Belegte Werte:
+**Höherer Prozentwert = schneller.** Werte bei der aktuellen Schwellenpace (Konvention belegt 26.7.2026):
 
 | pace_pct | Pace | Verwendung |
 |---|---|---|
-| 55% | 11:00/km | **Gehen** – nie als Laufschritt verwenden |
-| 62–70% | 9:45–8:38/km | Auslaufen |
-| 65–73% | 9:18–8:17/km | Einlaufen |
-| 70–80% | 8:38–7:33/km | **Easy Run** (Stefans Standardband) |
-| 95–103% | 6:22–5:52/km | Z3 Schwelle |
-| 108–120% | 5:36–5:02/km | Z4 VO2max / Strides |
+| 55% | 11:45/km | **Gehen** – nie als Laufschritt verwenden |
+| 62–70% | 10:26–9:14/km | Auslaufen |
+| 65–73% | 9:57–8:52/km | Einlaufen |
+| 84–91% | 7:42–7:05/km | **Easy Run** – Planungsband, HF-Cap entscheidet (R-3.5) |
+| 97–105% | 6:40–6:10/km | Z3 Schwelle |
+| 105–119% | 6:10–5:25/km | Z4 VO2max |
+| 118–122% | 5:29–5:18/km | Strides (Warmup-Primer, R-6.4) |
 
 ### 🐞 Bekannte Limitierung: keine Schritte unter 1 Minute
 
@@ -227,7 +228,7 @@ Kleinste darstellbare Einheit: **exakt 60 Sekunden.** Alles wird auf volle Minut
 
 ---
 
-### Easy Runs (Z1, 65–80% Pace, ~7:00–7:45/km)
+### Easy Runs (Z1 · Planungsband 84–91 % (~7:05–7:42/km), R-3.5)
 
 | Name | Dauer | rTSS ca. | Einsatz |
 |---|---|---|---|
