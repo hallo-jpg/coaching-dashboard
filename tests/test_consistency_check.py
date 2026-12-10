@@ -338,6 +338,15 @@ def test_verweise(tmp_path):
     assert len(v("")) == 1  # H-3.3 ohne R-3.3
 
 
+def test_verweise_entfallene_nummer(tmp_path):
+    (tmp_path / "COACH_MEMORY.md").write_text("### R-1.4 a\n### R-1.6 b\n")
+    v = lambda t: pruefe_verweise({"x.md": t}, tmp_path)
+    assert v("*R-1.5 entfällt – in R-1.6 aufgegangen.*") == []
+    assert len(v("siehe R-1.5")) == 1
+    assert len(v("R-1.5 gilt, die alte Fassung entfällt")) == 1
+    assert len(v("*R-1.5 entfällt – in R-1.7 aufgegangen.*")) == 1   # Ziel muss existieren
+
+
 def test_verweise_erzeugte_datei(tmp_path):
     (tmp_path / "gen.py").write_text("x")
     v = lambda t: pruefe_verweise({"x.md": t}, tmp_path)

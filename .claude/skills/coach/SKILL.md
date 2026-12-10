@@ -95,7 +95,10 @@ Im Output unter 🎯 Standort steht immer die Zeile **`Module: …`** mit den ta
 
 1. `athlete/profil.md` (immer)
 2. `planung/periodisierung.md` (immer) – **Richtwert**, nie blind übernehmen; die Daten haben Vorrang
-3. `planung/kw[N].md` und die letzte Datei in `planung/archiv/`
+3. `planung/kw[N].md` – **N ist die Woche, um die es geht:** beim Planen die **zu planende** Woche (meist ein Stub aus
+   der Vorwoche: Rahmen, keine Vorgabe – Muster und offene Fragen darin gegen die Regeln prüfen), beim
+   Mid-Week-Check-In die laufende. Beim Planen zusätzlich die **laufende** Woche `planung/kw[N-1].md` (Ist-Stand)
+   bzw. nach Wochenabschluss die letzte Datei in `planung/archiv/`.
 4. `COACHING_AKTE.md` – die obersten Einträge (neueste zuerst)
 5. `planung/langfristplan.md` – bei Blockwechsel, Saisonfragen, Laufbudget-/Präventionsfragen
 6. `planung/workout_index.md` – bei Rad-Planung
@@ -132,7 +135,7 @@ Bei Wochenplanung danach: **Retro** (`modules/retro.md`) → **Checks** (`module
 - Lauf-Budget (hart, `periodisierung.md` → Laufaufbau): Wochen-km **max. +10%** gegenüber dem höheren Wert aus
   Vorwoche und Ø der 4 Wochen davor (Basis < 15 km: +3 km absolut) – dieselbe Grenze zeigt das Dashboard · längster Lauf **max. +10%** ggü. den 30 Tagen davor ·
   Easy ~7:05–7:42 (84–91 %) @ HF 155–165, die HF entscheidet (R-3.5) · kein langsames Trotten (R-2.3) · bindet die
-  km-Grenze: Longrun vor viertem Lauf (R-3.4).
+  km-Grenze: Longrun vor viertem Lauf (R-3.4) · Plyometrie und Laufvolumen nie gleichzeitig steigern (R-2.4).
 - Beschwerdefrei ist der Standard (R-2.1): keine Schmerz-/Abbruchregeln in Pläne. Meldet Stefan
   Beschwerden, dann reagieren (Laufvolumen auf den Stand von vor 2 Wochen, Rad kompensiert).
 
@@ -174,7 +177,8 @@ setzen, wie es die Reise zulässt, und das im Plan sagen.
 4. **Wattvorgabe:** Alle Workouts laufen auf **%FTP** – `.zwo`-Dateien skalieren automatisch mit der FTP aus
    `athlete/profil.md` → Kennzahlen. Offset Rolle ÷ XCadey 1,00 → Indoor-Watt = XCadey-Watt, keine Umrechnung
    (R-6.8). **Absolute Watt in Zeile 1** der Description (R-6.12). **Indoor: fester Wert = Mitte des Zielbereichs
-   (`workout_steps`), outdoor: Korridor (Description-Route)** – R-6.13, Stefans Entscheidung R-7.10. LIT auf der Rolle
+   (`workout_steps`), outdoor: Korridor (Description-Route)** – R-6.13, Stefans Entscheidung R-7.10. Zielbereich =
+   %FTP-Bereich des Intervalltyps in `athlete/profil.md` → Workout-Zielwattwerte (R-7.10). LIT auf der Rolle
    mit 60 % FTP (R-6.6). Weitere Fallen beim Anlegen: R-6.13.
 5. **KA:** 91% FTP @ 55 rpm auf den Intervallen, 55% / 65 rpm Pause, Warmup-Staircase 60/70/80/90%
    (`KA_1x10_SwSp_3x12` hat keine Treppe → vor Einsatz ergänzen, R-6.15), wenig KH + Koffein vorher. Geht in ERG (R-6.2).
@@ -198,9 +202,11 @@ setzen, wie es die Reise zulässt, und das im Plan sagen.
   `kraft_modell`, Regeln R-2.4 – Oberkörper ist Stefans eigenes Ziel), L und O ≥ 48h Abstand, als eigene
   `WeightTraining`-Einheit mit der Übungsliste aus `athlete/profil.md` → Krafttraining (Reise: Band-Variante).
   Im Wochenplan an die Workout-Zeile anhängen (`+ 💪 Kraft O`) oder als eigene Zeile `💪 Kraft L`.
-- Flexibel, kein Kern. Ruhetag bleibt frei. **Kraft O hat keine Beine** → darf an den Vortag einer Lauf-Qualität.
+- Flexibel, kein Kern. Ruhetag bleibt frei. **Kraft-Tage setzen (R-2.4, gilt für L und O):** an eine lockere
+  Radeinheit, **nicht an einen Lauftag**, nie nach langen Einheiten – dann lieber an einen kurzen Lauftag oder So
+  (einzige Lauftag-Ausnahme, R-2.4). **Kraft O hat keine Beine** → darf an den Vortag einer Lauf-Qualität.
   **Kraft L hat Beine** → nicht am Vortag einer Qualität oder eines FTP-Tests, ab KW51 mit Plyometrie auf frische
-  Beine. Bevorzugt an eine lockere Rolleneinheit, nie nach langen Einheiten (R-2.4).
+  Beine. Plyometrie und Laufvolumen nie gleichzeitig steigern (R-2.4).
 - **TSS-Schätzung (ICU-Skala, R-3.3):** Lauf 35min ~38 · 40min ~43 · 40min + Steigerungen ~45 · 45min ~49 ·
   50min ~54 · Rad SwSp 3×10/90min 81 · LIT 2h15 81 (~0,6 TSS/min). Qualitätsläufe ohne ICU-Richtwert: alte
   rTSS-Schätzung (Schwelle 2×8min ~50 · VO2max 3×5min ~55) + ~20 % – maßgeblich ist der ICU-Wert (Schritt 6).

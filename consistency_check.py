@@ -318,7 +318,7 @@ def _ueberschrift_ids(root: Path, name: str, art: str) -> set[str] | None:
 
 def pruefe_verweise(dateien: dict[str, str], root: Path) -> list[Befund]:
     """Backtick-Pfade müssen existieren (außer hinter „erzeugt“ in derselben Zeile: Generator-Ausgabe);
-    R-/H-Verweise brauchen eine Überschrift (erst nach der Migration)."""
+    R-/H-Verweise brauchen eine Überschrift (erst nach der Migration), außer direkt vor „entfällt“."""
     befunde: list[Befund] = []
     r_ids = _ueberschrift_ids(root, "COACH_MEMORY.md", "R")
     h_ids = _ueberschrift_ids(root, "COACH_MEMORY_HINTERGRUND.md", "H")
@@ -348,6 +348,8 @@ def pruefe_verweise(dateien: dict[str, str], root: Path) -> list[Befund]:
                 continue
             for m in _ID.finditer(zeile):
                 art, nummer = m.groups()
+                if zeile[m.end():].lstrip().startswith("entfällt"):
+                    continue   # Hinweis auf eine bewusst freie Nummer („R-1.5 entfällt – in R-1.6 aufgegangen“)
                 ids = r_ids if art == "R" else h_ids
                 if ids is not None and nummer not in ids:
                     ziel = "COACH_MEMORY.md" if art == "R" else "COACH_MEMORY_HINTERGRUND.md"
