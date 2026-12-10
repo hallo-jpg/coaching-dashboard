@@ -8,7 +8,7 @@
 **Tarmac SL8 mit XCadey auf den Tacx Flux.** **Nur eine Datei: XCadey → COROS DURA** – keine
 Parallelaufzeichnung (Offset Rolle ÷ XCadey = 1,00, R-6.8). **Kein ERG-Modus** – Level-/Standardmodus,
 geschaltet wird am Tarmac. Ventilator an, XCadey vor dem Start nullen, Tacx-Spindown nach 10min Warmfahren.
-Flache Strecke in MyWhoosh (R-6.9, offen: R-8.1). Alle Wintertests (KW40, KW48, KW05/27, KW09/27) identisch
+Flache Strecke in MyWhoosh (R-6.9, Auswahl offen: R-8.1). Alle Wintertests (KW40, KW48, KW05/27, KW09/27) identisch
 aufbauen – nur die Differenz zählt.
 
 ## Testwoche (Mini-Taper)
@@ -24,14 +24,13 @@ aufbauen – nur die Differenz zählt.
 
 **T-0 liegt immer auf Sa oder So** (R-3.7 – werktags nach der Arbeit mental zu zehrend). Keine Qualität in den 3 Tagen davor. Readiness ≥ 70 am Testtag, sonst um 1–2 Tage schieben.
 
-**Indoor-App MyWhoosh:** Der Test läuft ohne ERG im Level-Modus (R-6.11 – maßgeblich). Dass `freeride`-Schritte
-das ERG abschalten, ist nur für die Tacx-App belegt (getestet 30.9.2026, R-6.12) – **in MyWhoosh ungeprüft, vor
-dem Test KW05/27 mit Stefan klären (R-8.2)**, auch wie dort der Level-Modus eingestellt wird – nicht annehmen (R-5.1).
-Die freie Fahrt in MyWhoosh simuliert Gelände → flache Strecke wählen (R-6.9). DURA koppelt **nur den XCadey**,
-nie den Flux.
+**Indoor-App MyWhoosh:** Der Test läuft ohne ERG (R-6.11 – maßgeblich). In MyWhoosh schalten `freeride`-Schritte
+das ERG ab, dann zählt das reale Streckenprofil (Sim-Modus) – Stefan, 10.12.2026: „ja tut es und dann zählt die
+reale Strecke“ (R-6.12). Deshalb **flache Strecke Pflicht** (R-6.9); welche, wird vor dem Test KW05/27 mit Stefan
+festgelegt (R-8.1) – nicht selbst wählen (R-5.1). DURA koppelt **nur den XCadey**, nie den Flux.
 
 **Workout in intervals.icu:** `type: "Ride"`, Name ohne Emoji: „FTP-Test Sentiero 3+10min", Zeile 1 der
-Description: „Kein ERG – Level-Modus, flache Strecke. XCadey an DURA." plus Pacing-Vorgabe mit absoluten
+Description: „Kein ERG (freie Fahrt), flache Strecke [Name aus R-8.1]. XCadey an DURA." plus Pacing-Vorgabe mit absoluten
 Startwatt und Checkpoint (R-6.11 – nie nur „All-Out“). Schritte als Description-Route (freie Fahrt in den
 All-Outs).
 

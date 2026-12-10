@@ -134,7 +134,8 @@ Bei Wochenplanung danach: **Retro** (`modules/retro.md`) → **Checks** (`module
 - Rampe: +10–15%/Woche Gesamtvolumen. Ausgefallenes wird **nicht** kompensiert (max. +10% TSS).
 - Lauf-Budget (hart, `periodisierung.md` → Laufaufbau): Wochen-km **max. +10%** gegenüber dem höheren Wert aus
   Vorwoche und Ø der 4 Wochen davor (Basis < 15 km: +3 km absolut) – dieselbe Grenze zeigt das Dashboard · längster Lauf **max. +10%** ggü. den 30 Tagen davor ·
-  Easy ~7:05–7:42 (84–91 %) @ HF 155–165, die HF entscheidet (R-3.5) · kein langsames Trotten (R-2.3) · bindet die
+  Easy nach HF ≤ 165, die Pace ergibt sich – fürs km-Budget mit Easy ~7:05–7:42 (84–91 %) bzw. der echten
+  Easy-Pace rechnen (R-3.5) · kein langsames Trotten (R-2.3) · bindet die
   km-Grenze: Longrun vor viertem Lauf (R-3.4) · Plyometrie und Laufvolumen nie gleichzeitig steigern (R-2.4).
 - Beschwerdefrei ist der Standard (R-2.1): keine Schmerz-/Abbruchregeln in Pläne. Meldet Stefan
   Beschwerden, dann reagieren (Laufvolumen auf den Stand von vor 2 Wochen, Rad kompensiert).
@@ -176,8 +177,9 @@ setzen, wie es die Reise zulässt, und das im Plan sagen.
      R-6.15. Bewusste Abweichung: `Warmup-Abweichung: <Grund>` in die Description.
 4. **Wattvorgabe:** Alle Workouts laufen auf **%FTP** – `.zwo`-Dateien skalieren automatisch mit der FTP aus
    `athlete/profil.md` → Kennzahlen. Offset Rolle ÷ XCadey 1,00 → Indoor-Watt = XCadey-Watt, keine Umrechnung
-   (R-6.8). **Absolute Watt in Zeile 1** der Description (R-6.12). **Indoor: fester Wert = Mitte des Zielbereichs
-   (`workout_steps`), outdoor: Korridor (Description-Route)** – R-6.13, Stefans Entscheidung R-7.10. Zielbereich =
+   (R-6.8). **Absolute Watt in Zeile 1** der Description (R-6.12). **Indoor: fester Wert leicht oberhalb der Mitte
+   des Zielbereichs (Stefan, 10.12.2026; `workout_steps`, ein `power_pct` – nie ein Bereich, R-6.12), outdoor:
+   Korridor (Description-Route)** – R-6.13, Stefans Entscheidung R-7.10 (z.B. HIT_EB 106–112 % → ~110 % = 341W). Zielbereich =
    %FTP-Bereich des Intervalltyps in `athlete/profil.md` → Workout-Zielwattwerte (R-7.10). LIT auf der Rolle
    mit 60 % FTP (R-6.6). Weitere Fallen beim Anlegen: R-6.13.
 5. **KA:** 91% FTP @ 55 rpm auf den Intervallen, 55% / 65 rpm Pause, Warmup-Staircase 60/70/80/90%
@@ -186,8 +188,11 @@ setzen, wie es die Reise zulässt, und das im Plan sagen.
 ### Lauf-Workouts
 - Kein `.zwo`: `create_planned_workout(type: "Run")` mit `workout_steps` + `pace_pct_low/high` (100% = 6:28/km,
   Schwellenpace aus `athlete/profil.md` → Kennzahlen); synchronisiert über intervals.icu auf die COROS Pace 3.
-  **Easy:** Planungsband 84–91 % (~7:05–7:42), HF-Cap 165 entscheidet (R-3.5; Zone Z1 Easy = 75–87 %) ·
-  Kadenz-Ziel in Name **und** Zeile 1 („Kadenz 165–170 nach Gefühl“, R-2.2).
+  Die Schwellenpace stimmt laut Stefan aktuell nicht – bis zum 5-km-Test KW05/27 sind alle Paces nur Orientierung,
+  gesteuert wird über die HF (R-1.6).
+  **Easy:** nach **HF ≤ 165 (Easy-Cap)** steuern und das in Zeile 1 nennen – die Pace ergibt sich. Planungsband
+  84–91 % (~7:05–7:42) nur fürs km-Budget (R-3.5; Zone Z1 Easy = 75–87 %) · Kadenz-Ziel höchstens als Erinnerung in
+  Zeile 1 („Kadenz ~170 nach Gefühl“), nie als Zweck oder Name des Laufs (R-2.2).
   **Schwelle:** 97–105% (6:10–6:40) · **VO2max:** 105–119% (5:25–6:10) – innerhalb der Zone wählt die
   Intervalldauer das Ende (R-1.6).
 - **Qualität (VO2max/Schwelle/Tempo): Warmup 8–10min locker → 4×20s @118–122% / 40s → 2min locker** –
@@ -199,7 +204,8 @@ setzen, wie es die Reise zulässt, und das im Plan sagen.
 
 ### Kraft
 - **Hybrid: 1× Kraft L (Lauf-Athletik, ~25–30min) + 1× Kraft O (Oberkörper, ~30–35min)** pro Woche (Kennzahl
-  `kraft_modell`, Regeln R-2.4 – Oberkörper ist Stefans eigenes Ziel), L und O ≥ 48h Abstand, als eigene
+  `kraft_modell`, Regeln R-2.4 – Oberkörper ist Stefans eigenes Ziel), L und O dürfen 24 h auseinander liegen
+  (R-2.4), als eigene
   `WeightTraining`-Einheit mit der Übungsliste aus `athlete/profil.md` → Krafttraining (Reise: Band-Variante).
   Im Wochenplan an die Workout-Zeile anhängen (`+ 💪 Kraft O`) oder als eigene Zeile `💪 Kraft L`.
 - Flexibel, kein Kern. Ruhetag bleibt frei. **Kraft-Tage setzen (R-2.4, gilt für L und O):** an eine lockere
@@ -219,7 +225,8 @@ setzen, wie es die Reise zulässt, und das im Plan sagen.
 - Nur bei Befund einen Block „🔄 Plan optimiert" im Output (was, warum, wohin verschoben).
 
 ### Steuerung Watt / Pace / Puls
-Rad nach **Watt**, Lauf nach **Pace + HF-Cap** (Easy-Cap 165, nie unter 160 – R-1.1), Kadenz als Technikziel. Puls hat Vorrang bei: Rückkehr nach
+Rad nach **Watt**, Lauf nach **HF** (Easy-Cap 165, nie unter 160 – R-1.1), Pace bis zum 5-km-Test KW05/27 nur
+als Orientierung (R-1.6, R-3.5), Kadenz ~170 als Technikziel im Blick (R-2.2). Puls hat Vorrang bei: Rückkehr nach
 Krankheit (+1: < 148 bpm), Hitze > 30 °C, Höhe > 2000 m – dann das Limit in den **Workout-Namen**.
 
 ---

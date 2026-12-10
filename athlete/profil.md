@@ -15,7 +15,7 @@
 | offset_rolle | 1,00 | 2026-11-29 | Offset Rolle ÷ XCadey |
 | lit_rolle_pct | 60 | 2026-12-09 | LIT-Anteil auf der Rolle (%) |
 | kraft_modell | L+O | 2026-11-29 | Kraftmodell: Kraft L + Kraft O |
-| kadenz_ziel | 165–170 | 2026-09-20 | Lauf-Kadenzziel (spm) |
+| kadenz_ziel | ~170 | 2026-12-10 | Lauf-Kadenzziel (spm) |
 | ftp_baseline_w | 300 | 2026-10-01 | FTP-Baseline KW40 (Bezug des Winterziels +8–12 %) |
 
 ## ⚠️ Aktueller Status (21. September 2026)
@@ -66,7 +66,7 @@ Rennergebnisse sind Indikatoren, kein Endziel. Details → `planung/langfristpla
 | **10 km** | 1:05:08 · 6:31/km | **sub-60:00 · 5:59/km** |
 | **5 km** | – (Trainingslauf 30:46) | **<28:30** (5-km-Zeitfahren KW05/27) |
 | **Laufvolumen** | ~6,5 km/Woche | **28–32 km/Woche** |
-| **Laufkadenz** | 140 gewohnt / 154 im Wettkampf | **165–170** im Training wie im Wettkampf/Test · im Training erreicht (~170, Stefan 9.12.2026, R-2.2) |
+| **Laufkadenz** | 140 gewohnt / 154 im Wettkampf | **~170** im Training wie im Wettkampf/Test · läuft automatisch (Stefan 9.12.2026) – im Blick behalten, aber nicht mehr Hauptthema eines Laufs (Stefan 10.12.2026, R-2.2) |
 | **CTL** | 23,3 | **60–68** |
 | **Wochenvolumen** | ~3,2h | **9–10h** |
 | **Prozess** | 4 Wochen Ausfall 2026 durch Infekte | **≤1 ungeplant verlorene Woche/Quartal** |
@@ -92,7 +92,7 @@ Ab KW10 wird der Frühjahrsplan **rückwärts von der Étape** gerechnet (Rahmen
 ### Weitere Ziele
 - 🏔️ **Étape du Tour 11.7.2027:** 154 km / ~4.850 Hm gesund und mit gleichmäßigem Pacing durchfahren, Bisanne als letzter Anstieg noch kontrolliert – Zielzeit wird im Frühjahr aus FTP/Gewicht abgeleitet
 - ~~**Karlsfelder Seelauf 20.9.2026:** 10km – maximale Pace~~ ✅ **1:05:08 (6:31/km)**, Ø HF 183 · alter Bestwert 1:11:28
-- Laufkadenz 140 → ~170: **erreicht** (läuft automatisch, Stefan 9.12.2026) – im Blick behalten: Abfall bei langen und schnellen Läufen
+- Laufkadenz 140 → ~170: **erreicht** (läuft automatisch, Stefan 9.12.2026) – Ziel bleibt ~170, im Blick behalten (Abfall bei langen/schnellen Läufen), aber nicht mehr Hauptthema eines Laufs (Stefan 10.12.2026)
 - Kein Profi-Fokus: bestmöglich performen, nicht um jeden Preis
 
 ## Laufprofil (COROS)
@@ -100,13 +100,13 @@ Ab KW10 wird der Frühjahrsplan **rückwärts von der Étape** gerechnet (Rahmen
 | Parameter | Wert | Anmerkung |
 |---|---|---|
 | VO2max (COROS) | 44 (unzuverlässig – Sentiero: 59) | Erwarteter Lauf-VO2max ~52–54 initial |
-| Schwellenpace | **6:28 /km** | Basis für rTSS-Berechnung (IF = 1.0) · **aktualisiert 20.09.2026** aus dem 10km-Wettkampf (6:31/km @ Ø HF 183 über 66min) · bleibt bis zum 5-km-Test KW05/27 (R-1.6) · Verlauf in `fortschritt.md` |
+| Schwellenpace | **6:28 /km** | Basis für rTSS-Berechnung (IF = 1.0) · **aktualisiert 20.09.2026** aus dem 10km-Wettkampf (6:31/km @ Ø HF 183 über 66min) · bleibt bis zum 5-km-Test KW05/27, stimmt laut Stefan aktuell nicht (10.12.2026) – Paces bis dahin nur Orientierung, Lauf-Steuerung über HF (R-1.6) · Verlauf in `fortschritt.md` |
 | HF-Schwelle | **185 bpm** | LTHR · **aktualisiert 20.09.2026**, Quelle: TrainingPeaks-Auto-Erkennung nach dem Seelauf · deckt sich mit Wettkampf-Ø 183 über 66min (41% der Zeit über 184) · Verlauf in `fortschritt.md` |
 | **HFmax** | **205 bpm** | beim Laufen beobachtet (kein Max-Test, Stefan 9.12.2026) · auf dem Rad schon höher gesehen · Laufzonen hängen an LTHR 185, nicht an der HFmax |
 | 5km Prognose | ~31:15 (6:15/km) | aus Schwellenpace 6:28/km |
 | 10km **Ist** | **1:05:08** (6:31/km) | 🏁 Karlsfelder Seelauf 20.09.2026 – erster echter Wettkampf, ersetzt jede Prognose |
 | Laufeinheiten/Woche | **2–4** (Ziel: 25–40% des Gesamtvolumens, Winter 26/27) | |
-| Easy-Run-Tempo | Planungsband **84–91 % (~7:05–7:42)** | Konsequent unter aerober Schwelle · **bindend ist die HF (≤165 bpm)**, nicht die Pace · schnellere Pace unter dem Cap ist kein Fehler (R-3.5) |
+| Easy-Run-Tempo | **nach HF ≤ 165 (Easy-Cap), Pace ergibt sich** · Planungsband **84–91 % (~7:05–7:42)** nur fürs km-Budget | Konsequent unter aerober Schwelle · schnellere Pace unter dem Cap ist kein Fehler (Stefan 10.12.2026, R-3.5) |
 | Qualitätslauf | 1×/Woche (Schwelle oder VO2max) | |
 | Fokus | Aufbau Running Economy + VO2max | |
 
@@ -189,6 +189,8 @@ Ab KW10 wird der Frühjahrsplan **rückwärts von der Étape** gerechnet (Rahmen
 
 *LIT auf der Rolle = **60 % FTP** (Stefan, 9.12.2026) – skaliert mit der FTP. HF driftet auf langen Einheiten
 über 150 → 55 % (170W). Details R-6.6.*
+*Indoor-Intervalle mit festem Wert **leicht oberhalb der Mitte** des Bereichs (Stefan, 10.12.2026, R-7.10) – z.B.
+HIT_EB 106–112 % → ~110 % = 341W; outdoor Korridor.*
 *⚠️ Erste Kontrolle der neuen Zonen: die SwSp 3×20 @ 275W in KW47 liefen bei RPE 7-8-8 und +11 bpm Drift –
 mit FTP 310 sind das 88,7 %, also das untere Ende des Sweetspot-Bands. Läuft die erste SwSp-Einheit mit 276W
 spürbar schwerer als erwartet, ist 310 zu hoch gegriffen; der Test KW05/27 entscheidet.*
@@ -253,7 +255,7 @@ Dehnposition / 1½-Wiederholungen → schwerere Variante (Liegestütz Füße erh
 zur Hantel. Geht Rudern/Drücken mit 10 kg über 25 Wdh: verstellbare Kurzhanteln bis ~20–25 kg wären die
 sinnvollste Anschaffung (Vorschlag, keine Pflicht).
 
-**Planung:** L und O mit ≥ 48h Abstand. **Kraft O ist die Einheit ohne Beine** → sie passt auch an den Vortag
+**Planung:** L und O dürfen 24 h auseinander liegen (Stefan, 10.12.2026, R-2.4). **Kraft O ist die Einheit ohne Beine** → sie passt auch an den Vortag
 einer Lauf-Qualität. **Kraft L hat Beinübungen** → nicht am Vortag einer Qualitätseinheit, und ab KW51 (mit
 Plyometrie) auf einen Tag mit frischen Beinen. An eine lockere Radeinheit anhängen oder als eigene
 kurze Einheit. Ruhetag bleibt frei. Kraft ist
