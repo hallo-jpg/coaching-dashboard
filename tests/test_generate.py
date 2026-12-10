@@ -1256,3 +1256,87 @@ def test_hf160_trend_card_drops_last_run_tile():
     assert "last" not in generate.get_hf160_trend.__doc__ or True
     src = open("generate.py", encoding="utf-8").read()
     assert '"last": fmt(pts[-1]["pace"])' not in src
+
+
+# ── Prognose: Last pro Tag mit Wochenwert-Fallback ──────────────────────────
+
+def _pday(tag, workout="Easy", tss=0, rest=False):
+    return {"tag": tag, "workout": workout, "tss_plan": tss, "status": "",
+            "rest": rest, "is_run": False, "is_kraft": False, "kern": False}
+
+
+def _pweek(total, days):
+    return {"theme": "", "sub": "", "tss_plan": total, "days": days}
+
+
+_TAGE = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"]
+
+
+def test_is_training_day():
+    from generate import is_training_day
+    assert not is_training_day(_pday("Do", "Ruhetag", rest=True))
+    assert not is_training_day(_pday("Do", ""))
+    assert not is_training_day(_pday("Do", "🏖️ Urlaub"))
+    assert not is_training_day(_pday("Do", "optional: Easy 30–50min"))
+    assert not is_training_day(_pday("Do", "🏖️ Urlaub · 💪 optional: Kraft L (Band)"))
+    assert is_training_day(_pday("Mo", "LIT locker (Rolle) + 💪 Kraft O"))
+    assert is_training_day(_pday("So", "Longrun progressiv + 💪 Kraft L"))
+    assert is_training_day(_pday("Di", "Easy"))
+
+
+def test_planned_load_week_total_spread():
+    from generate import planned_load_by_day
+    monday = date(2026, 12, 14)
+    days = [_pday(t, "Ruhetag" if t == "Do" else "Easy", rest=(t == "Do")) for t in _TAGE]
+    load, rough = planned_load_by_day([(_pweek(460, days), monday)], {}, monday - timedelta(days=1))
+    expected = {(monday + timedelta(days=i)).isoformat() for i in range(7) if _TAGE[i] != "Do"}
+    assert rough == expected
+    for d in expected:
+        assert load[d] == pytest.approx(460 / 6)
+    assert load.get((monday + timedelta(days=3)).isoformat(), 0) == 0
+
+
+def test_planned_load_priority_and_remainder():
+    from generate import planned_load_by_day
+    monday = date(2026, 12, 14)
+    days = [_pday(t) for t in _TAGE]
+    days[0]["tss_plan"] = 80
+    days[1]["tss_plan"] = 50
+    di = (monday + timedelta(days=1)).isoformat()
+    load, rough = planned_load_by_day([(_pweek(300, days), monday)], {di: 100.0},
+                                      monday - timedelta(days=1))
+    assert load[monday.isoformat()] == 80
+    assert load[di] == 100
+    assert monday.isoformat() not in rough and di not in rough
+    for i in range(2, 7):
+        d = (monday + timedelta(days=i)).isoformat()
+        assert load[d] == pytest.approx(24)
+        assert d in rough
+
+
+def test_planned_load_never_negative_and_missing_week():
+    from generate import planned_load_by_day
+    monday = date(2026, 12, 14)
+    days = [_pday(t) for t in _TAGE]
+    days[0]["tss_plan"] = 200
+    days[1]["tss_plan"] = 200
+    load, rough = planned_load_by_day([(_pweek(300, days), monday)], {}, monday - timedelta(days=1))
+    assert rough == set()
+    assert all(v >= 0 for v in load.values())
+    nodays = [_pday(t) for t in _TAGE]
+    load2, rough2 = planned_load_by_day([(_pweek(0, nodays), monday)], {}, monday - timedelta(days=1))
+    assert rough2 == set()
+    assert all(v == 0 for v in load2.values())
+
+
+def test_planned_load_only_after_today():
+    from generate import planned_load_by_day
+    monday = date(2026, 12, 14)
+    days = [_pday(t) for t in _TAGE]
+    wednesday = monday + timedelta(days=2)
+    load, rough = planned_load_by_day([(_pweek(280, days), monday)], {}, wednesday)
+    expected = {(monday + timedelta(days=i)).isoformat() for i in range(3, 7)}
+    assert set(load) == expected
+    assert rough == expected
+    for d in expected:
+        assert load[d] == pytest.approx(40)
