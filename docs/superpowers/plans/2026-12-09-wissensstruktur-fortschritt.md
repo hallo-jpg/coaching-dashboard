@@ -92,3 +92,9 @@ Task 10: implementer DONE_WITH_CONCERNS 8c06d67 (311 passed; probe commit c9bc31
 Task 10: review Approved (0 Critical/Important)
 Task 10: minor (deferred): broken python3 → hook fail-open with warning per Bash call; dirty checked file in same checkout can block data commit (routines run clean); test imports _repo from other test module; long docstring line
 Task 10: complete (commits e8a4165..8c06d67, review clean)
+Task 10: CI consistency.yml run on 38dc03d success. Task 11: Steps 2+3 dispatched (opus dry-run KW51); Steps 1+4 need Stefan (10-rule sample, routine-prompt OK)
+Task 11: Steps 2+3 done (dry-run KW51: same 3 Kern, all rules traceable; 🕓 = 1 justified heading; reading 143.6k → 146.7k chars). Findings: P1 R-2.4 "Kraft nicht an Nachmittagslauf" narrowed to Kraft L (meaning change from migration — H-2.4 shows original case Kraft B); P2 workout_index strides block + "einmal öffnen Zeile 2" vs SKILL/R-6.12; periodisierung stale (→ Stefan Q4); P3 Lauf-ABC no guidance (→ KW51 planning); P5 R-7.10 "Mitte" of which range; P6 SKILL 3.3 kw[N] ambiguous; P7 R-1.5 gap note; P8 retro of unfinished week; side: icu Kraft L 13.12. has replaced calf raise (→ KW50 check)
+Ruling: P1, P2 (workout_index only), P4, P5, P6, P7 fixed now by resuming T9 implementer + scoped re-review — P1 is a lost meaning; others cheap clarity — cost if wrong: one extra round
+Task 11: dry-run fixes 5f32318 (312 passed); concern: kw51 So Longrun+Kraft L vs R-2.4 P1 → Stefan Q1
+Task 11: dry-run fixes re-review → all 6 addressed, 0 Critical/Important. Plyo "eine Woche flach" verified verbatim in profil.md:232. Open for Stefan: HIT_EB middle 109 % (338W) vs KW50 340W/110 %; strides pause 62 % / 120 % example (minor)
+Task 11: minor (deferred): "einzige Lauftag-Ausnahme"/"oder So" wording ambiguous in SKILL; R-6.13 bullet one long line; Tapering rule (profil) without R-ID; "entfällt" skip also hides existing IDs
