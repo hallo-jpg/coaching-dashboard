@@ -514,6 +514,67 @@ def test_build_fitness_chart_without_plan_and_empty():
     fc = build_fitness_chart(hist, {}, date(2026, 10, 2))
     assert fc["ctl_proj"] == "" and fc["today_pct"] == 100.0
     assert len(fc["bands"]) == 5 and abs(sum(b["h"] for b in fc["bands"]) - fc["tsb_h"]) < 0.05
+    assert fc["ctl_rough"] == "" and fc["atl_rough"] == "" and fc["tsb_rough"] == ""
+
+
+def test_build_fitness_chart_rough_split():
+    from generate import build_fitness_chart
+    start = date(2026, 10, 1)
+    hist = [(start + timedelta(days=i), 30.0, 41.0) for i in range(14)]
+    today = hist[-1][0]
+    iso = lambda n: (today + timedelta(days=n)).isoformat()
+    plan = {iso(1): 100, iso(2): 50, iso(3): 50}
+    horizon = today + timedelta(days=3)
+    fc = build_fitness_chart(hist, plan, horizon, {iso(2), iso(3)})
+    base = build_fitness_chart(hist, plan, horizon)
+    assert fc["ctl_proj"] and fc["ctl_rough"]
+    first_rough = fc["ctl_rough"].split(" L")[0]
+    last_firm = fc["ctl_proj"].split(" L")[-1]
+    assert first_rough[1:] == last_firm                      # Pfade schliessen aneinander an
+    pts = [p for p in fc["pts"] if p["p"]]
+    assert [p["g"] for p in pts] == [0, 1, 1]
+    assert [p["g"] for p in fc["pts"] if not p["p"]] == [0] * 14
+    assert (fc["ctl_end"], fc["tsb_end"]) == (base["ctl_end"], base["tsb_end"])
+    assert fc["pts"][-1]["c"] == base["pts"][-1]["c"] and fc["pts"][-1]["a"] == base["pts"][-1]["a"]
+    assert base["ctl_rough"] == ""
+    # erster Projektionstag grob: grober Pfad startet heute, kein fester Pfad
+    fc2 = build_fitness_chart(hist, plan, horizon, {iso(1), iso(2), iso(3)})
+    assert fc2["ctl_proj"] == "" and fc2["ctl_rough"].startswith("M")
+
+
+def _patch_chart(monkeypatch, kws):
+    import generate
+    today = date(2026, 12, 10)
+    monkeypatch.setattr(generate, "get_wellness", lambda a, b: [
+        {"id": (today - timedelta(days=i)).isoformat(), "ctl": 40.0, "atl": 50.0} for i in (2, 1, 0)])
+    monkeypatch.setattr(generate, "get_planned_tss_from_icu", lambda a, b: {"total": 0, "by_day": {}})
+
+    def fake_plan(kw):
+        kws.append(kw)
+        return {"theme": "", "sub": "", "tss_plan": 140,
+                "days": [_pday(t, "Easy") for t in _TAGE]}
+    monkeypatch.setattr(generate, "parse_kw_plan", fake_plan)
+    return today
+
+
+def test_get_fitness_chart_horizon_and_rough(monkeypatch):
+    from generate import get_fitness_chart
+    kws = []
+    today = _patch_chart(monkeypatch, kws)
+    monday = date(2026, 12, 7)
+    fc = get_fitness_chart(50, monday, today=today)
+    d = monday + timedelta(days=27)
+    assert fc["pts"][-1]["d"] == f"{d.day:02d}.{d.month:02d}."
+    assert fc["ctl_rough"] != ""
+    assert kws == [50, 51, 52, 53]
+
+
+def test_get_fitness_chart_year_boundary(monkeypatch):
+    from generate import get_fitness_chart
+    kws = []
+    today = _patch_chart(monkeypatch, kws)
+    get_fitness_chart(52, date(2026, 12, 21), today=today)
+    assert kws == [52, 53, 1, 2]
 
 # ── M2: calc_ramprate ────────────────────────────────────────────────────────
 
