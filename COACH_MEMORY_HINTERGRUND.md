@@ -106,14 +106,20 @@ ausgeheilt.
   im lockeren Lauf automatisiert. Nicht mehr in jedem Check-in nach Kadenz-Fokus fragen; nur noch auf Drift achten
   (längere Läufe, Ermüdung, Tempo/Wettkampf).
 
+**überholt 9.12.2026** – **Anwenden:** In jeder Easy-Einheit ist die Kadenz die Hauptaufgabe, nicht die Pace. Nicht höher als 170 ansetzen (Zielwert wurde schon zweimal falsch kalibriert) – **ab KW46 geht es um Stabilität über längere Dauer** (170 über 48min im Longrun halten), nicht um eine höhere Zahl. Wenn 165 nach 10min verkrampft wirkt → lieber konsequent 160 als verkrampft 170.
+
 **falscher Stand, korrigiert 9.12.2026** – Umstellung braucht 6–8 Wochen – wichtigstes Laufprojekt Herbst 2026.
 
 *Stefan, 9.12.2026: „Nein, wir sollten das im Kopf behalten aber aktuell laufe ich gut mit 170er Kadenz ohne große nachzudenken, das wäre also nicht mehr das Hauptprojekt und gilt als erreicht“ – kein neues Hauptprojekt festgelegt.*
+
+*Seit 9.12.2026 gilt (Ruling 10.12.2026): Ziel 165–170 im Training wie im Wettkampf und im Test (Kennzahl kadenz_ziel), im Easy-Lauf steuert die HF, die Kadenz läuft automatisch mit. Die Ableitung „165–170 im Training, damit im Wettkampf ~160 steht“ ist der Stand vom 20.9.2026.*
 
 ### H-2.3 „Langsames Laufen ist orthopädisch teuer“ – Stefan hat recht
 Spitzenkraft pro Schritt ist langsam zwar niedriger, aber Bodenkontaktzeit und Zeit-unter-Spannung des Soleus
 steigen, und Knochenbelastung akkumuliert **hoch potenziert mit Dehnung × Zyklenzahl**. Bei ~140 spm heißt
 langsam: maximaler Bremsimpuls, maximales Biegemoment auf die Tibia.
+
+**überholt 9.12.2026** (Kadenz gilt als erreicht, R-2.2) – Regel 2 lautete: (2) Kadenz ist in jeder Easy-Einheit die Hauptaufgabe (nach Gefühl, s.o.).
 
 ### H-2.4 Kraft: vom alten Modell zum Hybrid
 Stefans eigener Gedanke beim Krafttraining war **Oberkörper** („optisch, und ich fühle mich besser mit

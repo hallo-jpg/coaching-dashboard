@@ -916,6 +916,13 @@ alte Fassung ist kein Hintergrund-Material, das als gültig gelesen werden darf 
 - I-0094 (`COACH_MEMORY.md:158–162`) → letzter Satz „Umstellung braucht 6–8 Wochen – wichtigstes Laufprojekt Herbst 2026.“
   ersetzen durch „Kadenz gilt als erreicht (Stefan, 9.12.2026) – im Kopf behalten, auf Abfall bei langen und schnellen
   Läufen achten.“ Kein neues Hauptprojekt eintragen.
+- **Nachtrag W-22 (Controller-Ruling 10.12.2026, Task-8-Review):** Zusätzlich angepasst, weil „gilt als erreicht“ sonst
+  der alten Arbeitsanweisung widerspricht: R-2.2 und R-2.3 (2) „In jeder Easy-Einheit ist die Kadenz die Hauptaufgabe“
+  → „Im Easy-Lauf steuert die HF; die Kadenz läuft automatisch mit (~170) – auf Abfall bei langen, schnellen und müden
+  Läufen achten“; Einstiegsregel „Wirkt 165 nach 10min verkrampft → lieber konsequent 160“ aus R-2.2 gestrichen (Wortlaut
+  mit „überholt 9.12.2026“ in H-2.2, alte Regel 2 in H-2.3); „damit im Wettkampf ~160 steht“ ersetzt durch Ziel 165–170
+  auch im Wettkampf/Test (Kennzahl `kadenz_ziel`, 5-km-Test ≥ 165); R-1.15 (I-0599) „Kadenz gegen Wochenziel“ → „Kadenz
+  auf Abfall prüfen (lange/schnelle/müde Läufe)“.
 
 **Frage 4 – TrainingPeaks (W-23)**
 - I-0311 (`athlete/profil.md:250`, „TrainingPeaks · Planung + PMC (CTL/ATL/TSB)“) → „~~TrainingPeaks~~ · **nicht mehr
