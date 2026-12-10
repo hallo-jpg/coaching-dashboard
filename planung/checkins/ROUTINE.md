@@ -2,8 +2,8 @@
 
 *Führende Fassung des Ablaufs der Routine „Morgen-Check-in Coach“ (aus dem Routine-Prompt vom 9.12.2026 ins Repo
 gezogen). Regeln stehen hier nur als Verweis auf den Regelkatalog `COACH_MEMORY.md` (`R-x.y`); die Routine selbst soll
-nur noch „Repo vorbereiten, dann diese Datei lesen und befolgen“ enthalten – diese Umstellung der geplanten Aufgabe
-erfolgt erst mit Stefans Ok. Log-Format: `planung/checkins/README.md`.*
+nur noch „Repo vorbereiten, dann diese Datei lesen und befolgen“ – so umgestellt am 10.12.2026 mit Stefans Ok.
+Log-Format: `planung/checkins/README.md`.*
 
 Täglicher Morgen-Check-in für Stefan (Coaching). Läuft stündlich 8:10–13:10 (Berlin), aber pro Tag genau einmal – sobald die Daten da sind.
 
