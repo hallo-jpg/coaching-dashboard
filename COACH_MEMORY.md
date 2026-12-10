@@ -219,11 +219,12 @@ hoch potenziert mit Dehnung × Zyklenzahl – Stefan hat recht.
   und Klimmzug-Check in Entlastungswochen sind gestrichen – nicht wieder vorschlagen. Mit max. 10 kg nur
   Beinübungen planen, die über Einbeinigkeit/Körpergewicht schwer genug werden (Soleus: Wadenheben gebeugtes Knie,
   stehend, einbeinig auf Stufe, Knie 30–40° halten – nicht sitzend mit KH auf den Knien; Stefan, 7.12.2026).
-- Lage **jeder Kraft (L und O)**: an eine lockere Radeinheit hängen, **nicht an einen Lauftag** – nach einem Lauf am
-  Nachmittag ist Stefan hungrig und müde und isst erst, die Kraft fällt dann aus (1.11.2026). Nach langen Einheiten
-  nie (nach 3h LIT keine Kraft, Stefan 16.11.2026; gemeint sind lange Radeinheiten, nicht der Longrun) – dann lieber
-  an einen kurzen Lauftag (Mi nach Easy 30min ist für Stefan ok) oder So. **So auch am Longrun-Tag erlaubt, Kraft L
-  dann später am Tag** (Coach-Ruling 10.12.2026). Einzige Lauftag-Ausnahmen: kurzer Lauftag, So.
+- Lage **jeder Kraft (L und O): flexibel, wo es in der Woche Sinn macht** (Stefan, 10.12.2026: „wir können Kraft
+  flexibel legen oder da wo es Sinn macht, ggf. will ich aber verschieben – das machen wir in der Planung“). Der Coach
+  schlägt den Tag in der Planung vor, Stefan verschiebt bei Bedarf. Beim Vorschlag zählen die Erfahrungen: an einer
+  lockeren Radeinheit klappt es zuverlässig; nach einem Lauf am Nachmittag ist Stefan hungrig und müde, die Kraft fiel
+  so schon aus (1.11.2026) – dann erst nach dem Essen; nach 3h LIT keine Kraft (16.11.2026); Mi nach Easy 30min und
+  So nach dem Longrun (später am Tag) sind für Stefan ok.
 - **Kraft O hat keine Beine** → darf an den Vortag einer Lauf-Qualität. **Kraft L hat Beine** → nicht am Vortag
   einer Qualität, ab KW51 mit Plyometrie auf frische Beine – am Longrun-Tag kommt der Plyo-Block vor den Longrun, nach dem Aufwärmen (wenig Volumen, frische Beine); der Rest von Kraft L kommt später am Tag (Coach-Ruling 10.12.2026).
   **L und O mindestens 24 h auseinander (Folgetag ok)** (Stefan, 10.12.2026: „egal, 24h sind auch okay“).
@@ -234,8 +235,8 @@ hoch potenziert mit Dehnung × Zyklenzahl – Stefan hat recht.
   „nicht so wichtig“).
 
 **Warum:** Stefans eigener Gedanke beim Krafttraining war der Oberkörper; das alte Modell mit zwei gemischten
-Einheiten ist an der Lust gescheitert. Am Sonntag gibt es keinen Arbeitszeit-Druck: Kraft L kommt nach dem Essen,
-nicht direkt nach dem Lauf – so greift das Ausfallmuster vom 1.11.2026 nicht; fällt sie trotzdem aus, ist das ein
+Einheiten ist an der Lust gescheitert. Feste Lage-Verbote haben sich mit Stefans Woche gerieben – er entscheidet die
+Lage lieber in der Planung; die Erfahrungen verhindern, dass die Kraft wieder ausfällt, und ein Ausfall ist ein
 Retro-Befund.
 → H-2.4
 
@@ -746,18 +747,11 @@ fester Wert über `workout_steps` gehen (R-6.12 Regel 5). Dass `freeride` das ER
 Regel 4). Für Stefan „eigentlich egal“ – nicht ausführlich nachfragen.
 **Warum:** Die Regeln stammen aus der Tacx-App; ob MyWhoosh dieselben Grenzen hat, hat niemand geprüft.
 
-### R-8.3 Mo-Muster „Easy-brisk + Kraft O“ in der Periodisierung gegen R-2.4 (offen seit 10.12.2026)
-**Anwenden:** `planung/periodisierung.md` legt am Mo „Easy-brisk 45–60min + Kraft O“ – R-2.4 sagt: Kraft nicht an
-einen Lauftag, Ausnahmen nur kurzer Lauftag oder So. **Vor der Planung von KW1 Stefan fragen**, ob das Mo-Muster so
-gilt (dann R-2.4 anpassen) oder Kraft O an eine lockere Radeinheit wandert. Bis dahin gilt R-2.4.
-**Warum:** Zwei Quellen sagen Gegensätzliches; die Periodisierung ändert sich nur mit Stefans Zustimmung.
+*R-8.3 entfällt – geklärt 10.12.2026: Kraft-Lage flexibel (R-2.4).*
 
 ### R-8.4 kw52 Fr Lauf-VO2max „morgens“ gegen R-1.13 (offen seit 10.12.2026)
 **Anwenden:** `planung/kw52.md` legt die Lauf-VO2max am Fr (1. Feiertag) auf morgens – R-1.13: keine Qualität im
 Morgen-Slot. **In der Planung von KW52 klären** (Feiertag ohne Arbeit = Ausnahme, oder auf den Nachmittag legen).
 **Warum:** Der Plan wurde vor R-1.13 geschrieben; ob die Regel an einem freien Tag greift, ist nicht entschieden.
 
-### R-8.5 kw1 Sa „LIT lang 2h30 + Kraft O“ – ab wann ist eine Radeinheit „lang“? (offen seit 10.12.2026)
-**Anwenden:** `planung/kw1.md` hängt Kraft O an LIT 2h30 – R-2.4: nach langen Radeinheiten nie Kraft (belegt ist nur
-3h LIT). Die Grenze für „lang“ ist offen. **In der Planung von KW1 klären** und die Grenze dann in R-2.4 eintragen.
-**Warum:** Ohne Grenze lässt sich R-2.4 bei 2–3h nicht eindeutig anwenden.
+*R-8.5 entfällt – geklärt 10.12.2026: Kraft-Lage flexibel, Entscheidung in der Planung (R-2.4).*

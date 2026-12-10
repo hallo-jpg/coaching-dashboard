@@ -21,8 +21,10 @@ alt gegen neu ohne Verlust (`docs/superpowers/plans/2026-12-09-wissensstruktur-s
 - Kraft (R-2.4): L und O mindestens 24 h auseinander (Folgetag ok); Kraft L am So auch am Longrun-Tag, später am Tag;
   Plyometrie am Longrun-Tag **vor** dem Longrun (Coach-Ruling).
 - KW50 So Longrun nach HF neu angelegt (≤165 / 166–174 / bis ~180); Easy-Workouts ohne „Kadenz 170“ im Namen.
-**Offen für die nächsten Planungen (R-8.3–8.5):** Mo „Easy 45–60 + Kraft O“ im Periodisierungsplan vs. R-2.4 ·
-KW52 Fr Lauf-VO2max morgens vs. R-1.13 · KW1 Sa „LIT 2h30 + Kraft O“ vs. R-2.4.
+**Kraft-Lage flexibel** (Stefan: „wir können Kraft flexibel legen oder da wo es Sinn macht … das machen wir in der
+Planung“): keine festen Lage-Verbote mehr, der Coach schlägt vor, Stefan verschiebt; die Erfahrungen (Nachmittagslauf,
+3h LIT) bleiben Hinweise (R-2.4). Damit erledigt: Mo „Easy + Kraft O“ und KW1 Sa „LIT 2h30 + Kraft O“.
+**Offen für die Planung von KW52 (R-8.4):** Fr Lauf-VO2max morgens vs. R-1.13 (Feiertag).
 
 
 ## 10. Dezember 2026 – Stefans Entscheidungen zur Wissensstruktur
