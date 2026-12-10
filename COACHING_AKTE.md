@@ -5,6 +5,26 @@
 ---
 
 
+## 10. Dezember 2026 – Wissensstruktur abgeschlossen
+
+**Was jetzt gilt:** Jede Regel steht genau einmal in `COACH_MEMORY.md` (`R-x.y`), Geschichte und alte Werte in
+`COACH_MEMORY_HINTERGRUND.md` (`H-x.y`), Kennzahlen nur in `athlete/profil.md` → Kennzahlen, CLAUDE.md ist Wegweiser
+mit Zuständigkeitskarte und Tabelle „Kennzahlen – wo sie stehen“, der Check-in-Ablauf steht in
+`planung/checkins/ROUTINE.md` (Routine-Prompt seit 10.12. nur noch „Repo vorbereiten → ROUTINE.md befolgen“).
+`consistency_check.py` prüft Kennzahlen, abgeleitete Watt-/Pace-Werte, abgelöste Begriffe und Verweise – blockiert
+Commits (Hook), läuft in `validate_plans.py` und in CI. Nachweis: jede alte Aussage hat ein Ziel; Stichprobe 10 Regeln
+alt gegen neu ohne Verlust (`docs/superpowers/plans/2026-12-09-wissensstruktur-stichprobe.md`).
+**Nachschärfungen nach dem Eintrag unten (gleicher Tag):**
+- Lauf-Steuerung (R-1.6): bis zum 5-km-Test KW05/27 Easy, Longrun und gleichmäßige Abschnitte nach HF, kurze
+  Intervalle weiter Pace aus der Zone; **ab dem Test** zügige Abschnitte wieder Pace führend mit HF als Deckel, Easy
+  und Longrun-Grundteil dauerhaft nach HF (Stefan: „Okay, das klingt sinnvoll“).
+- Kraft (R-2.4): L und O mindestens 24 h auseinander (Folgetag ok); Kraft L am So auch am Longrun-Tag, später am Tag;
+  Plyometrie am Longrun-Tag **vor** dem Longrun (Coach-Ruling).
+- KW50 So Longrun nach HF neu angelegt (≤165 / 166–174 / bis ~180); Easy-Workouts ohne „Kadenz 170“ im Namen.
+**Offen für die nächsten Planungen (R-8.3–8.5):** Mo „Easy 45–60 + Kraft O“ im Periodisierungsplan vs. R-2.4 ·
+KW52 Fr Lauf-VO2max morgens vs. R-1.13 · KW1 Sa „LIT 2h30 + Kraft O“ vs. R-2.4.
+
+
 ## 10. Dezember 2026 – Stefans Entscheidungen zur Wissensstruktur
 
 **Anlass:** Offene Punkte aus dem Umbau der Wissensstruktur. Stefan: „Gerne alles Updates ja“.

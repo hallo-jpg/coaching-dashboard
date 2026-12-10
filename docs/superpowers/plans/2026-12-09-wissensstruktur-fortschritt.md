@@ -112,3 +112,11 @@ Ruling: minor 10 (periodisierung Mo Easy 45–60 + Kraft O vs "nicht an Lauftag"
 Ruling: retro Kennzahl 4 pass mark ✅ ≥168 / 🟡 165–167 / ❌ <165 — Ziel ~170, Test-Untergrenze 165 — cost: one line.
 Stefan 10.12.: fix round 1/5 commit 3acf659 (all 3 Important + minors 4-9,11,12 claimed; #10 parked)
 Stefan 10.12.: fix round 1/5 (11 addressed, 0 open; commits 7eee82f..3acf659). Deferred minor: H-2.4:176 history wording 'dürfen 24 h' (history, ok). Review complete.
+Stefan 10.12.: approved R-1.6 addition 'ab Test KW05: zügige Abschnitte Pace führend + HF-Deckel; Easy/Longrun-Grundteil dauerhaft HF' → include in final fix wave
+Final review (f8c1121..39e47bb): With fixes — 2 Important (FTP-derived example watts not checked / map ✔ wrong; hook misses deletions + Hintergrund-only commits), minors.
+Ruling: final fix wave includes Important 1+2, range/single rescan, workout_index run rows (R-1.6 bands, warmup = Easy band), gewicht_kg anchor, dot-paths, R-1.4 LTHR line, profil leftovers, dead code, kw50 Ausblick 440→460, CLAUDE.md 365→374, Stefan's approved R-1.6 ab-KW05 addition, parked #10 + kw52/kw1 stub conflicts as open points in COACH_MEMORY §8 — cost: bigger fix wave, one re-review.
+Ruling: open stubs kw52 Fr "morgens" and kw1 Sa LIT 2h30+Kraft O NOT changed (plan changes need Stefan's ok) — recorded in §8 for KW planning — cost: none until planning.
+Ruling: full "map test" (mutate each ✔ Kennzahl) deferred as follow-up recommendation; specific-line assertions in probe test instead — cost: some ✔ claims stay untested.
+Final fix wave: 1d250c6 (317 passed). Ruling: hook stricter (any checked path incl. deletes) accepted — repo is kept green by CI/validate_plans, check-in commits unaffected — cost: a commit could be blocked by an unrelated finding, which then must be fixed anyway. Ruling: workout_index names with old watts stay ✋ (names of existing icu workouts).
+Final fix wave: re-review all ADDRESSED (A1,A2,B1-B5,C1-C5), no new breakage. Ruling: R-1.4 'nie unter der LTHR 185' (floor moves with LTHR) accepted — the floor was LTHR-derived — cost: one word. Deferred: orphan-H finding reports line 1; workout_index Schwelle-20min row pace-led (note when used before KW05).
+T11 Step 5: Akte entry done. Check-in run 11:10 UTC FAILED (usage limit), no check-in log yet today; next run 12:10 UTC.
