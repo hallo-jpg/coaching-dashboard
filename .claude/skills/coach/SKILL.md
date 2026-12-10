@@ -207,10 +207,9 @@ setzen, wie es die Reise zulässt, und das im Plan sagen.
   (R-2.4), als eigene
   `WeightTraining`-Einheit mit der Übungsliste aus `athlete/profil.md` → Krafttraining (Reise: Band-Variante).
   Im Wochenplan an die Workout-Zeile anhängen (`+ 💪 Kraft O`) oder als eigene Zeile `💪 Kraft L`.
-- Flexibel, kein Kern. Ruhetag bleibt frei. **Kraft-Tage setzen (R-2.4, gilt für L und O):** an eine lockere
-  Radeinheit, **nicht an einen Lauftag**, nie nach langen Radeinheiten (3h LIT, nicht der Longrun) – dann lieber an
-  einen kurzen Lauftag oder So. **So auch am Longrun-Tag erlaubt, Kraft L dann später am Tag.** Einzige
-  Lauftag-Ausnahmen: kurzer Lauftag, So (R-2.4). **Kraft O hat keine Beine** → darf an den Vortag einer Lauf-Qualität.
+- Flexibel, kein Kern. Ruhetag bleibt frei. **Kraft-Tage setzen (R-2.4, gilt für L und O):** flexibel, wo es in
+  der Woche Sinn macht – Tag vorschlagen, Stefan verschiebt bei Bedarf; Erfahrungen aus R-2.4 beachten (lockere
+  Radeinheit klappt, nach Nachmittagslauf erst nach dem Essen, nach 3h LIT keine Kraft). **Kraft O hat keine Beine** → darf an den Vortag einer Lauf-Qualität.
   **Kraft L hat Beine** → nicht am Vortag einer Qualität oder eines FTP-Tests, ab KW51 mit Plyometrie auf frische
   Beine – am Longrun-Tag kommt der Plyo-Block vor den Longrun, nach dem Aufwärmen (wenig Volumen, frische Beine); der Rest von Kraft L kommt später am Tag. Plyometrie und Laufvolumen nie gleichzeitig steigern (R-2.4).
 - **TSS-Schätzung (ICU-Skala, R-3.3):** Lauf 35min ~38 · 40min ~43 · 40min + Steigerungen ~45 · 45min ~49 ·

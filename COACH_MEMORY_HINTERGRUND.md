@@ -190,6 +190,14 @@ greift am Sonntag nicht, weil kein Arbeitszeit-Druck besteht: Kraft L kommt nach
 Lauf; fällt sie trotzdem aus, ist das ein Retro-Befund. Plyometrie am Longrun-Tag: der Plyo-Block kommt vor den
 Longrun, nach dem Aufwärmen (R-2.4).
 
+**überholt 10.12.2026 (später am Tag)** – Lage-Regel bis dahin: „an eine lockere Radeinheit hängen, **nicht an einen
+Lauftag** … Nach langen Einheiten nie … dann lieber an einen kurzen Lauftag oder So. Einzige Lauftag-Ausnahmen:
+kurzer Lauftag, So.“ Offene Punkte dazu: R-8.3 (Mo „Easy-brisk 45–60min + Kraft O“ in der Periodisierung) und R-8.5
+(kw1 Sa „LIT lang 2h30 + Kraft O“ – ab wann ist eine Radeinheit lang?).
+*Stefan, 10.12.2026: „Das muss so nicht sein, wir können Kraft flexibel legen oder da wo es Sinn macht, ggf. will
+ich aber verschieben aber das machen wir in der Planung würde ich sagen.“ → Lage flexibel, die bisherigen Verbote
+bleiben als Erfahrungen für den Vorschlag; R-8.3 und R-8.5 entfallen.*
+
 ---
 
 ## 3. Wochenstruktur & Verfügbarkeit

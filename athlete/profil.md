@@ -257,8 +257,8 @@ sinnvollste Anschaffung (Vorschlag, keine Pflicht).
 
 **Planung:** L und O mindestens 24 h auseinander (Folgetag ok) (Stefan, 10.12.2026, R-2.4). **Kraft O ist die Einheit ohne Beine** → sie passt auch an den Vortag
 einer Lauf-Qualität. **Kraft L hat Beinübungen** → nicht am Vortag einer Qualitätseinheit, und ab KW51 (mit
-Plyometrie) auf einen Tag mit frischen Beinen – am Longrun-Tag kommt der Plyo-Block vor den Longrun, nach dem Aufwärmen (wenig Volumen, frische Beine); der Rest von Kraft L kommt später am Tag (R-2.4). An eine lockere Radeinheit anhängen oder als eigene
-kurze Einheit. Ruhetag bleibt frei. Kraft ist
+Plyometrie) auf einen Tag mit frischen Beinen – am Longrun-Tag kommt der Plyo-Block vor den Longrun, nach dem Aufwärmen (wenig Volumen, frische Beine); der Rest von Kraft L kommt später am Tag (R-2.4). Lage sonst flexibel, wo es in der Woche Sinn macht – Vorschlag
+in der Planung, Stefan verschiebt bei Bedarf (R-2.4). Ruhetag bleibt frei. Kraft ist
 **flexibel, kein Kern** – die Retro zählt sie aber (x/2). Tapering: Beinübungen ab T-10 weg, Oberkörper bis T-3.
 
 ## Geräte & Plattformen
