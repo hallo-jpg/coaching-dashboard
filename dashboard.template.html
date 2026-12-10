@@ -993,8 +993,10 @@
         <path d="{{ fc.ctl_fill }}" fill="url(#fcGrad)"/>
         <path d="{{ fc.atl_path }}" fill="none" stroke="var(--atl)" stroke-width="1" opacity="0.75" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
         {% if fc.atl_proj %}<path d="{{ fc.atl_proj }}" fill="none" stroke="var(--atl)" stroke-width="1" stroke-dasharray="3,3" opacity="0.75" vector-effect="non-scaling-stroke"/>{% endif %}
+        {% if fc.atl_rough %}<path d="{{ fc.atl_rough }}" fill="none" stroke="var(--atl)" stroke-width="1" stroke-dasharray="1,3" opacity="0.45" vector-effect="non-scaling-stroke"/>{% endif %}
         <path d="{{ fc.ctl_path }}" fill="none" stroke="var(--ctl)" stroke-width="2" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
         {% if fc.ctl_proj %}<path d="{{ fc.ctl_proj }}" fill="none" stroke="var(--ctl)" stroke-width="2" stroke-dasharray="4,3" vector-effect="non-scaling-stroke"/>{% endif %}
+        {% if fc.ctl_rough %}<path d="{{ fc.ctl_rough }}" fill="none" stroke="var(--ctl)" stroke-width="2" stroke-dasharray="1,3" opacity="0.45" vector-effect="non-scaling-stroke"/>{% endif %}
       </svg>
     </div>
     <div style="position:relative;height:64px;margin-top:6px">
@@ -1003,6 +1005,7 @@
         <line x1="0" y1="{{ fc.tsb_zero_y }}" x2="300" y2="{{ fc.tsb_zero_y }}" stroke="var(--muted)" stroke-width="0.6" stroke-dasharray="2,2" vector-effect="non-scaling-stroke"/>
         <path d="{{ fc.tsb_path }}" fill="none" stroke="var(--text2)" stroke-width="1.5" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
         {% if fc.tsb_proj %}<path d="{{ fc.tsb_proj }}" fill="none" stroke="var(--text2)" stroke-width="1.5" stroke-dasharray="3,3" vector-effect="non-scaling-stroke"/>{% endif %}
+        {% if fc.tsb_rough %}<path d="{{ fc.tsb_rough }}" fill="none" stroke="var(--text2)" stroke-width="1.5" stroke-dasharray="1,3" opacity="0.45" vector-effect="non-scaling-stroke"/>{% endif %}
       </svg>
     </div>
     <div style="position:absolute;top:0;bottom:0;left:{{ fc.today_pct }}%;border-left:1px dashed var(--muted);opacity:.6;pointer-events:none"></div>
@@ -1017,6 +1020,7 @@
     <span><i style="border-top:1px solid var(--atl)"></i>Ermüdung (ATL)</span>
     <span><i style="border-top:1.5px solid var(--text2)"></i>Form (TSB)</span>
     <span><i style="border-top:2px dashed var(--muted)"></i>Prognose aus Plan</span>
+    {% if fc.ctl_rough %}<span><i style="border-top:2px dotted var(--muted)"></i>grob (Wochenwert)</span>{% endif %}
   </div>
   <div class="fc-legend">
     {% for b in fc.bands|reverse %}<span><i class="fc-sw" style="background:{{ b.swatch }}"></i>{{ b.name }}</span>{% endfor %}
@@ -1493,7 +1497,7 @@
   {% if fitness_chart.available %}
   var fcPts = {{ fitness_chart.pts | tojson }};
   bindChartHover('fc-wrap','fc-ch','fc-tt', fcPts, 'var(--text)', function(p){
-    return (p.p ? 'Prognose · ' : '') + '<span style="color:var(--ctl)">Fitness ' + p.c + '</span> · <span style="color:var(--atl)">Ermüdung ' + p.a + '</span>'
+    return (p.g ? 'Prognose (grob) · ' : (p.p ? 'Prognose · ' : '')) + '<span style="color:var(--ctl)">Fitness ' + p.c + '</span> · <span style="color:var(--atl)">Ermüdung ' + p.a + '</span>'
          + '<br><span style="font-weight:600">Form ' + (p.f > 0 ? '+' : '') + p.f + ' · ' + p.z + '</span>';
   });
   {% endif %}

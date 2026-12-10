@@ -1937,12 +1937,16 @@ def tsb_zone(tsb: float) -> str:
     return TSB_ZONES[-1][1]
 
 
-def build_fitness_chart(history: list[tuple], planned_by_day: dict, horizon: date) -> dict:
+def build_fitness_chart(history: list[tuple], planned_by_day: dict, horizon: date,
+                        rough_days: "set[str] | frozenset" = frozenset()) -> dict:
     """Fitness/Ermuedung/Form-Chart wie in intervals.icu, plus Prognose aus dem Plan.
 
     history: [(date, ctl, atl), ...] aufsteigend, letzter Eintrag = heute.
     planned_by_day: {"YYYY-MM-DD": load} fuer die Tage nach heute.
     Prognose mit derselben Formel wie intervals.icu (CTL tau 42, ATL tau 7).
+    rough_days: ISO-Tage, deren Last nur ein Anteil am Wochenwert ist. Ab dem
+    ersten groben Tag ist die Prognose bis zum Horizont grob (CTL/ATL tragen die
+    Schaetzung weiter) und wird als eigener Pfad gezeichnet.
     """
     if not history:
         return {"available": False}
@@ -1968,7 +1972,10 @@ def build_fitness_chart(history: list[tuple], planned_by_day: dict, horizon: dat
     def path(pts, f):
         return "M" + " L".join(f"{x(p[0])},{f(p)}" for p in pts)
 
-    joined = [history[-1]] + proj
+    k = next((i for i, p in enumerate(proj) if p[0].isoformat() in rough_days), len(proj))
+    firm, rough = proj[:k], proj[k:]
+    joined = [history[-1]] + firm
+    joined_rough = [joined[-1]] + rough
     bands, uppers = [], [_TSB_MAX] + [lo for lo, _, _ in TSB_ZONES[:-1]]
     for (lo, name, color), hi in zip(TSB_ZONES, uppers):
         lo = max(lo, _TSB_MIN)
@@ -1981,9 +1988,9 @@ def build_fitness_chart(history: list[tuple], planned_by_day: dict, horizon: dat
         months.append({"label": _MONTHS_DE[cur.month - 1], "x_pct": round((cur - start).days / span * 100, 1)})
         cur = (cur + timedelta(days=32)).replace(day=1)
 
-    def pt(day, c, a, is_proj):
+    def pt(day, c, a, is_proj, g=False):
         return {"x": round((day - start).days / span * 100, 2), "d": f"{day.day:02d}.{day.month:02d}.",
-                "c": round(c, 1), "a": round(a, 1), "f": round(c - a, 1), "z": tsb_zone(c - a), "p": int(is_proj)}
+                "c": round(c, 1), "a": round(a, 1), "f": round(c - a, 1), "z": tsb_zone(c - a), "p": int(is_proj), "g": int(g)}
 
     ctl_now, atl_now = history[-1][1], history[-1][2]
     end_ctl, end_atl = (proj[-1][1], proj[-1][2]) if proj else (ctl_now, atl_now)
@@ -1996,14 +2003,17 @@ def build_fitness_chart(history: list[tuple], planned_by_day: dict, horizon: dat
         "ctl_path": path(history, lambda p: y(p[1])),
         "atl_path": path(history, lambda p: y(p[2])),
         "ctl_fill": path(history, lambda p: y(p[1])) + f" L{x(today)},{H} L0,{H} Z",
-        "ctl_proj": path(joined, lambda p: y(p[1])) if proj else "",
-        "atl_proj": path(joined, lambda p: y(p[2])) if proj else "",
+        "ctl_proj": path(joined, lambda p: y(p[1])) if firm else "",
+        "atl_proj": path(joined, lambda p: y(p[2])) if firm else "",
+        "ctl_rough": path(joined_rough, lambda p: y(p[1])) if rough else "",
+        "atl_rough": path(joined_rough, lambda p: y(p[2])) if rough else "",
+        "tsb_rough": path(joined_rough, lambda p: y2(p[1] - p[2])) if rough else "",
         "tsb_path": path(history, lambda p: y2(p[1] - p[2])),
-        "tsb_proj": path(joined, lambda p: y2(p[1] - p[2])) if proj else "",
+        "tsb_proj": path(joined, lambda p: y2(p[1] - p[2])) if firm else "",
         "tsb_zero_y": y2(0), "tsb_h": H2,
         "today_x": x(today), "today_pct": round(x(today) / W * 100, 2),
         "bands": bands, "month_labels": months,
-        "pts": [pt(*h, False) for h in history] + [pt(*p, True) for p in proj],
+        "pts": [pt(*h, False) for h in history] + [pt(*p, True, i >= k) for i, p in enumerate(proj)],
     }
 
 
@@ -2052,15 +2062,17 @@ def planned_load_by_day(weeks: list, icu_by_day: dict, after: date) -> tuple:
     return load, rough
 
 
-def get_fitness_chart(kw: int, monday: date, weeks: int = 26) -> dict:
-    """6 Monate CTL/ATL/TSB aus intervals.icu + Prognose bis Ende naechster Woche.
+def get_fitness_chart(kw: int, monday: date, weeks: int = 26, today: "date | None" = None) -> dict:
+    """6 Monate CTL/ATL/TSB aus intervals.icu + Prognose bis Ende KW+3.
 
-    Geplante Load: intervals.icu-Workouts (icu_training_load), fuer Tage ohne
-    ICU-Workout die TSS-Schaetzung aus planung/kw[N].md.
+    Geplante Last je Tag: intervals.icu-Workout, sonst Tages-TSS aus
+    planung/kw[N].md, sonst Anteil am Wochenwert (siehe planned_load_by_day);
+    der Wochenwert-Teil ist "grob". `kw` ist der Plan-Parameter der Aufrufer;
+    die Wochen ergeben sich aus `monday`.
     """
-    today = date.today()
+    today = today or date.today()
     start = today - timedelta(weeks=weeks)
-    horizon = monday + timedelta(days=13)
+    horizon = monday + timedelta(days=27)
     try:
         wellness = get_wellness(start.isoformat(), today.isoformat())
     except Exception:
@@ -2068,15 +2080,11 @@ def get_fitness_chart(kw: int, monday: date, weeks: int = 26) -> dict:
     history = [(date.fromisoformat(w["id"][:10]), w["ctl"], w["atl"])
                for w in wellness if w.get("id") and w.get("ctl") is not None and w.get("atl") is not None]
 
-    planned: dict[str, float] = {}
-    next_monday = monday + timedelta(days=7)
-    for wk, mon in ((kw, monday), (next_monday.isocalendar()[1], next_monday)):
-        for i, day in enumerate(parse_kw_plan(wk)["days"]):
-            if day["tss_plan"]:
-                planned[(mon + timedelta(days=i)).isoformat()] = day["tss_plan"]
+    mondays = [monday + timedelta(days=7 * i) for i in range(4)]
+    plans = [(parse_kw_plan(m.isocalendar()[1]), m) for m in mondays]
     icu = get_planned_tss_from_icu((today + timedelta(days=1)).isoformat(), horizon.isoformat())
-    planned.update(icu["by_day"])
-    return build_fitness_chart(history, planned, horizon)
+    planned, rough = planned_load_by_day(plans, icu["by_day"], today)
+    return build_fitness_chart(history, planned, horizon, rough)
 
 
 def get_sleep_history(days: int = 30) -> dict:
