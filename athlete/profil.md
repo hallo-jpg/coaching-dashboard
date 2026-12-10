@@ -18,7 +18,7 @@
 | kadenz_ziel | ~170 | 2026-12-10 | Lauf-Kadenzziel (spm) |
 | ftp_baseline_w | 300 | 2026-10-01 | FTP-Baseline KW40 (Bezug des Winterziels +8–12 %) |
 
-## ⚠️ Aktueller Status (21. September 2026)
+## ⚠️ Aktueller Status
 
 | | |
 |---|---|
@@ -100,7 +100,7 @@ Ab KW10 wird der Frühjahrsplan **rückwärts von der Étape** gerechnet (Rahmen
 | Parameter | Wert | Anmerkung |
 |---|---|---|
 | VO2max (COROS) | 44 (unzuverlässig – Sentiero: 59) | Erwarteter Lauf-VO2max ~52–54 initial |
-| Schwellenpace | **6:28 /km** | Basis für rTSS-Berechnung (IF = 1.0) · **aktualisiert 20.09.2026** aus dem 10km-Wettkampf (6:31/km @ Ø HF 183 über 66min) · bleibt als Kennzahl stehen, stimmt laut Stefan aktuell nicht (10.12.2026) – bis zum 5-km-Test KW05/27: Intervalle weiter nach Pace aus der Zone, gleichmäßige Abschnitte nach HF, Easy dauerhaft nach HF (R-1.6) · Verlauf in `fortschritt.md` |
+| Schwellenpace | **6:28 /km** | Basis für rTSS-Berechnung (IF = 1.0) · **aktualisiert 20.09.2026** aus dem 10km-Wettkampf (6:31/km @ Ø HF 183 über 66min) · bleibt als Kennzahl stehen, stimmt laut Stefan aktuell nicht (10.12.2026) – bis zum 5-km-Test KW05/27: Intervalle weiter nach Pace aus der Zone, gleichmäßige Abschnitte nach HF, Easy dauerhaft nach HF – danach R-1.6 · Verlauf in `fortschritt.md` |
 | HF-Schwelle | **185 bpm** | LTHR · **aktualisiert 20.09.2026**, Quelle: TrainingPeaks-Auto-Erkennung nach dem Seelauf · deckt sich mit Wettkampf-Ø 183 über 66min (41% der Zeit über 184) · Verlauf in `fortschritt.md` |
 | **HFmax** | **205 bpm** | beim Laufen beobachtet (kein Max-Test, Stefan 9.12.2026) · auf dem Rad schon höher gesehen · Laufzonen hängen an LTHR 185, nicht an der HFmax |
 | 5km Prognose | ~31:15 (6:15/km) | aus Schwellenpace 6:28/km |
@@ -129,7 +129,7 @@ Ab KW10 wird der Frühjahrsplan **rückwärts von der Étape** gerechnet (Rahmen
 - **HF-Zonen dort (LTHR 185):** Z1 ≤156 · Z2 157–165 · Z3 166–174 · Z4 175–184 · Z5 185–189 · Z6 190–195 · Z7 196–205.
   Diese HF-Bereiche gelten (Uhr, Dashboard und Auswertung rechnen damit).
 - `pace_pct` in intervals.icu-Workouts = % der Schwellengeschwindigkeit, Umrechnung: R-6.13.
->
+
 > ⚠️ **Gegenprobe Easy-Runs:** Die belegten Easy-Läufe (7:10–7:35/km @ 155–163 bpm) fallen jetzt an den schnellen Rand von Z1 bzw. in Z2 — das passt zu der seit KW18 bekannten Beobachtung, dass 7:00/km für Stefan **kein** Easy-Tempo ist. Die HF-Regel bleibt führend: Easy nie über 165 bpm, nie unter 160 cappen.
 
 > ⚠️ **Wichtig für den Coach: Stefans Lauf-HF liegt systematisch ~25–30 bpm über dem Rad-Äquivalent bei gleicher Belastungsstufe. Easy-Läufe liegen bei 155–165 bpm, nicht bei 130–148.**
@@ -188,12 +188,12 @@ Ab KW10 wird der Frühjahrsplan **rückwärts von der Étape** gerechnet (Rahmen
 | HIT_IE (VO2max Intervall) | 125% | 388W | 100–110rpm |
 
 *LIT auf der Rolle = **60 % FTP** (Stefan, 9.12.2026) – skaliert mit der FTP. HF driftet auf langen Einheiten
-über 150 → 55 % (170W). Details R-6.6.*
+über 150 → 55 % FTP (170W). Details R-6.6.*
 *Indoor-Intervalle mit festem Wert **leicht oberhalb der Mitte** des Bereichs (Stefan, 10.12.2026, R-7.10) – z.B.
-HIT_EB 106–112 % → ~110 % = 341W; outdoor Korridor.*
+HIT_EB 106–112 % FTP → ~110 % FTP = 341W; outdoor Korridor.*
 *⚠️ Erste Kontrolle der neuen Zonen: die SwSp 3×20 @ 275W in KW47 liefen bei RPE 7-8-8 und +11 bpm Drift –
-mit FTP 310 sind das 88,7 %, also das untere Ende des Sweetspot-Bands. Läuft die erste SwSp-Einheit mit 276W
-spürbar schwerer als erwartet, ist 310 zu hoch gegriffen; der Test KW05/27 entscheidet.*
+mit FTP 310 sind das 88,7 %, also das untere Ende des Sweetspot-Bands. Läuft die erste SwSp-Einheit mit
+89 % FTP (276W) spürbar schwerer als erwartet, ist 310 zu hoch gegriffen; der Test KW05/27 entscheidet.*
 
 ## Krafttraining
 

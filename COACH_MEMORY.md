@@ -47,7 +47,7 @@ einzeln gegen den Plan prüfen – Ablauf: `modules/retro.md` → Intervall-Chec
 ### R-1.4 Lauf-Referenz: 10 km in 1:05:08 @ Ø HF 183 (Seelauf 20.9.2026)
 **Anwenden:** Ankerpunkt für jede Lauf-Leistungsaussage – kein Trainingslauf mit Confoundern überstimmt ihn. Daraus
 gesetzt: Schwellenpace 6:28, LTHR 185; **in intervals.icu übernommen**, dazu HFmax 205 (beim Laufen beobachtet, kein
-Max-Test – R-1.1). HF-Obergrenzen in Rennplänen nie unter 185.
+Max-Test – R-1.1). HF-Obergrenzen in Rennplänen nie unter der LTHR 185.
 - Tempo- und HF-Zonen von intervals.icu samt Zuordnung zu unseren Laufzonen → `athlete/profil.md` Laufzonen
   („Zonen in intervals.icu“). Für die Lauf-HF gelten die intervals.icu-HF-Bereiche (Uhr, Dashboard und Auswertung
   rechnen damit).
@@ -71,8 +71,14 @@ Max-Test – R-1.1). HF-Obergrenzen in Rennplänen nie unter 185.
   Easy läuft dauerhaft nach HF, nicht nur bis zum Test (R-3.5).
 - Neu setzen nach dem Test; bis dahin bleiben Schwellenpace 6:28 und LTHR 185 als Kennzahl stehen – nie aus einem
   Trainingslauf neu setzen oder vorab korrigieren.
+- **Ab dem 5-km-Test KW05/27 (Stefan, 10.12.2026):** Easy und Longrun-Grundteil bleiben dauerhaft nach HF (R-3.5).
+  Zügige gleichmäßige Abschnitte (progressiver Schluss, Tempo-Dauer) wieder **nach Pace** aus der neuen
+  Schwellenpace, **HF als Deckel**: liegt die HF deutlich über der Zone, langsamer – auch wenn die Pace zum Plan
+  passt. Kurze Intervalle behalten die Pace aus der Zone, neu gerechnet aus der neuen Schwelle.
 **Warum:** Die Zone war richtig, falsch war das langsame Ende für 3-min-Intervalle – Zielpaces aus der Pace-Kurve
-wären ein Workaround für eine vermutlich zu langsame Schwelle (Stefan hat widersprochen).
+wären ein Workaround für eine vermutlich zu langsame Schwelle (Stefan hat widersprochen). Nach einem frischen Test ist
+die Pace das genauere Ziel: die HF reagiert auf 10–20-min-Abschnitten träge und driftet, und die Ziele (10 km sub-60,
+WfL 5:26/km) sind Pace-Ziele.
 → H-1.6
 
 ### R-1.7 Rennpace nie aus einem Intervalllauf mit Confoundern ableiten
@@ -516,10 +522,10 @@ Süßigkeiten ohne Fett (z.B. Gummibärchen, 100 g = 77 g KH, 0 g Fett) sind fak
 ihn; Stefan: „das war nur eine generelle Frage“.
 
 ### R-6.6 LIT auf der Rolle = 60 % FTP – skaliert mit der FTP (Stefan, 1.11. / 9.12.2026)
-**Anwenden:** LIT auf der Rolle mit **60 % FTP** planen (bei FTP 310 = **186W**), im Workout als `power_pct: 60`,
+**Anwenden:** LIT auf der Rolle mit **60 % FTP (186W bei FTP 310)** planen, im Workout als `power_pct: 60`,
 nicht mit den 55 % der `.zwo`-Bibliothek (dort unverändert – bei Verwendung über `workout_steps` auf 60 % setzen oder
 die Load-Abweichung im Plan benennen). Im Namen den aktuellen Wattwert nennen. Driftet die HF auf langen Einheiten
-über 150 oder sind die Beine schwer: 55 % (170W).
+über 150 oder sind die Beine schwer: 55 % FTP (170W).
 **Warum:** Stefan fuhr LIT faktisch bei 59–62 %, mit 55 % rechnete intervals.icu zu wenig Load – und Prozent statt
 fester Watt, weil die LIT-Intensität mit der Leistungsfähigkeit wächst (Stefan, 9.12.: „%-FTP macht viel mehr Sinn“).
 → H-6.6
@@ -715,7 +721,7 @@ Zielwert.
 10.12.2026)** (über `workout_steps`, prüfbar – warum kein Bereich: R-6.12); outdoor Korridor/Bereich
 (Description-Route). **Zielbereich** = der %FTP-Bereich, den die Vorgabe für
 diesen Intervalltyp nennt (Bibliotheks-/Zonenbereich, `athlete/profil.md` → Workout-Zielwattwerte; z.B. HIT_EB 106–112 %
-→ Mitte 109 %, leicht darüber ~110 % = 341W). Umsetzung: R-6.13.
+→ Mitte 109 %, leicht darüber ~110 % FTP = 341W). Umsetzung: R-6.13.
 **Warum:** Stefan: „Vorschlag folgen wir. Drinnen Fixer Wert in der Mitte, draußen Bereich dann.“ (9.12.) und
 „leicht oberhalb der Mitte ist gut“ (10.12.2026).
 → H-7.10
@@ -739,3 +745,19 @@ Wattbereich hält (angeblich unteres Ende oder Mitte, keine Quelle) – umgangen
 fester Wert über `workout_steps` gehen (R-6.12 Regel 5). Dass `freeride` das ERG abschaltet, ist geklärt (R-6.12
 Regel 4). Für Stefan „eigentlich egal“ – nicht ausführlich nachfragen.
 **Warum:** Die Regeln stammen aus der Tacx-App; ob MyWhoosh dieselben Grenzen hat, hat niemand geprüft.
+
+### R-8.3 Mo-Muster „Easy-brisk + Kraft O“ in der Periodisierung gegen R-2.4 (offen seit 10.12.2026)
+**Anwenden:** `planung/periodisierung.md` legt am Mo „Easy-brisk 45–60min + Kraft O“ – R-2.4 sagt: Kraft nicht an
+einen Lauftag, Ausnahmen nur kurzer Lauftag oder So. **Vor der Planung von KW1 Stefan fragen**, ob das Mo-Muster so
+gilt (dann R-2.4 anpassen) oder Kraft O an eine lockere Radeinheit wandert. Bis dahin gilt R-2.4.
+**Warum:** Zwei Quellen sagen Gegensätzliches; die Periodisierung ändert sich nur mit Stefans Zustimmung.
+
+### R-8.4 kw52 Fr Lauf-VO2max „morgens“ gegen R-1.13 (offen seit 10.12.2026)
+**Anwenden:** `planung/kw52.md` legt die Lauf-VO2max am Fr (1. Feiertag) auf morgens – R-1.13: keine Qualität im
+Morgen-Slot. **In der Planung von KW52 klären** (Feiertag ohne Arbeit = Ausnahme, oder auf den Nachmittag legen).
+**Warum:** Der Plan wurde vor R-1.13 geschrieben; ob die Regel an einem freien Tag greift, ist nicht entschieden.
+
+### R-8.5 kw1 Sa „LIT lang 2h30 + Kraft O“ – ab wann ist eine Radeinheit „lang“? (offen seit 10.12.2026)
+**Anwenden:** `planung/kw1.md` hängt Kraft O an LIT 2h30 – R-2.4: nach langen Radeinheiten nie Kraft (belegt ist nur
+3h LIT). Die Grenze für „lang“ ist offen. **In der Planung von KW1 klären** und die Grenze dann in R-2.4 eintragen.
+**Warum:** Ohne Grenze lässt sich R-2.4 bei 2–3h nicht eindeutig anwenden.

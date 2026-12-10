@@ -179,7 +179,7 @@ setzen, wie es die Reise zulässt, und das im Plan sagen.
    `athlete/profil.md` → Kennzahlen. Offset Rolle ÷ XCadey 1,00 → Indoor-Watt = XCadey-Watt, keine Umrechnung
    (R-6.8). **Absolute Watt in Zeile 1** der Description (R-6.12). **Indoor: fester Wert leicht oberhalb der Mitte
    des Zielbereichs (Stefan, 10.12.2026; `workout_steps`, ein `power_pct` – nie ein Bereich, R-6.12), outdoor:
-   Korridor (Description-Route)** – R-6.13, Stefans Entscheidung R-7.10 (z.B. HIT_EB 106–112 % → ~110 % = 341W). Zielbereich =
+   Korridor (Description-Route)** – R-6.13, Stefans Entscheidung R-7.10 (z.B. HIT_EB 106–112 % FTP → ~110 % FTP = 341W). Zielbereich =
    %FTP-Bereich des Intervalltyps in `athlete/profil.md` → Workout-Zielwattwerte (R-7.10). LIT auf der Rolle
    mit 60 % FTP (R-6.6). Weitere Fallen beim Anlegen: R-6.13.
 5. **KA:** 91% FTP @ 55 rpm auf den Intervallen, 55% / 65 rpm Pause, Warmup-Staircase 60/70/80/90%
@@ -188,7 +188,7 @@ setzen, wie es die Reise zulässt, und das im Plan sagen.
 ### Lauf-Workouts
 - Kein `.zwo`: `create_planned_workout(type: "Run")` mit `workout_steps` + `pace_pct_low/high` (100% = 6:28/km,
   Schwellenpace aus `athlete/profil.md` → Kennzahlen); synchronisiert über intervals.icu auf die COROS Pace 3.
-  Die Schwellenpace stimmt laut Stefan aktuell nicht – bis zum 5-km-Test KW05/27: Intervalle weiter nach Pace aus der Zone, gleichmäßige Abschnitte nach HF, Easy dauerhaft nach HF (R-1.6).
+  Die Schwellenpace stimmt laut Stefan aktuell nicht – bis zum 5-km-Test KW05/27: Intervalle weiter nach Pace aus der Zone, gleichmäßige Abschnitte nach HF, Easy dauerhaft nach HF – danach R-1.6.
   **Easy:** nach **HF ≤ 165 (Easy-Cap), Band 155–165** steuern und das in Zeile 1 nennen – die Pace ergibt sich. Planungsband
   84–91 % (~7:05–7:42) nur fürs km-Budget (R-3.5; Zone Z1 Easy = 75–87 %) · Kadenz-Ziel höchstens als Erinnerung in
   Zeile 1 („Kadenz ~170 nach Gefühl“), nie als Zweck oder Name des Laufs (R-2.2).
@@ -225,7 +225,7 @@ setzen, wie es die Reise zulässt, und das im Plan sagen.
 - Nur bei Befund einen Block „🔄 Plan optimiert" im Output (was, warum, wohin verschoben).
 
 ### Steuerung Watt / Pace / Puls
-Rad nach **Watt**. Lauf bis zum 5-km-Test KW05/27: Intervalle weiter nach Pace aus der Zone, gleichmäßige Abschnitte nach HF, Easy dauerhaft nach HF (R-1.6) · Easy-Cap 165, Band 155–165, nie unter
+Rad nach **Watt**. Lauf bis zum 5-km-Test KW05/27: Intervalle weiter nach Pace aus der Zone, gleichmäßige Abschnitte nach HF, Easy dauerhaft nach HF – danach R-1.6 · Easy-Cap 165, Band 155–165, nie unter
 160 (R-1.1, R-3.5). Kadenz ~170 als Technikziel im Blick (R-2.2). Puls hat Vorrang bei: Rückkehr nach
 Krankheit (+1: < 148 bpm), Hitze > 30 °C, Höhe > 2000 m – dann das Limit in den **Workout-Namen**.
 

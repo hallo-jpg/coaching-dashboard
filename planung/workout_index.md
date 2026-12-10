@@ -159,8 +159,8 @@ Pace = 388 sek / (pace_pct / 100)        # Schwellenpace 6:28/km in Sekunden (R-
 | pace_pct | Pace | Verwendung |
 |---|---|---|
 | 55% | 11:45/km | **Gehen** – nie als Laufschritt verwenden |
-| 62–70% | 10:26–9:14/km | Auslaufen |
-| 65–73% | 9:57–8:52/km | Einlaufen |
+| 80–85% | 8:05–7:36/km | Auslaufen |
+| 84–89% | 7:42–7:16/km | Einlaufen (Easy-Band, kein Trotten – R-2.3) |
 | 84–91% | 7:42–7:05/km | **Easy Run** – nur Planungsband fürs km-Budget, gesteuert nach HF ≤ 165 (R-3.5) |
 | 97–105% | 6:40–6:10/km | Z3 Schwelle |
 | 105–119% | 6:10–5:25/km | Z4 VO2max |
@@ -242,15 +242,15 @@ Intervall. Als Description-Route ausgeschrieben, je Steigerung:
 
 ---
 
-### Qualitätsläufe (Z3–Z4)
+### Qualitätsläufe (Z3–Z4 · Schwelle in Z3 97–105 %, VO2max nach Intervalldauer aus R-1.6)
 
 | Name | Dauer | rTSS ca. | Typ | Einsatz |
 |---|---|---|---|---|
-| Schwelle 2×8min | ~44 min | ~50 | 2×8min@95–103% + 4min Trab | Ab KW17 (nach 4W Easy-Only-Phase) |
-| Schwelle 3×8min | ~52 min | ~60 | 3×8min@95–100% + 3min Trab | Ab KW19 |
+| Schwelle 2×8min | ~44 min | ~50 | 2×8min@97–103% + 4min Trab | Ab KW17 (nach 4W Easy-Only-Phase) |
+| Schwelle 3×8min | ~52 min | ~60 | 3×8min@97–100% + 3min Trab | Ab KW19 |
 | Schwelle 20min kontinuierlich | ~35 min | ~55 | 20min steady@98–102% | Ab KW20 |
-| VO2max 5×3min | ~40 min | ~52 | 5×3min@110–120% + 90s Trab | Ab KW18 (nie gleicher Tag wie Rad-HIT) |
-| VO2max 4×5min | ~48 min | ~58 | 4×5min@108–115% + 2min Trab | Ab KW20 |
+| VO2max 5×3min | ~40 min | ~52 | 5×3min@114–119% + 90s Trab | Ab KW18 (nie gleicher Tag wie Rad-HIT) |
+| VO2max 4×5min | ~48 min | ~58 | 4×5min@106–112% + 2min Trab | Ab KW20 |
 | VO2max 3×6min | ~48 min | ~60 | 3×6min@106–112% + 3min Trab | Ab KW21 |
 | Hügel 8×90s | ~35 min | ~48 | 8×90s bergauf@hart, Gehen runter | Ab KW17, alternativ zu VO2max |
 | Hügel 10×2min | ~45 min | ~58 | 10×2min bergauf@hart, Gehen runter | Ab KW19 |
