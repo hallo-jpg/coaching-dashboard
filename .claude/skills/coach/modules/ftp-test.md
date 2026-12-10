@@ -24,9 +24,11 @@ aufbauen – nur die Differenz zählt.
 
 **T-0 liegt immer auf Sa oder So** (R-3.7 – werktags nach der Arbeit mental zu zehrend). Keine Qualität in den 3 Tagen davor. Readiness ≥ 70 am Testtag, sonst um 1–2 Tage schieben.
 
-**Indoor-App MyWhoosh:** Das Test-Workout läuft ohne ERG; `freeride`-Schritte schalten das ERG ab (getestet
-30.9.2026 noch in der Tacx-App, R-6.12). Die freie Fahrt in MyWhoosh simuliert Gelände → flache Strecke wählen
-(R-6.9). DURA koppelt **nur den XCadey**, nie den Flux.
+**Indoor-App MyWhoosh:** Der Test läuft ohne ERG im Level-Modus (R-6.11 – maßgeblich). Dass `freeride`-Schritte
+das ERG abschalten, ist nur für die Tacx-App belegt (getestet 30.9.2026, R-6.12) – **in MyWhoosh ungeprüft, vor
+dem Test KW05/27 mit Stefan klären (R-8.2)**, auch wie dort der Level-Modus eingestellt wird – nicht annehmen (R-5.1).
+Die freie Fahrt in MyWhoosh simuliert Gelände → flache Strecke wählen (R-6.9). DURA koppelt **nur den XCadey**,
+nie den Flux.
 
 **Workout in intervals.icu:** `type: "Ride"`, Name ohne Emoji: „FTP-Test Sentiero 3+10min", Zeile 1 der
 Description: „Kein ERG – Level-Modus, flache Strecke. XCadey an DURA." plus Pacing-Vorgabe mit absoluten
@@ -73,7 +75,7 @@ Zielwatt: LIT 60% [x] · SwSp 89% [x] · KA 91% [x] · MIT 101% [x]
    XCadey-Werten aktualisieren (nur dieselbe Messquelle vergleichen, Check B), CP/W'-Verlauf.
 3. `generate.py` → `get_zone_data()`: `"ftp"` + alle 7 Rad-Zonen (`round(ftp × Grenze)`, untere Grenze +1W).
 4. `CLAUDE.md`: FTP-Zeile und Fixpunkte der Kopftabelle.
-5. Alle weiteren Stellen laut Zuständigkeitskarte in `CLAUDE.md` mitziehen (u.a. `COACH_MEMORY.md` R-6.6 LIT-Watt
+5. Alle weiteren Stellen der Zeile `ftp_w` in „Kennzahlen – wo sie stehen“ (`CLAUDE.md`) mitziehen, ✋-Stellen von Hand (u.a. `COACH_MEMORY.md` R-6.6 LIT-Watt
    und R-6.8 FTP-Satz, `planung/workout_index.md` Wattangaben) – `python3 consistency_check.py` muss danach
    grün sein.
 6. `COACHING_AKTE.md` (oben): `## [Datum] – FTP-Test KW[N]` mit 10min/3min, FTP alt → neu, CP/W'.

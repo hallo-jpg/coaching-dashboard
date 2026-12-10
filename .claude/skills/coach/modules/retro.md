@@ -65,7 +65,7 @@ Hinweise:
 | Rad LIT | IF < 0,73, RPE ≤ 5 | IF 0,73–0,77 oder RPE 6 | IF ≥ 0,78 |
 | Rad HIT / VO2max | IF ≥ 0,90, RPE ≥ 7 | IF 0,85–0,89 | IF < 0,85 |
 | Rad Schwelle / SwSp / KA | IF 0,85–1,00, RPE 6–8 | ±0,05 daneben | deutlich daneben |
-| Lauf Easy | HF ≤ 165, Kadenz ≥ Ziel (Pace ~7:05–7:42 nur Orientierung – schneller unter dem Cap ist kein Fehler, R-3.5) | eins davon knapp verfehlt | HF > 170 |
+| Lauf Easy | HF ≤ 165, Kadenz ≥ Ziel (Easy-Band ~7:05–7:42 nur Orientierung – schneller unter dem Cap ist kein Fehler, R-3.5) | eins davon knapp verfehlt | HF > 170 |
 | Lauf Qualität | Zielpace ±10 s/km, RPE 7–8 | ±10–20 s/km | deutlich verfehlt |
 
 Kein IF (Lauf) → Pace/HF/Kadenz. Kein RPE → nur Messwerte.

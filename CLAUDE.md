@@ -14,7 +14,7 @@
 | **Aktuelle KW** | KW50 (7. – 13. Dezember 2026) · Block 2 VO2max Woche 2 · **Rad ab jetzt komplett Rolle** (Stefan 6.12.: letzte Ausfahrt des Jahres war der 5.12.) · Ruhetag **Sa** (8.12. umgeplant, Mo trainiert) · Di nur morgens · Rad-Qualität **Mi abend** · Do LIT 45min–2h · **So Longrun** nachmittags · 3h15 Rolle entfällt |
 | **Aktuelle Phase** | Block 2 VO2max Woche 2 · **~365 TSS (ICU)** statt 440 · 🎯 Kern: Mi HIT_EB **4×5** @ 340W (abends, **3×5 zählt als bestanden**) · Fr Lauf-VO2max **5×3** (5:30–5:40/km) · So Longrun 52min progressiv · Lauf 17,7 km (Grenze 18,6) · Kraft O Mo / L So · KW49 Retro 🟡 (Kern 3/3 angetreten, Sa lang halbiert, Kadenz 170, Kraft 1/2) |
 | **🎯 Saison** | **Winter 2026/27 · KW40–KW09** · Ziel: FTP **+8–12%** über KW40-Baseline · **10km sub-60** im Frühjahr 2027 · 9–10h/Woche · Winter ohne Zielrennen, danach Frühjahrsplan rückwärts von der **Étape 11.7.2027** · Plan: `planung/periodisierung.md` |
-| **Nächste Phase** | KW51 Block 2 Woche 3 (~440, Block 2 läuft bis KW52): HIT_IE 30/30 oder 4×6 · Lauf 5×3 bestätigt oder 4×4 · Longrun ~56min · Lauf-Budget ~19,4 km · 🤸 **Plyometrie startet in Kraft L** |
+| **Nächste Phase** | KW51 Block 2 Woche 3 (~460, Block 2 läuft bis KW52): HIT_IE 30/30 oder 4×6 · Lauf 5×3 bestätigt oder 4×4 · Longrun ~56min · Lauf-Budget ~19,4 km · 🤸 **Plyometrie startet in Kraft L** |
 | **Fixpunkte** | FTP-Baseline KW40 ✅ 300W · FTP-Test So 29.11. ✅ (10min 331W, unterpaced → **FTP 310W** gesetzt) · 🏖️ **Urlaub Südtirol 27.12.–6.1.** (kein Rad, Laufen optional) · FTP + 5km **KW05/27** (Sa 6./So 7.2., aus KW01 verschoben – bestätigt die 310W) · FTP + 10km-Benchmark KW09/27 · **Tests nur am Wochenende** |
 | **CTL** | 40,8 (6.12.) · ATL 49,4 · TSB −8,6 · Readiness 75 🟡 (HRV 46, 7d-Ø 48,7, RP 60, Schlaf 7,2h) · ACWR 1,21 · Prognose Ende KW50: CTL 43,3 · ATL 58,8 · ACWR ~1,36 |
 | **🏁 Rennergebnis** | **1:05:08 / 6:31 pro km** (Uhr 66:00 / 10,1km) · Ø HF **183**, max 196 · RPE 8 · alter PR 1:11:28 → **−6:20** · Stefans Zielzeit war richtig, Coach-Ableitung (6:50) 20 sek/km zu konservativ |
@@ -53,7 +53,7 @@ Commit nachgezogen. Regeln anderswo nur als Verweis (`R-x.y`), Kennzahlen anders
 
 | Thema | Führende Datei (gepflegt von) | Verweisen / mitziehen |
 |---|---|---|
-| **Kennzahlen:** FTP, Gewicht, Schwellenpace, LTHR, HFmax, Easy-Cap, Offset, LIT-%, Kraft-Modell, Kadenz-Ziel, FTP-Baseline | `athlete/profil.md` → „Kennzahlen“ (Skill, bei Test/Update) | CLAUDE.md-Kopftabelle (FTP, Lauf-Schwellenwerte, Kraft, Kadenz, Steuerung) · `athlete/profil.md` Zonen + Workout-Zielwatt · `athlete/fortschritt.md` (Verlauf) · `generate.py` → `get_zone_data()` · `planung/workout_index.md` (Watt aus %FTP) · R-6.6 (LIT-Watt), R-6.8 (FTP-Satz), R-1.6 + R-6.13 (Lauf-Paces) · intervals.icu, COROS DURA, MyWhoosh (setzt Stefan) |
+| **Kennzahlen:** FTP, Gewicht, Schwellenpace, LTHR, HFmax, Easy-Cap, Offset, LIT-%, Kraft-Modell, Kadenz-Ziel, FTP-Baseline | `athlete/profil.md` → „Kennzahlen“ (Skill, bei Test/Update) | je Kennzahl alle Stellen mit Wert oder abgeleitetem Wert: Tabelle „Kennzahlen – wo sie stehen“ direkt unter der Karte · `athlete/fortschritt.md` (Verlauf) · intervals.icu, COROS DURA, MyWhoosh (setzt Stefan) |
 | **Athlet:** Zonen, Geräte, Events, Kraftprogramm, Ziele | `athlete/profil.md` (Skill, bei FTP-Update) | Events: `generate.py` → `RACE_EVENTS`, R-7.1 · Kraft: R-2.4, Skill Schritt 4 · Geräte: R-6.1 |
 | **Verlauf & Tests:** FTP-Verlauf, VO2max, Lauf-Entwicklung, PR-Referenzen | `athlete/fortschritt.md` (Skill) | Kennzahlen-Block in `athlete/profil.md` (aktueller Wert) |
 | **Stefan-spezifische Regeln & Korrekturen** | `COACH_MEMORY.md` – Regelkatalog `R-x.y`, gilt lokal und in der Claude-App (Skill, bei jeder neuen Erkenntnis) | Verweise per ID aus Skill, Modulen, `planung/checkins/ROUTINE.md`, CLAUDE.md |
@@ -68,6 +68,26 @@ Commit nachgezogen. Regeln anderswo nur als Verweis (`R-x.y`), Kennzahlen anders
 | **Wissenschaft** (Rønnestad et al.) | `coaching_science.md` (manuell) | Science-Matrix im Skill · Fueling R-6.3 |
 | **Historie:** Änderungs-Log, Coach-Notizen, Retro-Einträge (neueste oben) | `COACHING_AKTE.md` (Skill) – nie Quelle einer Regel | – |
 | **Abgelöste Begriffe** | Tabelle direkt unten | Check blockiert sie in allen geprüften Dateien |
+
+
+### Kennzahlen – wo sie stehen (beim Ändern alle mitziehen)
+
+✔ = `consistency_check.py` meldet die Stelle, wenn der Wert nicht zur Kennzahl passt · ✋ = nur von Hand.
+Probe: Kennzahl in einer Kopie ändern (`--root`), Check laufen lassen – jede ✔-Stelle muss sich melden.
+
+| Kennzahl | Stellen |
+|---|---|
+| `ftp_w` | CLAUDE.md Kopf „Fixpunkte“ ✔, „FTP“ (Wert, W/kg, 10-min-Bestätigungswert) ✋, „Aktuelle Phase“ Zielwatt ✋ · `athlete/profil.md` FTP-Absatz ✔, Leistungstabelle FTP + W/kg ✋, „Nächster Fixpunkt“ ✋, Überschrift Leistungszonen ✔, Sentiero-Wattbänder ✋, Workout-Zielwatt-Tabelle + Notizen darunter ✔ · R-6.6 LIT-Watt ✔ · R-6.8 FTP-Satz ✔ (10-min-Wert ✋) · `planung/workout_index.md` Wattangaben ✔ · `planung/periodisierung.md` Fixpunkte ✔/✋ · `planung/kw[N].md` Zielwatt ✔ · `generate.py` → `get_zone_data()` (Rad-Zonen) ✋ |
+| `gewicht_kg` | CLAUDE.md Kopf „FTP“ ✔ (W/kg ✋) · `athlete/profil.md` Gewicht ✔, W/kg ✔ (Gewicht) / ✋ (Quotient) · R-4.5 Größenordnung ✋ |
+| `schwellenpace` | CLAUDE.md „Lauf-Schwellenwerte“ (Wert + Z1–Z4) ✔ · `athlete/profil.md` Laufprofil (Schwellenpace, 5-km-Prognose, Easy-Run-Tempo) ✔, Laufzonen-Tabelle ✔, Herkunft (Sekunden) ✔, Tempozonen intervals.icu ✋ · R-1.4 ✔ · R-1.6 VO2max-Paces ✔ · R-2.3 + R-3.5 Easy-Band ✔ · R-6.13 `pace_pct`-Umrechnung ✔ · Skill Schritt 4 Lauf-Budget (Easy-Band) ✔ und Lauf-Workouts (100 %, Easy, Schwelle, VO2max) ✔ · `modules/retro.md` Bewertung Lauf Easy ✔, Kennzahl 4 Easy-Grenze ✋ · `modules/checks.md` Check C (nur Platzhalter) · `planung/workout_index.md` Lauf-Abschnitt (Basis, Formel, Tabelle, Easy Runs) ✔ · `generate.py` → `get_zone_data()` (Lauf-Zonen) ✋ · Easy-Tempo in `planung/periodisierung.md`/`planung/langfristplan.md` ✋ |
+| `lthr` | CLAUDE.md „Lauf-Schwellenwerte“ ✔ · `athlete/profil.md` HFmax-Zeile, Laufzonen-Überschrift + Z3-Zeile, Herkunft, HF-Zonen intervals.icu, Konsequenz ✔; Zeile HF-Schwelle, HF-Bänder der Laufzonen und der icu-HF-Zonen ✋ · R-1.1, R-1.4, R-1.6, R-1.15 ✔ · `modules/event.md` HF-Gates ✔ · `modules/retro.md` Polarisations-Bänder ✋ · `planung/checkins/ROUTINE.md` (über R-1.15) · `generate.py` → `get_zone_data()` (LTHR, Lauf-HF) ✋ |
+| `hfmax` | CLAUDE.md „Lauf-Schwellenwerte“ ✔ · `athlete/profil.md` Zonen in intervals.icu, Konsequenz ✔, Zeile HFmax ✋ · R-1.1, R-1.4 ✔ |
+| `easy_cap` | CLAUDE.md „Steuerung“ ✔ · R-1.1 ✔ · Skill Steuerung ✔ · „HF-Cap“/„HF ≤ …“/HF-Bänder in Skill Schritt 4, R-2.3, R-3.5, `modules/krank.md`, `modules/retro.md`, `athlete/profil.md` (Easy-Run-Tempo, Z1-Zeile) ✋ |
+| `offset_rolle` | CLAUDE.md Kopf „FTP“ ✔ · `athlete/profil.md` FTP-Absatz, Powermeter Indoor ✔ · R-6.8 ✔ · `modules/ftp-test.md` Setup ✔, Auswertung ✋ · Skill Schritt 4 Wattvorgabe ✋ · `modules/checks.md` Check B ✋ · `planung/periodisierung.md` Fixpunkte ✔ |
+| `lit_rolle_pct` | `planung/kw[N].md` LIT-Watt ✔ · R-6.6, `athlete/profil.md` Workout-Zielwatt LIT, Skill Schritt 4, `modules/ftp-test.md` Vorlage, `planung/workout_index.md` LIT ✋ (Prozentangabe) |
+| `kraft_modell` | kein Muster – abgelöste Begriffe ✔ · CLAUDE.md „Kraft“ · `athlete/profil.md` Krafttraining · R-2.3, R-2.4 · Skill Schritt 4 Kraft · `modules/retro.md` · `planung/workout_index.md` Kraft · `planung/periodisierung.md`, `planung/langfristplan.md` Kraftzeilen · `planung/kw[N].md` ✋ |
+| `kadenz_ziel` | kein Muster · CLAUDE.md „Kadenz“ · `athlete/profil.md` Ziele + Weitere Ziele · R-2.2 · Skill Schritt 4 Lauf-Workouts · `planung/checkins/ROUTINE.md` · `modules/retro.md` Kennzahl 4 ✋ |
+| `ftp_baseline_w` | CLAUDE.md „Fixpunkte“ ✔, „Saison“ (Bezug) ✋ · `athlete/profil.md` Ziele ✋ |
 
 ### Abgelöste Begriffe (der Check blockiert sie außerhalb von 🕓-Zeilen)
 
