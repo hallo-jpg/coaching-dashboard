@@ -55,6 +55,8 @@ Max-Test – R-1.1). HF-Obergrenzen in Rennplänen nie unter 185.
 **Warum:** Ein Wettkampf über 66 min bei RPE 8 ist die belastbarste Lauf-Messung, die es gibt.
 → H-1.4
 
+*R-1.5 entfällt – in R-1.6 aufgegangen.*
+
 ### R-1.6 Innerhalb der VO2max-Zone wählt die Intervalldauer das Ende (6.12.2026)
 **Anwenden:** Die Zone kommt aus der Schwellenpace. Innerhalb der Zone entscheidet die **Intervalldauer**:
 3min → 114–119% (5:25–5:40) · 4min → 110–115% (5:37–5:52) · 5–6min → 106–112% (5:47–6:06) · ab 8min → 105–108%.
@@ -203,10 +205,14 @@ hoch potenziert mit Dehnung × Zyklenzahl – Stefan hat recht.
   und Klimmzug-Check in Entlastungswochen sind gestrichen – nicht wieder vorschlagen. Mit max. 10 kg nur
   Beinübungen planen, die über Einbeinigkeit/Körpergewicht schwer genug werden (Soleus: Wadenheben gebeugtes Knie,
   stehend, einbeinig auf Stufe, Knie 30–40° halten – nicht sitzend mit KH auf den Knien; Stefan, 7.12.2026).
-- Lage: **Kraft O hat keine Beine** → darf an den Vortag einer Lauf-Qualität. **Kraft L hat Beine** → nicht am
-  Vortag einer Qualität, ab KW51 mit Plyometrie auf frische Beine. L und O ≥48h auseinander. Bevorzugt an eine
-  lockere Rolleneinheit hängen, nicht an einen Lauf am Nachmittag (1.11.2026). Nach langen Einheiten nie (nach 3h LIT
-  keine Kraft, Stefan 16.11.2026) – dann lieber an einen kurzen Lauftag (Mi nach Easy 30min ist für Stefan ok) oder So.
+- Lage **jeder Kraft (L und O)**: an eine lockere Radeinheit hängen, **nicht an einen Lauftag** – nach einem Lauf am
+  Nachmittag ist Stefan hungrig und müde und isst erst, die Kraft fällt dann aus (1.11.2026). Nach langen Einheiten
+  nie (nach 3h LIT keine Kraft, Stefan 16.11.2026) – dann lieber an einen kurzen Lauftag (Mi nach Easy 30min ist für
+  Stefan ok) oder So; das ist die einzige Lauftag-Ausnahme.
+- **Kraft O hat keine Beine** → darf an den Vortag einer Lauf-Qualität. **Kraft L hat Beine** → nicht am Vortag
+  einer Qualität, ab KW51 mit Plyometrie auf frische Beine. L und O ≥48h auseinander.
+- **Plyometrie und Laufvolumen nie gleichzeitig steigern:** Steigerung der Plyometrie erst, wenn die Wochen-km eine
+  Woche flach bleiben – Programm und Start KW51: `athlete/profil.md` → Krafttraining (Plyometrie).
 - Zustellung als `WeightTraining`-Einheit mit vollständiger Übungsliste als **Text** in intervals.icu – Stefan liest
   nur dort, die Liste kommt ohne Verweise auf die Stange aus. Keine COROS-Kraft-Workouts vorschlagen (28.9.2026:
   „nicht so wichtig“).
@@ -594,7 +600,7 @@ verdoppelt.
   `workout_doc` bleibt dann leer, bis Stefan das Workout **einmal in intervals.icu öffnet** – Hinweis dazu in die
   Beschreibung.
 - Deshalb: Indoor-Intervalle über `workout_steps` mit `reps` und festem Wert in der Mitte des Zielbereichs (Stefan,
-  9.12.2026); die Description-Route bleibt für Outdoor-Einheiten mit Wattkorridor und für Schritte < 1 min. (Bei der
+  9.12.2026; Zielbereich = %FTP-Bereich des Intervalltyps laut `athlete/profil.md` → Workout-Zielwattwerte, R-7.10); die Description-Route bleibt für Outdoor-Einheiten mit Wattkorridor und für Schritte < 1 min. (Bei der
   Description-Route ist die Struktur nicht per API prüfbar; `workout_steps` zeigt Balken auf Uhr/App, ICU rechnet die
   Load selbst.)
 - **`workout_steps`** rundet auf ganze Minuten (20s → weg, 30/45s → 60s) → nur für Einheiten ohne Schritte <1min.
@@ -688,7 +694,9 @@ Zielwert.
 
 ### R-7.10 Indoor fester Wert in der Mitte des Zielbereichs, outdoor Korridor (Stefan, 9.12.2026)
 **Anwenden:** Indoor (Rolle/ERG) Intervalle mit **festem Wert = Mitte des Zielbereichs** (über `workout_steps`,
-prüfbar); outdoor Korridor/Bereich (Description-Route). Umsetzung: R-6.13.
+prüfbar); outdoor Korridor/Bereich (Description-Route). **Zielbereich** = der %FTP-Bereich, den die Vorgabe für
+diesen Intervalltyp nennt (Bibliotheks-/Zonenbereich, `athlete/profil.md` → Workout-Zielwattwerte; z.B. HIT_EB 106–112 %
+→ Mitte 109 %). Umsetzung: R-6.13.
 **Warum:** Stefan: „Vorschlag folgen wir. Drinnen Fixer Wert in der Mitte, draußen Bereich dann.“
 → H-7.10
 
