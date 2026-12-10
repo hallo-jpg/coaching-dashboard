@@ -197,14 +197,16 @@ Kleinste darstellbare Einheit: **exakt 60 Sekunden.** Alles wird auf volle Minut
 3. Reps ausschreiben — kein `6x`-Block, jede Wiederholung als eigene Zeile
 4. **Stefan muss das Workout einmal in intervals.icu öffnen und OK klicken.** Der Editor parst die Zeilen erst beim Speichern; über die API bleibt `workout_doc` leer `{}`. Erst nach dem Klick erscheinen Balken und der COROS-Sync greift. ✅ Von Stefan am 28.7.2026 bestätigt.
 
-**Pflicht:** Bei jeder Einheit auf dieser Route den Hinweis `⚠️ EINMAL ÖFFNEN UND OK KLICKEN` als zweite Zeile in die Beschreibung setzen — sonst landet das Workout nicht auf der Uhr, ohne dass es auffällt.
+**Pflicht:** Jede Einheit auf dieser Route im Output auflisten („bitte einmal in intervals.icu öffnen“, Skill Schritt 6) und den Hinweis auf den OK-Klick in die Beschreibung schreiben (R-6.13) – sonst landet das Workout nicht auf der Uhr, ohne dass es auffällt. Zeile 1 bleibt der Steueranweisung vorbehalten; in der Indoor-App kommt nur Zeile 1 an (R-6.12), der Hinweis wirkt also nur in intervals.icu.
 
-**Standardbaustein Strides im Einlaufen** (vor Schwellen- und VO2max-Einheiten):
+**Standardbaustein Steigerungen im Einlaufen** (vor Schwellen- und VO2max-Einheiten) – Vorgabe führt der Skill,
+Schritt 4 Lauf-Workouts (R-6.4): 8–10min locker → **4×20s @ 118–122 % / 40s** → 2min locker, dann das erste
+Intervall. Als Description-Route ausgeschrieben, je Steigerung:
 ```
 - 20s 120% Pace
-- 60s 62% Pace
+- 40s 62% Pace
 ```
-3× wiederholt, danach 1min locker, dann das erste Intervall. Verhindert den Kaltstart ins erste Intervall.
+4× untereinander. Verhindert den Kaltstart ins erste Intervall; `validate_plans.py` blockiert < 3 Steigerungen.
 
 **Trade-off gegenüber `workout_steps`:**
 
@@ -215,11 +217,11 @@ Kleinste darstellbare Einheit: **exakt 60 Sekunden.** Alles wird auf volle Minut
 | COROS-Sync sofort | ✅ | ❌ erst nach OK-Klick |
 
 → **Einheiten ohne kurze Intervalle:** `workout_steps` (kein Klick nötig).
-→ **Einheiten mit Strides/Antritten:** Description-Route, Hinweis auf den OK-Klick oben in die Beschreibung schreiben.
+→ **Einheiten mit Strides/Antritten:** Description-Route, Hinweis auf den OK-Klick in die Beschreibung (unter Zeile 1) und in den Output.
 
 **Nicht auf 1min strecken.** Ein Stride auf 60s aufgeblasen ist kein Stride mehr, sondern ein anaerober Reiz mit echter Ermüdung — besonders schädlich am Tag vor einer Qualitätseinheit. Der Reiz kippt ab ca. 40s. Die Description-Route macht diesen Kompromiss überflüssig.
 
-**Alternative ohne Klick:** COROS-Intervalltimer einmalig anlegen (20s Arbeit / 100s Pause / 6 Wdh.). Oder nach Landmarken — 20s ≈ 80–100m.
+**Alternative ohne Klick:** COROS-Intervalltimer einmalig anlegen (20s Arbeit / 40s Pause / 4 Wdh., wie der Standardbaustein). Oder nach Landmarken — 20s ≈ 80–100m.
 
 **Nach jedem Anlegen prüfen:** `get_planned_events` aufrufen und `workout_doc.steps` gegen die Absicht abgleichen. Die Erfolgsmeldung „✅ Struktur: N Schritte" zählt die *gesendeten*, nicht die *gespeicherten* Schritte.
 
