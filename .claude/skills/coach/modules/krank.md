@@ -4,7 +4,7 @@
 „Halsweh", „Grippe", „fühle mich nicht gut"). Ersetzt den normalen Ablauf – nur `date`, `COACH_MEMORY.md`,
 `planung/kw[N].md` und `get_readiness_score` vorher.*
 
-⚠️ **Vorher prüfen (COACH_MEMORY):** Kommt der Hinweis nur aus einem HRV-Einbruch / Krank-Risiko-Flag ohne
+⚠️ **Vorher prüfen (R-1.9):** Kommt der Hinweis nur aus einem HRV-Einbruch / Krank-Risiko-Flag ohne
 Symptome → zuerst nach Alkohol am Vorabend fragen, nicht den Krank-Modus starten.
 
 ## Interview – alle drei Fragen in einer Nachricht
@@ -29,7 +29,7 @@ Verstanden – ich passe den Plan an. Drei kurze Fragen:
 | Tag | Einheit |
 |---|---|
 | +0 | Spaziergang / Mobilität ≤ 30 min |
-| +1 | **Rad** LIT 45 min, HF-Deckel im Workout-Namen (< 148 bpm = 72% HFmax) · **kein Laufen** |
+| +1 | **Rad** LIT 45 min, HF-Deckel im Workout-Namen (< 148 bpm) · **kein Laufen** |
 | +2 | Rad LIT 60 min, normale Wattvorgabe |
 | +3–4 | normales LIT-Programm · erster Easy-Lauf frühestens +3 (HF-Cap 165 wie immer) |
 | +5+ | volle Last, erste Qualität nur bei Readiness ≥ 70 |

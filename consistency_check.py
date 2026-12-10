@@ -263,7 +263,8 @@ def _ueberschrift_ids(root: Path, name: str, art: str) -> set[str] | None:
 
 
 def pruefe_verweise(dateien: dict[str, str], root: Path) -> list[Befund]:
-    """Backtick-Pfade müssen existieren; R-/H-Verweise brauchen eine Überschrift (erst nach der Migration)."""
+    """Backtick-Pfade müssen existieren (außer hinter „erzeugt“ in derselben Zeile: Generator-Ausgabe);
+    R-/H-Verweise brauchen eine Überschrift (erst nach der Migration)."""
     befunde: list[Befund] = []
     r_ids = _ueberschrift_ids(root, "COACH_MEMORY.md", "R")
     h_ids = _ueberschrift_ids(root, "COACH_MEMORY_HINTERGRUND.md", "H")
@@ -272,10 +273,13 @@ def pruefe_verweise(dateien: dict[str, str], root: Path) -> list[Befund]:
         for nr, zeile in enumerate(text.splitlines(), 1):
             if HISTORIE in zeile:
                 continue
+            erzeugt = zeile.find("erzeugt")
             for m in _BACKTICK.finditer(zeile):
                 tok = m.group(1)
                 if not _pfad_kandidat(tok):
                     continue
+                if 0 <= erzeugt < m.start():
+                    continue   # Ausgabe eines Generators („… erzeugt `docs/x.html`“), muss nicht im Repo liegen
                 kandidaten = [root / (b + tok) for b in VERWEIS_BASEN]
                 if tok.endswith(".zwo"):
                     kandidaten.append(root / "Workout-Library" / Path(tok).name)

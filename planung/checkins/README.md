@@ -3,6 +3,8 @@
 Ein Eintrag pro Tag von der Routine „Morgen-Check-in“ (`checkin.py`, stündlich 8:10–13:10 Berlin,
 sobald die COROS-Nacht da ist und die gestrige Einheit in intervals.icu ist).
 
+**Ablauf der Routine:** `planung/checkins/ROUTINE.md` (führende Fassung). Diese Datei beschreibt nur das Log-Format.
+
 - **Datei = KW des bewerteten Tages** (gestern): der Montags-Check-in über den Sonntag steht noch in der
   Vorwochen-Datei, damit die Wochen-Retro ihn sieht.
 - **Marker** `<!-- checkin JJJJ-MM-TT -->` vor jedem Eintrag = Datum des Check-ins. Daran erkennt die
@@ -23,5 +25,5 @@ sobald die COROS-Nacht da ist und die gestrige Einheit in intervals.icu ist).
 **Heute:** SwSp 3×15 🎯 Kern
 **Fragen:** 1. … 2. … 3. …
 **Stefan:** RPE 6, Beine normal, Mi stressig
-**Coach:** Passt. Vorschlag: Kraft B Mi → Do (Ruhetag tauschen) → ✅ umgesetzt 3.11.
+**Coach:** Passt. Vorschlag: Kraft L Mi → Do (Ruhetag tauschen) → ✅ umgesetzt 3.11.
 ```

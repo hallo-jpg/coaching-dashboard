@@ -36,9 +36,13 @@ Im Output unter 🎯 Standort steht immer die Zeile **`Module: …`** mit den ta
 ## Schritt 0: Datum & Memory (immer, als Erstes)
 
 1. `date "+%A, %d. %B %Y – KW%V"` – Wochentag und KW **nur** daraus ableiten.
-2. **`COACH_MEMORY.md` vollständig lesen und befolgen.** Es hat Vorrang vor allgemeinen Regeln in diesem
-   Skill. Neue Korrekturen oder Erkenntnisse aus der Session dort eintragen – den bestehenden Eintrag
-   **ersetzen**, keinen zweiten danebenstellen (Pflegeregel oben in der Datei).
+2. **`COACH_MEMORY.md` vollständig lesen und befolgen** (Regelkatalog, IDs `R-x.y`). Es hat Vorrang vor
+   allgemeinen Regeln in diesem Skill. Ist die Anwendung einer Regel nicht eindeutig – und bei jeder Korrektur durch
+   Stefan –, den Hintergrund mit derselben Nummer lesen (`COACH_MEMORY_HINTERGRUND.md`, R-1.3 → H-1.3). Neue
+   Korrekturen oder Erkenntnisse aus der Session dort eintragen – den bestehenden Eintrag **ersetzen**, keinen zweiten
+   danebenstellen (Pflegeregel oben in der Datei).
+3. Kennzahlen (FTP, Gewicht, Schwellenpace, LTHR, HFmax, Easy-Cap, Offset, LIT-%, Kraft-Modell, Kadenz-Ziel,
+   Baseline) nur aus `athlete/profil.md` → „Kennzahlen“ nehmen; Werte in diesem Skill sind Zitate daraus.
 
 ---
 
@@ -63,7 +67,7 @@ Im Output unter 🎯 Standort steht immer die Zeile **`Module: …`** mit den ta
 ## Schritt 2: Daten abrufen (Wochenplanung)
 
 1. `get_readiness_score` – Score, Komponenten, Muster, Warnsignal
-2. `get_current_fitness` – CTL/ATL/TSB **und Gewicht** (Gewichts-Regel: COACH_MEMORY Abschnitt 4)
+2. `get_current_fitness` – CTL/ATL/TSB **und Gewicht** (Gewichts-Regel: R-4.5)
 3. `get_recent_activities(days: 35)` – Grundlage für Retro und Laufbudget. Lauf-`kadenz` kommt bereits in spm.
 4. `get_weekly_review(week_start: Montag der Vorwoche)` – Zonenzeiten, HRV-Verlauf
 5. `get_power_curve` / `get_pace_curve` – nur für Check B/C
@@ -78,12 +82,12 @@ Im Output unter 🎯 Standort steht immer die Zeile **`Module: …`** mit den ta
 | 40–59 | 🟡 | Qualität −20% oder verschieben, Volumen optional kürzen |
 | < 40 | 🔴 | nur LIT oder Ruhetag |
 
-- **Warnsignal / Krank-Risiko** ohne Symptome → erst nach Alkohol fragen (COACH_MEMORY), dann HRV-Gate.
+- **Warnsignal / Krank-Risiko** ohne Symptome → erst nach Alkohol fragen, dann HRV-Gate (R-1.9).
 - **HRV-Frühwarner:** 7d-Schnitt > 10% unter 30d-Basis **und** heute ≤ vor 3 Tagen → „kein HIT heute,
   bei ersten Symptomen Pause".
 - **`verletzung_flag`:** 🚨 Verletzt → kein Training empfehlen · ⚠️ Schlecht → kein HIT, nur LIT/Ruhe ·
   Niggle → Hinweis, erste Sätze beobachten.
-- Tiefer TSB bei grüner Readiness ist produktive Ermüdung – kein Grund zu kürzen. Trend über 3+ Tage zählt.
+- Tiefer TSB bei grüner Readiness ist produktive Ermüdung – kein Grund zu kürzen. Trend über 3+ Tage zählt (R-1.8).
 
 ---
 
@@ -98,14 +102,14 @@ Im Output unter 🎯 Standort steht immer die Zeile **`Module: …`** mit den ta
 7. `athlete/fortschritt.md` – bei Tests, PRs, Realitätscheck
 8. `coaching_science.md` – nur die Sektionen laut Matrix:
 
-| Phase (periodisierung.md) | Sektionen |
+| Phase (Name aus `periodisierung.md` → Phasenübersicht – die KW stehen nur dort) | Sektionen |
 |---|---|
-| Rampe KW41–43 · Entlastungswochen | 1 · 3 · 9 · **10** · **11** · 19 |
-| Block 1 Schwelle KW45–47 | 1 · 2 · 5 · 9 · **10** · **11** · 19 |
-| Block 2 VO2max KW49–51 | 1 · 2 · 4 · 9 · **10** · **11** · 19 |
-| Übergang KW52–53 · Standort KW01 | 9 · **10** · **11** · 12 |
-| Block 3 Volumen KW02–04 | 1 · 5 · 9 · **10** · **11** · 19 |
-| Block 4 Spezifik KW06–08 · Abschluss KW09 | 1 · 4 · 7 · 9 · **10** · **11** · 18 · 19 |
+| Rampe · Entlastungswochen (auch Entlastung + Tests) | 1 · 3 · 9 · **10** · **11** · 19 |
+| Block 1 · Schwelle | 1 · 2 · 5 · 9 · **10** · **11** · 19 |
+| Block 2 · VO2max (inkl. 4. Belastungswoche) | 1 · 2 · 4 · 9 · **10** · **11** · 19 |
+| Urlaub · Wiedereinstieg | 9 · **10** · **11** · 12 |
+| Block 3 · Volumen-Peak | 1 · 5 · 9 · **10** · **11** · 19 |
+| Block 4 · Spezifik · Abschluss | 1 · 4 · 7 · 9 · **10** · **11** · 18 · 19 |
 | zusätzlich: Polarisations-Warnung | + 2 |
 | zusätzlich: Readiness < 40 / Warnsignal | + 15 · 19 |
 | Mid-Week / Ad-hoc | keine |
@@ -126,25 +130,27 @@ Bei Wochenplanung danach: **Retro** (`modules/retro.md`) → **Checks** (`module
   die Entlastungswoche wird nie „genutzt", weil es gerade gut läuft.
 - Rampe: +10–15%/Woche Gesamtvolumen. Ausgefallenes wird **nicht** kompensiert (max. +10% TSS).
 - Lauf-Budget (hart, `periodisierung.md` → Laufaufbau): Wochen-km **max. +10%** gegenüber dem höheren Wert aus
-  Vorwoche und Ø der 4 Wochen davor (Basis < 15 km: +3 km absolut) – dieselbe Grenze zeigt das Dashboard · längster Lauf **max. +10%** ggü. den 30 Tagen davor · Qualität max. 1×/Woche bis KW47 ·
-  Easy 7:15–7:45/km @ HF 155–165 · kein langsames Trotten.
-- Beschwerdefrei ist der Standard (COACH_MEMORY Abschnitt 2): keine Schmerz-/Abbruchregeln in Pläne. Meldet Stefan
+  Vorwoche und Ø der 4 Wochen davor (Basis < 15 km: +3 km absolut) – dieselbe Grenze zeigt das Dashboard · längster Lauf **max. +10%** ggü. den 30 Tagen davor ·
+  Easy ~7:05–7:42 (84–91 %) @ HF 155–165, die HF entscheidet (R-3.5) · kein langsames Trotten (R-2.3) · bindet die
+  km-Grenze: Longrun vor viertem Lauf (R-3.4).
+- Beschwerdefrei ist der Standard (R-2.1): keine Schmerz-/Abbruchregeln in Pläne. Meldet Stefan
   Beschwerden, dann reagieren (Laufvolumen auf den Stand von vor 2 Wochen, Rad kompensiert).
 
-### 🎯 Kern-Einheiten (jede Woche genau 3)
+### 🎯 Kern-Einheiten (jede Woche genau 3 – Regel R-3.2)
 1. **Rad-Qualität** (Standard Di)
-2. **Lauf-Qualität** (Standard Fr) – bis KW44 der Easy-Lauf mit Kadenz-Fokus
+2. **Lauf-Qualität** (Standard Fr)
 3. **Eine lange Einheit am Wochenende** (Sa oder So, Rad oder Lauf)
 
 **In jedem Wochenplan** (auch Stubs, sobald sie ausgeplant werden) in der Notiz-Spalte mit **`🎯 Kern`** markieren – das Dashboard zeigt daraus ein „Kern“-Label im Wochenplan. Kern fällt aus → verschieben (Interferenzregeln beachten),
 flexible Einheit fällt aus → ersatzlos. In Entlastungswochen gibt es keine Qualität – dort markiert der
-Plan 2–3 lockere Einheiten als Kern (z.B. Kadenz-Easy-Lauf, lange lockere Einheit am WE). Reisewochen: Kern so
+Plan 2–3 lockere Einheiten als Kern (z.B. Easy-Lauf, lange lockere Einheit am WE). Reisewochen: Kern so
 setzen, wie es die Reise zulässt, und das im Plan sagen.
 
-### Wochenstruktur (Winter 26/27)
+### Wochenstruktur (Winter 26/27 – Zeitrahmen R-3.1)
 - Standardwoche: `periodisierung.md` → „Standardwoche". Werktags max. 90min (Ausnahme 2h), WE lang.
-- **Ruhetag unter der Woche**, 5–6 Trainingstage. Nov–Feb ist faktisch Rolle.
+- **Ruhetag unter der Woche**, 5–6 Trainingstage. Nov–Feb ist Rolle, auch die langen WE-Einheiten (R-6.7).
 - Detailplanung **1–2 Wochen** im Voraus, danach nur Stubs (Schritt 6).
+- Keine Rad- oder Lauf-Qualität in den Morgen-Slot (R-1.13). Tests nur Sa/So (R-3.7).
 
 ### Rad-Workouts
 1. `planung/workout_index.md`: Typ wählen (LIT/SwSp/KA/MIT/HIT_EB/…) und nach Progression (Dauer, Anzahl
@@ -154,33 +160,50 @@ setzen, wie es die Reise zulässt, und das im Plan sagen.
    im Repo (`$(pwd)/Workout-Library/…`; lokal liegt das Repo unter `/Users/stefan/Documents/Claude Code/Coaching/`).
    Dateinamen exakt übernehmen.
 3. Keine passende Datei oder bewusst modifiziert → per `workout_steps` bzw. Description-Route bauen,
-   Name endet auf **„· Coach"** (keine Emojis im Namen – Tacx-App), Begründung im Output, Eintrag in
-   `workout_index.md` (dort darf `🤖` stehen). **Vorher die nächstliegende `.zwo` öffnen und deren Warmup
-   übernehmen** (Primer 3min 60/75/90% + 5min locker) – `validate_plans.py` blockiert Qualität ohne Primer
-   (COACH_MEMORY 9.12.2026, `workout_check.py`).
-4. **Wattvorgabe:** bis zum Baseline-Test alte Zonen FTP 305; danach neue FTP, indoor × Offset-Faktor.
-   **Absolute Watt in Zeile 1** der Description. Korridor ist Standard (Description-Route) –
-   Details, Fallen und offener ERG-Punkt: COACH_MEMORY Abschnitt 6.
-5. **KA:** 91% FTP @ 55 rpm auf den Intervallen, 55% / 65 rpm Pause, Warmup-Staircase 60/70/80/90%,
-   wenig KH + Koffein vorher. Geht in ERG.
+   Name endet auf **„· Coach"** (keine Emojis im Namen – R-6.12), Begründung im Output, Eintrag in
+   `workout_index.md` (dort darf `🤖` stehen). **Vorher die nächstliegende `.zwo` öffnen und deren Struktur
+   samt Warmup übernehmen** (Stefans Regel: R-6.4) – `validate_plans.py` blockiert Qualität ohne Primer
+   (`workout_check.py`).
+   **Warmup-Standard vor Qualität** (aus der Bibliothek abgelesen):
+   - Rad HIT/VO2max: Rampe → Primer **3min 60% · 3min 75% · 3min 90%** → **5min locker** → Intervalle
+     (`HIT_EB_4x4`, `_4x6`) · Variante `HIT_EB_5x3`: 2×30s 90% + 2×60s 95% + 10min locker.
+   - Lauf VO2max/Tempo: siehe Lauf-Workouts (Steigerungen).
+   - LIT/Longrun: kein Primer nötig – LIT-Radeinheiten ganz ohne Warm-up-/Cooldown-Rampe (R-6.7).
+   - Die Begründung des Warmups gehört auch in die Workout-Beschreibung. Bibliotheks-Ausnahmen ohne Treppe/Primer:
+     R-6.15. Bewusste Abweichung: `Warmup-Abweichung: <Grund>` in die Description.
+4. **Wattvorgabe:** Alle Workouts laufen auf **%FTP** – `.zwo`-Dateien skalieren automatisch mit der FTP aus
+   `athlete/profil.md` → Kennzahlen. Offset Rolle ÷ XCadey 1,00 → Indoor-Watt = XCadey-Watt, keine Umrechnung
+   (R-6.8). **Absolute Watt in Zeile 1** der Description (R-6.12). **Indoor: fester Wert = Mitte des Zielbereichs
+   (`workout_steps`), outdoor: Korridor (Description-Route)** – R-6.13, Stefans Entscheidung R-7.10. LIT auf der Rolle
+   mit 60 % FTP (R-6.6). Weitere Fallen beim Anlegen: R-6.13.
+5. **KA:** 91% FTP @ 55 rpm auf den Intervallen, 55% / 65 rpm Pause, Warmup-Staircase 60/70/80/90%
+   (`KA_1x10_SwSp_3x12` hat keine Treppe → vor Einsatz ergänzen, R-6.15), wenig KH + Koffein vorher. Geht in ERG (R-6.2).
 
 ### Lauf-Workouts
-- `create_planned_workout(type: "Run")` mit `workout_steps` + `pace_pct_low/high` (100% = 6:28/km).
-  **Easy:** 75–87% (7:25–8:40) · HF-Cap 165 · Kadenz-Ziel in Name **und** Zeile 1 („Kadenz 165 nach Gefühl").
-  **Schwelle:** 97–105% (6:10–6:40) · **VO2max:** 105–119% (5:25–6:10).
+- Kein `.zwo`: `create_planned_workout(type: "Run")` mit `workout_steps` + `pace_pct_low/high` (100% = 6:28/km,
+  Schwellenpace aus `athlete/profil.md` → Kennzahlen); synchronisiert über intervals.icu auf die COROS Pace 3.
+  **Easy:** Planungsband 84–91 % (~7:05–7:42), HF-Cap 165 entscheidet (R-3.5; Zone Z1 Easy = 75–87 %) ·
+  Kadenz-Ziel in Name **und** Zeile 1 („Kadenz 165–170 nach Gefühl“, R-2.2).
+  **Schwelle:** 97–105% (6:10–6:40) · **VO2max:** 105–119% (5:25–6:10) – innerhalb der Zone wählt die
+  Intervalldauer das Ende (R-1.6).
 - **Qualität (VO2max/Schwelle/Tempo): Warmup 8–10min locker → 4×20s @118–122% / 40s → 2min locker** –
-  `validate_plans.py` blockiert < 3 Steigerungen vor dem ersten Intervall (COACH_MEMORY 9.12.2026).
+  `validate_plans.py` blockiert < 3 Steigerungen vor dem ersten Intervall (R-6.4).
 - **Strides / Schritte < 1 min** → Description-Route (`- 20s 120% Pace`), Hinweis „einmal öffnen".
 - **Distanz-Intervalle** über `distance_m` (Server schreibt `0.4km`). `m` = Minuten! Freitext nie mit `- `.
-  Bei Distanz-Workouts kein `duration_secs`. Gegenprobe mit `get_planned_events`.
-- Kein Lauf-ABC (Stefan, 28.9.2026). Kein Fueling bei Läufen (außer Wettkampf).
+  Bei Distanz-Workouts kein `duration_secs`. Gegenprobe mit `get_planned_events` (R-6.13).
+- **Lauf-ABC ist erwünscht** (Stefan, 9.12.2026, → R-7.2) – einbauen. Kein Fueling bei Läufen (außer Wettkampf).
 
 ### Kraft
-- **2× pro Woche Kraft A + B** (Oberkörper-Aufbau, Stefans eigenes Ziel), je ~30–35min, ≥ 48h Abstand, als eigene
+- **Hybrid: 1× Kraft L (Lauf-Athletik, ~25–30min) + 1× Kraft O (Oberkörper, ~30–35min)** pro Woche (Kennzahl
+  `kraft_modell`, Regeln R-2.4 – Oberkörper ist Stefans eigenes Ziel), L und O ≥ 48h Abstand, als eigene
   `WeightTraining`-Einheit mit der Übungsliste aus `athlete/profil.md` → Krafttraining (Reise: Band-Variante).
-  Im Wochenplan an die Workout-Zeile anhängen (`+ 💪 Kraft A`) oder als eigene Zeile `💪 Kraft B`.
-- Flexibel, kein Kern. Ruhetag bleibt frei. Vortag FTP-Test/Qualität: Beinübungen weglassen.
-- **rTSS-Schätzung:** Easy 30min ~25 · 45min ~35 · 60min ~45 · Schwelle 2×8min ~50 · VO2max 3×5min ~55.
+  Im Wochenplan an die Workout-Zeile anhängen (`+ 💪 Kraft O`) oder als eigene Zeile `💪 Kraft L`.
+- Flexibel, kein Kern. Ruhetag bleibt frei. **Kraft O hat keine Beine** → darf an den Vortag einer Lauf-Qualität.
+  **Kraft L hat Beine** → nicht am Vortag einer Qualität oder eines FTP-Tests, ab KW51 mit Plyometrie auf frische
+  Beine. Bevorzugt an eine lockere Rolleneinheit, nie nach langen Einheiten (R-2.4).
+- **TSS-Schätzung (ICU-Skala, R-3.3):** Lauf 35min ~38 · 40min ~43 · 40min + Steigerungen ~45 · 45min ~49 ·
+  50min ~54 · Rad SwSp 3×10/90min 81 · LIT 2h15 81 (~0,6 TSS/min). Qualitätsläufe ohne ICU-Richtwert: alte
+  rTSS-Schätzung (Schwelle 2×8min ~50 · VO2max 3×5min ~55) + ~20 % – maßgeblich ist der ICU-Wert (Schritt 6).
 
 ### Concurrent-Check (nach dem Planen, still korrigieren)
 - ❌ Rad-Qualität + Lauf-Qualität am selben Tag → Lauf auf einen Tag mit ≥ 24h Abstand verschieben.
@@ -190,7 +213,7 @@ setzen, wie es die Reise zulässt, und das im Plan sagen.
 - Nur bei Befund einen Block „🔄 Plan optimiert" im Output (was, warum, wohin verschoben).
 
 ### Steuerung Watt / Pace / Puls
-Rad nach **Watt**, Lauf nach **Pace + HF-Cap**, Kadenz als Technikziel. Puls hat Vorrang bei: Rückkehr nach
+Rad nach **Watt**, Lauf nach **Pace + HF-Cap** (Easy-Cap 165, nie unter 160 – R-1.1), Kadenz als Technikziel. Puls hat Vorrang bei: Rückkehr nach
 Krankheit (+1: < 148 bpm), Hitze > 30 °C, Höhe > 2000 m – dann das Limit in den **Workout-Namen**.
 
 ---
@@ -213,7 +236,7 @@ Salz als Gesamtmenge, bei Qualität Mahlzeiten-Timing und ggf. Koffein. Läufe: 
 `fueling_note` in `create_planned_workout` (Note-Name mit ⛽ ist ok – es ist kein Workout).
 **Mischung immer aus der Gesamtmenge ableiten** (g/h × Dauer → auf Flaschen + Gel verteilen), nie eine
 Flasche aus `coaching_science.md` 10.4 ungeprüft übernehmen – Summe in die Note schreiben (`(= 80g)`).
-`validate_plans.py` blockiert, wenn Flaschen/Gels nicht zur Gesamtmenge passen (COACH_MEMORY 6, 1.12.2026).
+`validate_plans.py` blockiert, wenn Flaschen/Gels nicht zur Gesamtmenge passen (Format und Begründungs-Syntax: R-6.3).
 
 ### 💡 Warum diese Woche so
 3–5 Sätze zum Ziel der Woche im Block · pro Kern-Einheit: Effekt + warum jetzt.
@@ -234,7 +257,7 @@ Nächste Woche in 1–2 Sätzen konkret, danach je KW eine Zeile Blockstruktur (
    mit der eigenen Schätzung vergleichen und den ICU-Wert in die Spalte `TSS ca.` von `kw[N].md`
    übernehmen, das Total neu summieren. Das Dashboard nimmt ohnehin den ICU-Wert als Soll –
    die Datei soll dasselbe zeigen. Weicht ein Workout **> 15 %** ab, im Output kurz nennen
-   (Schätzung → ICU, warum) und die Schätzregel (rTSS-Tabelle oben) nachschärfen, wenn es systematisch ist.
+   (Schätzung → ICU, warum) und die Schätzregel (TSS-Schätzung oben) nachschärfen, wenn es systematisch ist.
 2. **`planung/kw[N].md`** – Pflichtformat (sonst bricht der Dashboard-Parser lautlos):
 
 ```markdown
@@ -261,11 +284,13 @@ Nächste Woche in 1–2 Sätzen konkret, danach je KW eine Zeile Blockstruktur (
    Total = Ziel-TSS aus `periodisierung.md`. Bestehende Dateien nicht überschreiben.
 4. **`COACHING_AKTE.md`** – neuer Eintrag **oben** (neueste zuerst): Datum, was geplant/geändert wurde, warum.
 5. `athlete/profil.md` / `fortschritt.md` / `generate.py` (`get_zone_data()`) nur bei FTP-, Schwellen- oder
-   Gewichts-Update · `periodisierung.md` **nur mit Stefans Zustimmung** · `CLAUDE.md`: Zeilen „Aktuelle KW",
+   Gewichts-Update – Kennzahlen nur im Block `athlete/profil.md` → „Kennzahlen“ ändern, die übrigen Stellen laut
+   Zuständigkeitskarte in `CLAUDE.md` mitziehen, `python3 consistency_check.py` zeigt Übersehenes ·
+   `periodisierung.md` **nur mit Stefans Zustimmung** · `CLAUDE.md`: Zeilen „Aktuelle KW",
    „Aktuelle Phase", „Nächste Phase" nachziehen.
 6. Dashboard **nicht** anfassen – baut automatisch aus `main`.
 7. `python3 validate_plans.py` → muss grün sein.
-8. **Commit + push auf `main`** (ohne Erinnerung):
+8. **Commit + push auf `main`** (ohne Erinnerung, R-5.5):
 ```bash
 git add [Dateien] && git commit -m "plan: KW[N] [Kurzbeschreibung]" && git pull --rebase && git push origin HEAD:main
 ```
@@ -279,5 +304,5 @@ git add [Dateien] && git commit -m "plan: KW[N] [Kurzbeschreibung]" && git pull 
 - Grundlagenarbeit ist nie verschwendet; fällt etwas weg, zuerst der lange Ausdauerblock, dann Easy, zuletzt Qualität
   (Kern-Einheiten werden verschoben, nicht gestrichen).
 - Stefan ist kein Profi – bestmöglich, nicht um jeden Preis. Immer erklären **warum**, nicht nur was.
-- Bei Ausstattung, Gewohnheiten, Praxis: **fragen statt annehmen** (COACH_MEMORY Abschnitt 5).
-- Neues Event genannt → sofort in `athlete/profil.md` → Event-Kalender (autoritativ) **und** in `generate.py` → `RACE_EVENTS` (Countdown-Kachel im Dashboard).
+- Bei Ausstattung, Gewohnheiten, Praxis: **fragen statt annehmen** (R-5.1).
+- Neues Event genannt → sofort in `athlete/profil.md` → Event-Kalender (autoritativ) **und** in `generate.py` → `RACE_EVENTS` (Countdown-Kachel im Dashboard, R-7.1).

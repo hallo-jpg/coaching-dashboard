@@ -1,6 +1,6 @@
 # Athletenprofil – Stefan
 
-*Stand: 1. Oktober 2026*
+*Stand: 10. Dezember 2026*
 
 ## Kennzahlen (einzige Quelle – alle anderen Dateien zitieren nur)
 
@@ -32,14 +32,14 @@
 | **Nächster Fixpunkt** | 🔬 FTP-Test #2 + 5km-Zeitfahren **KW05/27** – bestätigt dort die am 29.11. gesetzten 310W (10min ≥ 344W) – **am Wochenende** (Stefan, 1.10.2026: keine Tests mehr an Arbeitstagen) |
 | **Beschwerden** | Stefan meldet sich selbst, wie bei jeder Verletzung · keine Abbruchregeln in die Pläne schreiben |
 
-**FTP 310W seit 29.11.2026** (Test KW48: 10min 331W gemessen = unterpaced → FTP 298W; aus drei Rechenwegen abgeleiteter Erwartungsbereich 337–345W ⇒ 303–310W, gesetzt wurde das **obere Ende 310W** – Entscheidung Stefan, 29.11.: nicht nachtesten, Wert jetzt setzen (auch für die Motivation) und im Test KW05/27 bestätigen. Rechenwege in `fortschritt.md`) → **Rad-Zonen trainingsleitend.** Offset Rolle ÷ XCadey = **1,00** (29.11. über sechs Dauern bestätigt, ±0,6 %) → Indoor-Zielwatt = XCadey-Zielwatt, keine Umrechnung. Die 305W vom 4iiii (4.4.2026) sind historisch.
+**FTP 310W seit 29.11.2026** – Modellwert aus dem unterpaceten Test KW48, gesetzt wurde das **obere Ende** des Erwartungsbereichs (Entscheidung Stefan, 29.11.: nicht nachtesten, Wert jetzt setzen – auch für die Motivation – und im Test KW05/27 bestätigen; Rohwert, Rechenwege und Verlauf in `fortschritt.md`, Vorgehen R-6.10) → **Rad-Zonen trainingsleitend.** Offset Rolle ÷ XCadey = **1,00** (29.11. über sechs Dauern bestätigt, ±0,6 %) → Indoor-Zielwatt = XCadey-Zielwatt, keine Umrechnung.
 
 ## Basisdaten
 
 | Parameter | Wert | Anmerkung |
 |---|---|---|
-| **FTP** | **310W** | gesetzt 29.11.2026 (Test KW48) · 10min **331W gemessen**, aber unterpaced (letzte 2min 390W) → nicht 0,90 × 331 = 298W, sondern oberes Ende des Erwartungsbereichs 303–310W (Stefans Wahl) · **im Test KW05/27 zu bestätigen: 10min ≥ 344W** · 3min-Referenz 441W (1.10.) |
-| **Gewicht** | **93,6 kg** | Ø der Messungen der letzten 30 Tage aus intervals.icu (letzte: 94,0 am 20.09.2026) · wird vom Coach automatisch gepflegt · vorher 91 kg (1. Juni 2026) · **Stefans Einordnung 21.9.2026: in Ordnung, ggf. Richtung 90 kg, darunter nicht** — kein Coach-Ziel, kein Ernährungsprogramm |
+| **FTP** | **310W** | gesetzt 29.11.2026 als Modellwert (Test KW48 unterpaced – Herleitung in `fortschritt.md`) · **im Test KW05/27 zu bestätigen: 10min ≥ 344W** · 3min-Referenz 441W (1.10.) |
+| **Gewicht** | **93,6 kg** | Ø der Messungen der letzten 30 Tage aus intervals.icu (Stand 20.09.2026) · wird vom Coach automatisch gepflegt (R-4.5, Verlauf in `fortschritt.md`) · **Stefans Einordnung 21.9.2026: in Ordnung, ggf. Richtung 90 kg, darunter nicht** — kein Coach-Ziel, kein Ernährungsprogramm |
 | **Größe** | 190 cm | |
 | **W/kg** | 3,31 | bei 310W / 93,6kg |
 | **VO2max** | 59 ml/min/kg | Sentiero metabolisches Profil |
@@ -48,7 +48,7 @@
 | **Trainingstage/Woche** | **5–6** | Vollzeit berufstätig · Ruhetag immer unter der Woche · Wochenende trägt die langen Einheiten |
 | **Einheitsdauer Wochentags** | **max. 90min** (Ausnahme bis 2h) | vor **oder** nach der Arbeit möglich – Slot wird je Woche festgelegt (Stefan, 21.9.2026) |
 | **Einheitsdauer Wochenende** | 2,5–4h | |
-| **Indoor/Outdoor** | wetterabhängig | Indoor: Canyon Aeroad auf Tacx Flux S |
+| **Indoor/Outdoor** | **Nov–Feb Rolle** (alle Radeinheiten, auch die langen – R-6.7), sonst wetterabhängig | Indoor: Canyon Aeroad auf Tacx Flux S |
 | **Powermeter Outdoor** | XCadey Spindle (Cybrei-Kurbel, S-Works Tarmac SL8) | ab Sept. 2026 – Referenz für Outdoor-Zonen nach neuem FTP-Test |
 | **Powermeter Indoor** | Tacx Flux S (Rolle) | Aeroad ohne Powermeter → Rollenleistung ist die Indoor-Quelle · **Offset zum XCadey = 1,00** (29.11.2026 über 1/2/3/5/10/20min bestätigt, ±0,6 % · unter 150W liest die Rolle ~5 % höher, ab 180W ≤1,5 %) → Frage geschlossen, keine Parallelaufzeichnung mehr nötig |
 
@@ -62,11 +62,11 @@ Rennergebnisse sind Indikatoren, kein Endziel. Details → `planung/langfristpla
 
 | Ziel | Start (21.9.2026) | Ziel März 2027 |
 |---|---|---|
-| **FTP** | Baseline wird KW40 neu gemessen (XCadey) | **+8–12%** über Baseline |
+| **FTP** | Baseline KW40: **300W** (XCadey, 1.10.2026) | **+8–12%** über Baseline |
 | **10 km** | 1:05:08 · 6:31/km | **sub-60:00 · 5:59/km** |
-| **5 km** | – (Trainingslauf 30:46) | **<28:30** (Januar) |
+| **5 km** | – (Trainingslauf 30:46) | **<28:30** (5-km-Zeitfahren KW05/27) |
 | **Laufvolumen** | ~6,5 km/Woche | **28–32 km/Woche** |
-| **Laufkadenz** | 140 gewohnt / 154 im Wettkampf | **165–170 stabil im Training** |
+| **Laufkadenz** | 140 gewohnt / 154 im Wettkampf | **165–170** im Training wie im Wettkampf/Test · im Training erreicht (~170, Stefan 9.12.2026, R-2.2) |
 | **CTL** | 23,3 | **60–68** |
 | **Wochenvolumen** | ~3,2h | **9–10h** |
 | **Prozess** | 4 Wochen Ausfall 2026 durch Infekte | **≤1 ungeplant verlorene Woche/Quartal** |
@@ -92,7 +92,7 @@ Ab KW10 wird der Frühjahrsplan **rückwärts von der Étape** gerechnet (Rahmen
 ### Weitere Ziele
 - 🏔️ **Étape du Tour 11.7.2027:** 154 km / ~4.850 Hm gesund und mit gleichmäßigem Pacing durchfahren, Bisanne als letzter Anstieg noch kontrolliert – Zielzeit wird im Frühjahr aus FTP/Gewicht abgeleitet
 - ~~**Karlsfelder Seelauf 20.9.2026:** 10km – maximale Pace~~ ✅ **1:05:08 (6:31/km)**, Ø HF 183 · alter Bestwert 1:11:28
-- Laufkadenz-Projekt 140 → 165–170: wichtigstes Laufthema der nächsten 6–8 Wochen (Ökonomie **und** orthopädisches Budget)
+- Laufkadenz 140 → ~170: **erreicht** (läuft automatisch, Stefan 9.12.2026) – im Blick behalten: Abfall bei langen und schnellen Läufen
 - Kein Profi-Fokus: bestmöglich performen, nicht um jeden Preis
 
 ## Laufprofil (COROS)
@@ -100,13 +100,13 @@ Ab KW10 wird der Frühjahrsplan **rückwärts von der Étape** gerechnet (Rahmen
 | Parameter | Wert | Anmerkung |
 |---|---|---|
 | VO2max (COROS) | 44 (unzuverlässig – Sentiero: 59) | Erwarteter Lauf-VO2max ~52–54 initial |
-| Schwellenpace | **6:28 /km** | Basis für rTSS-Berechnung (IF = 1.0) · **aktualisiert 20.09.2026** aus dem 10km-Wettkampf (6:31/km @ Ø HF 183 über 66min) · vorher 6:03/km = Schätzwert vom Projektstart, nie belegt |
-| HF-Schwelle | **185 bpm** | LTHR · **aktualisiert 20.09.2026**, Quelle: TrainingPeaks-Auto-Erkennung nach dem Seelauf · deckt sich mit Wettkampf-Ø 183 über 66min (41% der Zeit über 184) · vorher 179 aus Trainingsläufen |
-| **HFmax** | **205 bpm** | gemessen |
-| 5km Prognose | ~31:15 (6:15/km) | Neu aus Schwellenpace 6:28/km · alter Wert 29:11 stammte aus der zu schnellen Schwelle 6:03 |
+| Schwellenpace | **6:28 /km** | Basis für rTSS-Berechnung (IF = 1.0) · **aktualisiert 20.09.2026** aus dem 10km-Wettkampf (6:31/km @ Ø HF 183 über 66min) · bleibt bis zum 5-km-Test KW05/27 (R-1.6) · Verlauf in `fortschritt.md` |
+| HF-Schwelle | **185 bpm** | LTHR · **aktualisiert 20.09.2026**, Quelle: TrainingPeaks-Auto-Erkennung nach dem Seelauf · deckt sich mit Wettkampf-Ø 183 über 66min (41% der Zeit über 184) · Verlauf in `fortschritt.md` |
+| **HFmax** | **205 bpm** | beim Laufen beobachtet (kein Max-Test, Stefan 9.12.2026) · auf dem Rad schon höher gesehen · Laufzonen hängen an LTHR 185, nicht an der HFmax |
+| 5km Prognose | ~31:15 (6:15/km) | aus Schwellenpace 6:28/km |
 | 10km **Ist** | **1:05:08** (6:31/km) | 🏁 Karlsfelder Seelauf 20.09.2026 – erster echter Wettkampf, ersetzt jede Prognose |
 | Laufeinheiten/Woche | **2–4** (Ziel: 25–40% des Gesamtvolumens, Winter 26/27) | |
-| Easy-Run-Tempo | **7:25–8:10/km** | Konsequent unter aerober Schwelle · **bindend ist die HF (≤165 bpm)**, nicht die Pace |
+| Easy-Run-Tempo | Planungsband **84–91 % (~7:05–7:42)** | Konsequent unter aerober Schwelle · **bindend ist die HF (≤165 bpm)**, nicht die Pace · schnellere Pace unter dem Cap ist kein Fehler (R-3.5) |
 | Qualitätslauf | 1×/Woche (Schwelle oder VO2max) | |
 | Fokus | Aufbau Running Economy + VO2max | |
 
@@ -114,18 +114,27 @@ Ab KW10 wird der Frühjahrsplan **rückwärts von der Étape** gerechnet (Rahmen
 
 | Zone | Pace | HF | Beschreibung |
 |---|---|---|---|
-| Z1 Easy | 7:25–8:40/km | **150–165 bpm** | Volle Unterhaltung · HF-Cap 165 ist bindend |
-| Z2 Aerob | 6:55–7:25/km | 165–176 bpm | Leicht sprechen |
-| Z3 Schwelle | 6:10–6:40/km | 176–189 bpm | Kurze Sätze · LTHR 185 liegt hier |
-| Z4 VO2max | 5:25–6:10/km | 189–200+ bpm | Sprechen unmöglich · Wettkampf-max 196 beobachtet |
+| Z1 Easy | 7:25–8:40/km | **≤ 165 bpm** (icu Z1+Z2) | Volle Unterhaltung · HF-Cap 165 ist bindend |
+| Z2 Aerob | 6:55–7:25/km | 166–174 bpm (icu Z3) | Leicht sprechen |
+| Z3 Schwelle | 6:10–6:40/km | 175–189 bpm (icu Z4+Z5) | Kurze Sätze · LTHR 185 liegt hier |
+| Z4 VO2max | 5:25–6:10/km | ≥ 190 bpm (icu Z6+Z7) | Sprechen unmöglich · Wettkampf-max 196 beobachtet |
 
-> **Herkunft:** Pace-Bänder gerechnet aus Schwellenpace 388 s/km (Z1 +57…+132 · Z2 +27…+57 · Z3 −18…+12 · Z4 −63…−18), HF-Bänder aus LTHR 185. Die vorherige Fassung stand auf 6:03/km und LTHR 179 — beides Schätzwerte ohne Wettkampfbeleg.
+> **Herkunft:** Pace-Bänder gerechnet aus Schwellenpace 388 s/km (Z1 +57…+132 · Z2 +27…+57 · Z3 −18…+12 · Z4 −63…−18). HF-Bänder aus den intervals.icu-HF-Zonen (LTHR 185) abgeleitet – **diese HF-Bereiche gelten**, weil Uhr, Dashboard und Auswertung damit rechnen (Coach-Ruling 9.12.2026).
+
+**Zonen in intervals.icu** (dort in Stefans Konto eingestellt: Schwellentempo 6:28, Schwellen-HF 185, HFmax 205 – R-1.4):
+
+- **Tempozonen intervals.icu (Schwelle 6:28):** Z1 >8:21 · Z2 7:22–8:20 · Z3 6:51–7:21 · Z4 6:28–6:50 ·
+  Z5a 6:15–6:27 · Z5b 5:48–6:14 · Z5c <5:47. Unser Z1 Easy (7:25–8:40) = deren Z1+Z2 · unser Z2 Aerob =
+  deren Z3 · unser Z3 Schwelle = deren Z4+Z5a · unser Z4 VO2max = deren Z5b+Z5c.
+- **HF-Zonen dort (LTHR 185):** Z1 ≤156 · Z2 157–165 · Z3 166–174 · Z4 175–184 · Z5 185–189 · Z6 190–195 · Z7 196–205.
+  Diese HF-Bereiche gelten (Uhr, Dashboard und Auswertung rechnen damit).
+- `pace_pct` in intervals.icu-Workouts = % der Schwellengeschwindigkeit, Umrechnung: R-6.13.
 >
 > ⚠️ **Gegenprobe Easy-Runs:** Die belegten Easy-Läufe (7:10–7:35/km @ 155–163 bpm) fallen jetzt an den schnellen Rand von Z1 bzw. in Z2 — das passt zu der seit KW18 bekannten Beobachtung, dass 7:00/km für Stefan **kein** Easy-Tempo ist. Die HF-Regel bleibt führend: Easy nie über 165 bpm, nie unter 160 cappen.
 
 > ⚠️ **Wichtig für den Coach: Stefans Lauf-HF liegt systematisch ~25–30 bpm über dem Rad-Äquivalent bei gleicher Belastungsstufe. Easy-Läufe liegen bei 155–165 bpm, nicht bei 130–148.**
 >
-> Die frühere HF%-Spalte (60–72% HFmax = 123–148 bpm für Z1) war von der **Rad**-HFmax 205 abgeleitet und ist für das Laufen falsch. Sie wurde in KW18/KW19 zweimal fälschlich als „Easy Run zu intensiv" ausgelegt.
+> Die frühere HF%-Spalte (60–72 % HFmax = 123–148 bpm für Z1) war für das Laufen falsch – Lauf-HF und Rad-HF liegen bei gleicher Belastung 25–30 bpm auseinander. Sie wurde in KW18/KW19 zweimal fälschlich als „Easy Run zu intensiv" ausgelegt.
 >
 > **Belegte Easy-Run-Historie (Ø HF bei Easy-Pace):**
 >
@@ -141,7 +150,7 @@ Ab KW10 wird der Frühjahrsplan **rückwärts von der Étape** gerechnet (Rahmen
 > | 06.06. | 25min | 7:09/km | 155 | 46,5 |
 > | 24.07. | 29min | 7:50/km | 166 | 25,3 |
 >
-> **Konsequenz:** Rad-HFmax 205 ist für Laufzonen nicht verwendbar (Rad-Max beobachtet: 201 im RR120-Prolog). Die Lauf-HFmax liegt vermutlich 5–10 bpm höher. Nie einen Easy-Run-HF-Cap unter 160 bpm vorgeben — das erzwingt Gehen. Kein Detraining aus erhöhter Lauf-HF ableiten, ohne gegen diese Tabelle zu prüfen.
+> **Konsequenz:** HFmax 205 ist ein beim Laufen beobachteter Wert ohne Max-Test; auf dem Rad wurde schon mehr gesehen (Stefan, 9.12.2026). Laufzonen werden aus LTHR 185 abgeleitet, nie aus einer HFmax. Nie einen Easy-Run-HF-Cap unter 160 bpm vorgeben — das erzwingt Gehen (R-1.1). Kein Detraining aus erhöhter Lauf-HF ableiten, ohne gegen diese Tabelle zu prüfen.
 
 ## Stärken & Schwächen
 
@@ -151,8 +160,6 @@ Ab KW10 wird der Frühjahrsplan **rückwärts von der Étape** gerechnet (Rahmen
 | HIT / VO2max | ✅ Gute Erfahrung indoor + outdoor (Ötztaler-Vorbereitung 2025) |
 | Schwellenausdauer (MIT/SwSp) | Gut, ausbaufähig |
 | Kraftausdauer (KA) | Eingeführt KW16 · aktiv |
-| Zeitfahren (TT-Spezifik) | 🎯 Primärfokus RadRace |
-| Laktatclearance (LC) | Einführung ab KW18 |
 | Laufen | Solide Basis, Steigerungspotenzial |
 
 ## Leistungszonen (Sentiero-Modell · FTP 310W seit 29.11.2026)
@@ -181,7 +188,7 @@ Ab KW10 wird der Frühjahrsplan **rückwärts von der Étape** gerechnet (Rahmen
 | HIT_IE (VO2max Intervall) | 125% | 388W | 100–110rpm |
 
 *LIT auf der Rolle = **60 % FTP** (Stefan, 9.12.2026) – skaliert mit der FTP. HF driftet auf langen Einheiten
-über 150 → 55 % (170W). Details COACH_MEMORY 6.*
+über 150 → 55 % (170W). Details R-6.6.*
 *⚠️ Erste Kontrolle der neuen Zonen: die SwSp 3×20 @ 275W in KW47 liefen bei RPE 7-8-8 und +11 bpm Drift –
 mit FTP 310 sind das 88,7 %, also das untere Ende des Sweetspot-Bands. Läuft die erste SwSp-Einheit mit 276W
 spürbar schwerer als erwartet, ist 310 zu hoch gegriffen; der Test KW05/27 entscheidet.*
@@ -257,12 +264,12 @@ kurze Einheit. Ruhetag bleibt frei. Kraft ist
 | Gerät | Funktion | Verbindung |
 |---|---|---|
 | S-Works Tarmac SL8 · Cybrei-Kurbel · XCadey Spindle-Powermeter | Outdoor-Rad, **Powermeter-Referenz für alle FTP-Werte** | ANT+/BLE → COROS DURA |
-| Canyon Aeroad (alt, ohne Powermeter) | Indoor-Rad auf der Rolle | – |
-| **COROS DURA** | Radcomputer – Aufzeichnung der XCadey-Leistung | ANT+/BLE · geplante Workouts kommen automatisch an |
+| Canyon Aeroad (alt, **ohne Powermeter und ohne Schaltung**) | Indoor-Rad auf der Rolle → **immer ERG** | – |
+| **COROS DURA** | Radcomputer – Aufzeichnung der XCadey-Leistung (kein Wahoo mehr – R-6.1) | ANT+/BLE · geplante Workouts kommen automatisch an |
 | Tacx Flux S | Smart Trainer Indoor – liefert die Indoor-Leistung · **max. 4h am Stück** | **MyWhoosh** (seit 17.10.2026, Tacx-App brach zu oft ab) |
-| ~~4iiii Precision (Kurbel)~~ | Altes Setup – Basis von FTP 305W (Test 4.4.2026) | – |
-| ~~Wahoo ELEMNT ROAM~~ | **nicht mehr vorhanden** (Stand 21.9.2026) · ERG-Steuerung darüber hat ohnehin nicht gut funktioniert | – |
-| **COROS Pace 3** | Laufen + Schlaf + HRV · geführte Intervall-Workouts kommen dort an | COROS ↔ intervals.icu (automatisch) |
-| TrainingPeaks | Planung + PMC (CTL/ATL/TSB) | – |
+| **MyWhoosh** | Indoor-App (seit 17.10.2026) · freie Fahrt simuliert Gelände, ist nicht flach (R-6.9) | intervals.icu → MyWhoosh (R-6.12) |
+| **COROS Pace 3** | Laufen + Schlaf + HRV · geführte Intervall-Workouts kommen dort an · **Auto-Lap aus** (R-2.5) | COROS ↔ intervals.icu (automatisch) |
+| Laufband | **keins vorhanden** | – |
+| ~~TrainingPeaks~~ | **nicht mehr genutzt** (Stefan, 9.12.2026) – Planung und CTL/ATL/TSB über intervals.icu | – |
 | Garmin Connect | war Bindeglied zur Tacx-App (bis 10/2026) | mit intervals.icu verbunden |
 | Strava | Aktivitäts-Feed | – |

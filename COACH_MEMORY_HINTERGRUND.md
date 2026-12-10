@@ -19,6 +19,12 @@ Belegte Easy-Run-Werte 2026: **155–163 bpm bei 7:10–7:35/km**, auch bei CTL 
 
 *Korrektur (Stefan, 9.12.2026): HFmax 205 ist ein beim Laufen beobachteter Wert ohne Max-Test, auf dem Rad wurde schon mehr gesehen – „Rad-HFmax“ war die falsche Bezeichnung. Falsch war, Laufzonen überhaupt aus einer HFmax abzuleiten; sie hängen an LTHR 185.*
 
+*Aus `athlete/profil.md` (Laufprofil) bei der Migration am 10.12.2026 hierher verschoben, wörtlich:*
+
+**falscher Stand, korrigiert 9.12.2026** – Die frühere HF%-Spalte (60–72% HFmax = 123–148 bpm für Z1) war von der **Rad**-HFmax 205 abgeleitet und ist für das Laufen falsch.
+
+**falscher Stand, korrigiert 9.12.2026** – **Konsequenz:** Rad-HFmax 205 ist für Laufzonen nicht verwendbar (Rad-Max beobachtet: 201 im RR120-Prolog). Die Lauf-HFmax liegt vermutlich 5–10 bpm höher.
+
 ### H-1.2 Pendellauf mit Rucksack (Stefan, 28.9.2026)
 Stefan läuft teils den Heimweg von der Arbeit mit Rucksack. Das macht den Lauf schwerer, die HF liegt höher, die
 Pace und oft auch die Kadenz tiefer (28.9.: 7:38 @ HF 162, 162 spm; tags davor ohne Rucksack 7:34 @ 157, 166 spm).
@@ -205,6 +211,9 @@ bei denen das Volumen ausgereizt ist – auf Stefan bei 18 km/Woche nur eingesch
 
 ### H-4.5 Gewicht – Stefans Einordnung
 **Stefans eigene Einordnung (21.9.2026):** „ggf. Richtung 90 kg, weniger nicht. Auf 190 cm ist das eine gute Basis."
+
+*Aus `athlete/profil.md` (Basisdaten, Gewicht) bei der Migration am 10.12.2026 hierher verschoben, wörtlich:* Ø der
+Messungen der letzten 30 Tage aus intervals.icu (letzte: 94,0 am 20.09.2026)
 
 ---
 

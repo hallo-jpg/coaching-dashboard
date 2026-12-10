@@ -50,13 +50,13 @@ Werktags max. 90 min (Ausnahme 2h), Wochenende trägt die langen Einheiten. Vor 
 
 | Tag | Einheit | Dauer | Charakter |
 |---|---|---|---|
-| Mo | 🏃 Easy-brisk + Kadenz-Fokus · + 💪 Kraft A | 45–60min + 30min | niedrig |
+| Mo | 🏃 Easy-brisk + Kadenz-Fokus · + 💪 Kraft O | 45–60min + 30min | niedrig |
 | Di | 🚴 **Rad-Qualität** (indoor wenn Wetter schlecht) | 75–90min | **hoch** |
 | Mi | 🏃 Easy-brisk + 6 Steigerungen | 45–50min | niedrig |
 | Do | Ruhetag | – | – |
 | Fr | 🏃 **Lauf-Qualität** (Schwelle/Intervalle) | 60–70min | **hoch** |
 | Sa | 🚴 **Rad lang LIT** | 2,5–3,5h | niedrig, lang |
-| So | 🏃 Longrun progressiv **oder** 🚴 LIT · 💪 Kraft B nach der kürzeren WE-Einheit | 70–90min + 30min | niedrig |
+| So | 🏃 Longrun progressiv **oder** 🚴 LIT · 💪 Kraft L nach der kürzeren WE-Einheit | 70–90min + 30min | niedrig |
 
 **Warum so:** Rad-Qualität (Di) und Lauf-Qualität (Fr) liegen 3 Tage auseinander — keine Interferenz. Ruhetag liegt unter der Woche. Sa/So sind tauschbar (langer Lauf am Sa, lange Ausfahrt am So), je nach Wetter. Fällt das Wochenende aus, ist die Woche nicht kaputt — nur kürzer.
 
@@ -70,7 +70,7 @@ Von 6,5 auf 30 km/Woche ist eine Vervierfachung. Sie hält nur mit harten Obergr
 | Längster Einzellauf | **max. +10% gegenüber den letzten 30 Tagen** → 10 km (Sept) → ~15–16 km (Feb) |
 | Easy-Tempo | **7:15–7:45/km @ HF 155–165** — briskes Ende, nie langsames Trotten |
 | Kadenz | Ziel **165–170** in **jeder** Easy-Einheit · Rückmeldung **nach Gefühl** (Stefan, 24.9.) — schneller, kürzere Schritte, kein Metronom · lieber konsequent 160 als verkrampft 170 |
-| Kraft | **2× Kraft A/B** (Oberkörper-Aufbau + Läufer-Beinübungen) · Programm in `athlete/profil.md` |
+| Kraft | **1× Kraft L + 1× Kraft O** (Oberkörper-Aufbau + Läufer-Beinübungen) · Programm in `athlete/profil.md` |
 | Qualität | **max. 1×/Woche** bis KW47, ab KW49 zusätzlich Intervalle im Longrun |
 
 **Warum kein langsames Trotten:** Bei niedriger Kadenz und 94 kg steigen Bodenkontaktzeit, Bremsimpuls und Biegemoment auf die Tibia — langsam bei 140 spm ist der teuerste Laufmodus. Bei 165 spm wird dieselbe Einheit zur billigsten. Details → `planung/langfristplan.md`, Abschnitt Laufbelastungs-Budget.

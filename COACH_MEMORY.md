@@ -48,11 +48,9 @@ einzeln gegen den Plan prüfen – Ablauf: `modules/retro.md` → Intervall-Chec
 **Anwenden:** Ankerpunkt für jede Lauf-Leistungsaussage – kein Trainingslauf mit Confoundern überstimmt ihn. Daraus
 gesetzt: Schwellenpace 6:28, LTHR 185; **in intervals.icu übernommen**, dazu HFmax 205 (beim Laufen beobachtet, kein
 Max-Test – R-1.1). HF-Obergrenzen in Rennplänen nie unter 185.
-- **Tempozonen intervals.icu (Schwelle 6:28):** Z1 >8:21 · Z2 7:22–8:20 · Z3 6:51–7:21 · Z4 6:28–6:50 ·
-  Z5a 6:15–6:27 · Z5b 5:48–6:14 · Z5c <5:47. Unser Z1 Easy (7:25–8:40) = deren Z1+Z2 · unser Z2 Aerob =
-  deren Z3 · unser Z3 Schwelle = deren Z4+Z5a · unser Z4 VO2max = deren Z5b+Z5c.
-- **HF-Zonen dort (LTHR 185):** Z1 ≤156 · Z2 157–165 · Z3 166–174 · Z4 175–184 · Z5 185–189 · Z6 190–195 · Z7 196–205.
-  Diese HF-Bereiche gelten (Uhr, Dashboard und Auswertung rechnen damit).
+- Tempo- und HF-Zonen von intervals.icu samt Zuordnung zu unseren Laufzonen → `athlete/profil.md` Laufzonen
+  („Zonen in intervals.icu“). Für die Lauf-HF gelten die intervals.icu-HF-Bereiche (Uhr, Dashboard und Auswertung
+  rechnen damit).
 
 **Warum:** Ein Wettkampf über 66 min bei RPE 8 ist die belastbarste Lauf-Messung, die es gibt.
 → H-1.4
@@ -428,9 +426,8 @@ Keine Prognose ohne Rechenweg in einen Plan schreiben.
 
 ### R-6.1 Geräte – was nicht mehr vorgeschlagen wird
 **Anwenden:** Radcomputer ist die **COROS DURA** – kein Wahoo, der ELEMNT ROAM ist weg: **nie wieder vorschlagen**.
-Indoor-App ist **MyWhoosh** (seit 17.10.2026) – Tacx-App nicht mehr vorschlagen. Indoor-Rad: Canyon Aeroad ohne
-Powermeter und ohne Schaltung auf Tacx Flux S → immer ERG, max. 4h am Stück. Kein Laufband. COROS Pace 3 mit
-Auto-Lap aus (R-2.5). Alle übrigen Gerätedaten führt `athlete/profil.md` → Geräte.
+Indoor-App ist **MyWhoosh** (seit 17.10.2026) – Tacx-App nicht mehr vorschlagen. Gerätedaten (Aeroad ohne Schaltung →
+immer ERG, Flux max. 4h am Stück, kein Laufband, Pace 3 mit Auto-Lap aus) → `athlete/profil.md` Geräte & Plattformen.
 **Warum:** Die Tacx-App ist zu oft abgebrochen (Stefan, 18.10.2026), und den Wahoo gibt es nicht mehr.
 → H-6.1
 
@@ -476,11 +473,9 @@ nach der Dauer war einseitig.
 - Wird ein Workout nicht aus der Bibliothek genommen, **vorher die nächstliegende `.zwo` öffnen und die Struktur
   übernehmen.** Nicht aus dem Kopf bauen. Abweichungen nur bewusst und in der Beschreibung begründet. Eigenbau endet
   auf „· Coach“ und steht im Index (`planung/workout_index.md`) – das prüft keine Maschine, das ist Disziplin.
-- **Warmup-Standard vor Qualität** (aus der Bibliothek): Rad HIT/VO2max: Rampe → Primer **3min 60% · 3min 75% ·
-  3min 90%** → **5min locker** → Intervalle (`HIT_EB_4x4`, `_4x6`) · Variante: 2×30s 90% + 2×60s 95% + 10min locker
-  (`HIT_EB_5x3`) · Lauf VO2max/Tempo: 8–10min locker → **4×20s Steigerungen @118–122% Pace, 40s Pause** → 2min
-  locker → Intervalle · LIT/Longrun: kein Primer nötig. Begründung gehört auch in die Workout-Beschreibung.
-  Bibliotheks-Ausnahmen: R-6.15.
+- **Warmup-Standard vor Qualität** (Rad-Primer inkl. Variante `HIT_EB_5x3`, Lauf-Steigerungen, LIT/Longrun ohne
+  Primer, Begründung in die Workout-Beschreibung) → `.claude/skills/coach/SKILL.md` Schritt 4 (Rad-Workouts,
+  Lauf-Workouts). Bibliotheks-Ausnahmen: R-6.15.
 - **Gegenprobe vor dem Melden:** `get_planned_events` aufrufen und die Schrittliste gegen die Bibliotheks-`.zwo`
   halten – nicht nur prüfen, ob überhaupt Schritte da sind.
 - `validate_plans.py` prüft über `workout_check.py` alle noch nicht absolvierten Workouts der Planwochen und
