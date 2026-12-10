@@ -64,6 +64,12 @@ eher nach HF Cap 165.“ Seitdem: Paces bis zum Test nur Orientierung, Lauf-Steu
 5-km-Test KW05/27 Paces nur als Orientierung, Lauf-Steuerung über HF“ war zu breit. Gilt für Easy, Longrun und
 gleichmäßige Abschnitte; kurze Qualitätsintervalle behalten Pace-Ziele, weil die HF dort zu träge reagiert (R-1.6).
 
+*Ergänzt 10.12.2026 (Coach-Vorschlag, Stefan: „Okay, das klingt sinnvoll“):* Was nach dem 5-km-Test KW05/27 gilt.
+Easy und Longrun-Grundteil bleiben dauerhaft nach HF; zügige gleichmäßige Abschnitte laufen wieder nach Pace aus der
+neuen Schwelle mit HF als Deckel; kurze Intervalle behalten die Zonen-Pace, neu gerechnet. Grund: nach einem frischen
+Test ist die Pace das genauere Ziel, die HF reagiert auf 10–20-min-Abschnitten träge und driftet, und die Ziele
+(10 km sub-60, WfL 5:26/km) sind Pace-Ziele (R-1.6).
+
 ### H-1.7 Rennpace-Ableitung vor dem Seelauf
 Vor dem Seelauf leitete der Coach aus 3×7min (mit Trabpausen, ACWR 1,7, TSB −15, 2 Tage nach 5,5h Rad) 6:50/km
 ab. Stefan lief 6:31 – der Coach lag 20 sek/km daneben.

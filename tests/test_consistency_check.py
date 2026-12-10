@@ -94,9 +94,21 @@ def test_kraft_modell(kz):
 
 
 def test_gewicht(kz):
-    assert befunde(kz, "**93,6 kg**") == []
-    assert len(befunde(kz, "**94,1 kg**")) == 1
+    assert befunde(kz, "| **Gewicht** | **93,6 kg** | Ø 30d |") == []
+    assert len(befunde(kz, "| **Gewicht** | **94,1 kg** | Ø 30d |")) == 1
     assert befunde(kz, "3,31 W/kg und 2 KH bis 10 kg") == []
+
+
+def test_gewicht_nur_mit_label(kz):
+    """B2: nur gekennzeichnete Gewichtsnennungen – eine Kurzhantel mit 12,5 kg ist kein Körpergewicht."""
+    assert befunde(kz, "2 KH 12,5 kg statt 10 kg") == []
+    assert befunde(kz, "Rucksack 12,5 kg") == []
+    # die echten Stellen: Profilzeile, CLAUDE.md-Kopf (nach W/kg), W/kg-Zeile (nach Watt)
+    assert len(befunde(kz, "| **Gewicht** | **94,1 kg** | Ø der Messungen |")) == 1
+    assert len(befunde(kz, "· 3,31 W/kg · **94,1 kg** (Ø 30d aus intervals.icu")) == 1
+    assert len(befunde(kz, "| **W/kg** | 3,31 | bei 310W / 94,1kg |")) == 1
+    assert befunde(kz, "· 3,31 W/kg · **93,6 kg** (Ø 30d aus intervals.icu") == []
+    assert befunde(kz, "| **W/kg** | 3,31 | bei 310W / 93,6kg |") == []
 
 
 def test_weitere_schluessel(kz):
@@ -129,6 +141,15 @@ def test_prozent_watt_falsch(kz):
     b = _abg("mit **60% FTP = 180W** planen", kz)
     assert len(b) == 1
     assert "186" in b[0].text and "180" in b[0].text
+
+
+def test_prozent_watt_bereich_dann_einzelwert(kz):
+    """B1: „106–112 % FTP → ~110 % FTP = 341W“ – der Bereich darf den Einzelwert nicht verschlucken."""
+    assert _abg("HIT_EB 106–112 % FTP → ~110 % FTP = 341W", kz) == []
+    b = _abg("HIT_EB 106–112 % FTP → ~110 % FTP = 350W", kz)
+    assert len(b) == 1 and "110 % FTP" in b[0].text and "350" in b[0].text
+    # der Bereich wird nicht als Einzelwert „112 %“ neu gelesen
+    assert _abg("106–112 % FTP → 341W", kz) == []
 
 
 def test_zielwatt_tabelle(kz):
@@ -338,6 +359,19 @@ def test_verweise(tmp_path):
     assert len(v("")) == 1  # H-3.3 ohne R-3.3
 
 
+def test_verweise_punktverzeichnis(tmp_path):
+    """B3: Pfade in vorhandenen Punkt-Verzeichnissen (`.claude/…`) werden geprüft."""
+    (tmp_path / ".claude" / "skills" / "coach" / "modules").mkdir(parents=True)
+    (tmp_path / ".claude" / "skills" / "coach" / "modules" / "krank.md").write_text("x")
+    v = lambda t: pruefe_verweise({"x.md": t}, tmp_path)
+    assert v("Modul `.claude/skills/coach/modules/krank.md` lesen") == []
+    assert len(v("Modul `.claude/skills/coach/modules/fehlt.md` lesen")) == 1
+    # Punkt-Verzeichnis, das es im Repo nicht gibt (z.B. in einer Kopie ohne .superpowers): kein Befund
+    assert v("`.superpowers/sdd/x.md`") == []
+    # reine Endung bleibt kein Pfad
+    assert v("`.zwo` und `.md`") == []
+
+
 def test_verweise_entfallene_nummer(tmp_path):
     (tmp_path / "COACH_MEMORY.md").write_text("### R-1.4 a\n### R-1.6 b\n")
     v = lambda t: pruefe_verweise({"x.md": t}, tmp_path)
@@ -401,6 +435,22 @@ def test_rot_gruen_probe(tmp_path):
     befunde, _ = pruefe_repo(root, date.today())
     dateien = {b.datei for b in befunde}
     assert len(dateien) >= 3, dateien
+    # A1: diese abgeleiteten Beispielwatt müssen sich selbst melden (nicht nur ein „FTP 310“ in derselben Zeile)
+    stellen = [
+        ("athlete/profil.md", "(170W)", "170 W gefunden"),            # Notiz unter der Zielwatt-Tabelle
+        ("athlete/profil.md", "341W", "341 W gefunden"),              # R-7.10-Beispiel in der Notiz
+        ("athlete/profil.md", "(276W)", "276 W gefunden"),            # Kontrollnotiz KW47
+        ("COACH_MEMORY.md", "(170W)", "170 W gefunden"),              # R-6.6 Fallback 55 %
+        ("COACH_MEMORY.md", "186W", "186 W gefunden"),                # R-6.6 LIT-Watt
+        ("COACH_MEMORY.md", "341W", "341 W gefunden"),                # R-7.10
+        (".claude/skills/coach/SKILL.md", "341W", "341 W gefunden"),  # Schritt 4 Wattvorgabe
+        ("planung/workout_index.md", "= 170W", "170 W gefunden"),     # LIT-Überschrift
+    ]
+    for datei, teil, meldung in stellen:
+        zeilen = [i for i, z in enumerate((root / datei).read_text(encoding="utf-8").splitlines(), 1) if teil in z]
+        assert zeilen, (datei, teil)
+        for nr in zeilen:
+            assert any(b.datei == datei and b.zeile == nr and meldung in b.text for b in befunde), (datei, nr, teil)
 
 
 def test_main_exit_codes(tmp_path, capsys):
@@ -472,6 +522,29 @@ def test_hook_gruen(tmp_path):
     assert hook(_cmd("git commit -m x"), root, HEUTE, lambda: ["COACH_MEMORY.md"]) == (0, "")
 
 
+def test_hook_geloeschte_gepruefte_datei(tmp_path):
+    """A2a: eine gelöschte/umbenannte geprüfte Datei steht nicht mehr im Repo – der Check muss trotzdem laufen."""
+    root = _mini_repo(tmp_path, rot=True)
+    code, msg = hook(_cmd("git rm planung/kw50.md && git commit -m x"), root, HEUTE, lambda: ["planung/kw50.md"])
+    assert code == 2 and "COACH_MEMORY.md:1" in msg
+    code, _ = hook(_cmd("git commit -m x"), root, HEUTE, lambda: ["notizen.txt", "planung/workout_index.md"])
+    assert code == 2
+    # grünes Repo: Löschen geht durch
+    assert hook(_cmd("git commit -m x"), _mini_repo(tmp_path / "g", rot=False), HEUTE,
+                lambda: ["planung/kw50.md"]) == (0, "")
+
+
+def test_hook_nur_hintergrund(tmp_path):
+    """A2b: ein Commit nur an COACH_MEMORY_HINTERGRUND.md (verwaiste H-Nummer) wird geprüft."""
+    root = _mini_repo(tmp_path, rot=False)
+    (root / "COACH_MEMORY.md").write_text("FTP 310\n\n### R-1.1 Titel\n")
+    (root / "COACH_MEMORY_HINTERGRUND.md").write_text("### H-1.1 a\n### H-9.9 verwaist\n")
+    code, msg = hook(_cmd("git commit -m x"), root, HEUTE, lambda: ["COACH_MEMORY_HINTERGRUND.md"])
+    assert code == 2 and "H-9.9" in msg
+    (root / "COACH_MEMORY_HINTERGRUND.md").write_text("### H-1.1 a\n")
+    assert hook(_cmd("git commit -m x"), root, HEUTE, lambda: ["COACH_MEMORY_HINTERGRUND.md"]) == (0, "")
+
+
 def test_hook_absturz_fail_closed(tmp_path):
     root = _mini_repo(tmp_path, rot=False, profil="# Profil\n")
     code, msg = hook(_cmd("git commit -m x"), root, HEUTE, lambda: ["COACH_MEMORY.md"])
@@ -487,4 +560,5 @@ def test_hook_ungueltiges_json(tmp_path):
 
 def test_status_pfade_rename_und_untracked():
     roh = "R  neu.md\0alt.md\0?? planung/kw52.md\0 M COACH_MEMORY.md\0"
-    assert status_pfade(roh) == ["neu.md", "planung/kw52.md", "COACH_MEMORY.md"]
+    # bei Umbenennung neuer und alter Pfad (A2a: Umbenennen einer geprüften Datei muss den Check auslösen)
+    assert status_pfade(roh) == ["neu.md", "alt.md", "planung/kw52.md", "COACH_MEMORY.md"]
