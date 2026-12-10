@@ -289,7 +289,7 @@ Nächste Woche in 1–2 Sätzen konkret, danach je KW eine Zeile Blockstruktur (
    `periodisierung.md` **nur mit Stefans Zustimmung** · `CLAUDE.md`: Zeilen „Aktuelle KW",
    „Aktuelle Phase", „Nächste Phase" nachziehen.
 6. Dashboard **nicht** anfassen – baut automatisch aus `main`.
-7. `python3 validate_plans.py` → muss grün sein.
+7. `python3 validate_plans.py` → muss grün sein (enthält den Konsistenz-Check). Hat sich eine Regel oder Kennzahl geändert: Zuständigkeitskarte in `CLAUDE.md` prüfen und bis in jede dort genannte Stelle durchziehen – der Commit-Hook blockiert Widersprüche.
 8. **Commit + push auf `main`** (ohne Erinnerung, R-5.5):
 ```bash
 git add [Dateien] && git commit -m "plan: KW[N] [Kurzbeschreibung]" && git pull --rebase && git push origin HEAD:main

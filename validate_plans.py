@@ -5,7 +5,8 @@ Nutzt parse_kw_plan() und parse_periodisierung() aus generate.py, damit die
 Pruefung nicht vom Parser abdriften kann. Dazu der Fueling-Check (fueling_check.py):
 ⛽-Angaben gegen Dauer + Intensitaet des geplanten intervals.icu-Workouts. Und der Workout-Check
 (workout_check.py): jedes kuenftige Qualitaets-Workout braucht einen Primer (Rad) bzw.
-Steigerungen (Lauf) vor dem ersten Intervall. Exit 1 wenn eine
+Steigerungen (Lauf) vor dem ersten Intervall. Und der Konsistenz-Check (consistency_check.py):
+Kennzahlen, abgeloeste Begriffe und R-/H-IDs ueber alle Wissensdateien; ein Widerspruch ist ein Fehler. Exit 1 wenn eine
 Datei leer geparst wird, eine ⛽-Angabe nicht passt oder ein Primer fehlt – bei der Periodisierung faellt das sonst erst auf, wenn die Saisonleiste
 im Dashboard "offen" zeigt.
 
@@ -17,6 +18,7 @@ import sys
 from datetime import date
 from pathlib import Path
 
+import consistency_check
 import fueling_check
 import workout_check
 
@@ -88,6 +90,15 @@ def check_periodisierung(gen) -> list[tuple[str, str]]:
     return [("periodisierung.md", f"{kw}: {i}") for kw, i in problems]
 
 
+def consistency_problems(root: Path, today: date) -> tuple[list[tuple[str, str]], list[str]]:
+    """Konsistenz-Check (consistency_check.py) im Format der anderen Pruefungen.
+
+    Liefert (probleme, hinweise); probleme = [(datei, "Zeile N: text")].
+    """
+    befunde, hinweise = consistency_check.pruefe_repo(root, today)
+    return [(b.datei, f"Zeile {b.zeile}: {b.text}") for b in befunde], hinweise
+
+
 def main() -> int:
     gen = load_generator()
     problems_peri = check_periodisierung(gen)
@@ -139,6 +150,13 @@ def main() -> int:
     for h in work_hinweise:
         print(f"[HINWEIS] {h}")
     problems += work_problems
+
+    cons_problems, cons_hinweise = consistency_problems(Path("."), date.today())
+    for name, issue in cons_problems:
+        print(f"[FEHLER] {name:12s} -> {issue}")
+    for h in cons_hinweise:
+        print(f"[HINWEIS] {h}")
+    problems += cons_problems
 
     print()
     if problems:
