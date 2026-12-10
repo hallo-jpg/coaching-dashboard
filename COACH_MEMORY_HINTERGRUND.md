@@ -127,7 +127,7 @@ ausgeheilt.
 
 *Stefan, 9.12.2026: „Nein, wir sollten das im Kopf behalten aber aktuell laufe ich gut mit 170er Kadenz ohne große nachzudenken, das wäre also nicht mehr das Hauptprojekt und gilt als erreicht“ – kein neues Hauptprojekt festgelegt.*
 
-*Seit 9.12.2026 gilt (Ruling 10.12.2026): Ziel 165–170 im Training wie im Wettkampf und im Test (Kennzahl kadenz_ziel), im Easy-Lauf steuert die HF, die Kadenz läuft automatisch mit. Die Ableitung „165–170 im Training, damit im Wettkampf ~160 steht“ ist der Stand vom 20.9.2026.*
+**überholt 10.12.2026** – *Seit 9.12.2026 gilt (Ruling 10.12.2026): Ziel 165–170 im Training wie im Wettkampf und im Test (Kennzahl kadenz_ziel), im Easy-Lauf steuert die HF, die Kadenz läuft automatisch mit. Die Ableitung „165–170 im Training, damit im Wettkampf ~160 steht“ ist der Stand vom 20.9.2026.*
 
 **überholt 10.12.2026** – Kennzahl `kadenz_ziel` 165–170 (gültig seit 20.9.2026). R-2.2 lautete: „Ziel **165–170** –
 im Training wie im Wettkampf und im Test (5-km-Test KW05/27: ≥ 165 halten). Nicht höher als 170 ansetzen. Pläne
@@ -177,9 +177,12 @@ Qualität, ab KW51 mit Plyometrie auf frische Beine. L und O ≥48h auseinander.
 Lage-Regeln (nicht an Lauftage, nie nach langen Einheiten, Kraft L nicht am Vortag einer Qualität, Plyometrie auf
 frische Beine) gelten unverändert (R-2.4).*
 
-*Klargestellt 10.12.2026 (Coach):* „oder So; das ist die einzige Lauftag-Ausnahme“ war mehrdeutig. So ist auch am
-Longrun-Tag erlaubt, Kraft L dann später am Tag – so liefen KW50/KW51 und Stefan hat es akzeptiert; „nach langen
-Einheiten nie“ meint die lange Radeinheit (3h LIT) (R-2.4).
+*Klargestellt 10.12.2026 (Coach-Ruling):* „oder So; das ist die einzige Lauftag-Ausnahme“ war mehrdeutig. So ist
+auch am Longrun-Tag erlaubt, Kraft L dann später am Tag; „nach langen Einheiten nie“ meint die lange Radeinheit
+(3h LIT, Quelle 16.11.2026). Das Ausfallmuster vom 1.11.2026 (nach einem Nachmittagslauf hungrig, Kraft fällt aus)
+greift am Sonntag nicht, weil kein Arbeitszeit-Druck besteht: Kraft L kommt nach dem Essen, nicht direkt nach dem
+Lauf; fällt sie trotzdem aus, ist das ein Retro-Befund. Plyometrie am Longrun-Tag: der Plyo-Block kommt vor den
+Longrun, nach dem Aufwärmen (R-2.4).
 
 ---
 
@@ -487,5 +490,5 @@ Mitte des Zielbereichs“).
 **überholt 10.12.2026** – R-8.1 fragte: „Offen: bietet MyWhoosh eine flache Route oder einen Modus ohne
 Geländesimulation? Vor dem Test KW05/27 klären und in die Description schreiben.“
 *Stefan, 10.12.2026: „ja tut es und dann zählt die reale Strecke“ (freeride schaltet ERG ab) und zur flachen Strecke
-„ja bestimmt“ – ein Modus ohne Geländesimulation ist damit nicht der Weg, offen bleibt nur die Auswahl der konkreten
-flachen Strecke (R-8.1).*
+„ja bestimmt“ – `freeride` fährt auf dem Streckenprofil (ERG aus, die reale Strecke zählt); offen bleibt nur die
+Auswahl der konkreten flachen Strecke (R-8.1).*

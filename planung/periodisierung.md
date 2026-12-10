@@ -25,7 +25,7 @@ Der Winter ist der einzige Abschnitt im Jahr, in dem das gleichzeitig geht — i
 |---|---|---|---|---|---|
 | **Nullpunkt** | KW40 | 28.9.–4.10. | 🔬 FTP-Test auf der Rolle ✅ **300W** | ~195 | 70:30 |
 | **Rampe** | KW41–43 | 5.–25.10. | Volumen 5→7h · Kadenz-Projekt · Laufen nur Easy · Rad-SwSp ab KW42 | 170 / 294 / 327 | 70:30 |
-| **Entlastung** | KW44 | 26.10.–1.11. | −40% · nur Easy-Läufe | ~194 | 70:30 |
+| **Entlastung** | KW44 | 26.10.–1.11. | −40% · Kadenz-Easy | ~194 | 70:30 |
 | **Block 1 · Schwelle** | KW45–47 | 2.–22.11. | Rad SwSp/KA · 1× Lauf-Schwelle · Longrun wächst | 340 / 370 / 400 | 65:35 |
 | **Entlastung** | KW48 | 23.–29.11. | −50% · 🔬 FTP-Test So 29.11. (vorgezogen) | ~200 | 65:35 |
 | **Block 2 · VO2max** | KW49–52 | 30.11.–26.12. | Rad HIT_EB/IE · Lauf-Intervalle · 9–10h erreicht · **KW52 = 4. Belastungswoche bis Sa 26.12.** (Stefan, 29.11.) | 420 / 440 / 460 / ~410 | 60:40 |

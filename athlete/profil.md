@@ -100,7 +100,7 @@ Ab KW10 wird der Frühjahrsplan **rückwärts von der Étape** gerechnet (Rahmen
 | Parameter | Wert | Anmerkung |
 |---|---|---|
 | VO2max (COROS) | 44 (unzuverlässig – Sentiero: 59) | Erwarteter Lauf-VO2max ~52–54 initial |
-| Schwellenpace | **6:28 /km** | Basis für rTSS-Berechnung (IF = 1.0) · **aktualisiert 20.09.2026** aus dem 10km-Wettkampf (6:31/km @ Ø HF 183 über 66min) · bleibt als Kennzahl stehen, stimmt laut Stefan aktuell nicht (10.12.2026) – bis zum 5-km-Test KW05/27 Easy, Longrun und gleichmäßige Abschnitte nach HF (Pace nur Orientierung); kurze Qualitätsintervalle (VO2max, Schwelle, Steigerungen) behalten Pace-Ziele, kalibriert an den letzten echten Daten (R-1.6) · Verlauf in `fortschritt.md` |
+| Schwellenpace | **6:28 /km** | Basis für rTSS-Berechnung (IF = 1.0) · **aktualisiert 20.09.2026** aus dem 10km-Wettkampf (6:31/km @ Ø HF 183 über 66min) · bleibt als Kennzahl stehen, stimmt laut Stefan aktuell nicht (10.12.2026) – bis zum 5-km-Test KW05/27: Intervalle weiter nach Pace aus der Zone, gleichmäßige Abschnitte nach HF, Easy dauerhaft nach HF (R-1.6) · Verlauf in `fortschritt.md` |
 | HF-Schwelle | **185 bpm** | LTHR · **aktualisiert 20.09.2026**, Quelle: TrainingPeaks-Auto-Erkennung nach dem Seelauf · deckt sich mit Wettkampf-Ø 183 über 66min (41% der Zeit über 184) · Verlauf in `fortschritt.md` |
 | **HFmax** | **205 bpm** | beim Laufen beobachtet (kein Max-Test, Stefan 9.12.2026) · auf dem Rad schon höher gesehen · Laufzonen hängen an LTHR 185, nicht an der HFmax |
 | 5km Prognose | ~31:15 (6:15/km) | aus Schwellenpace 6:28/km |
@@ -255,9 +255,9 @@ Dehnposition / 1½-Wiederholungen → schwerere Variante (Liegestütz Füße erh
 zur Hantel. Geht Rudern/Drücken mit 10 kg über 25 Wdh: verstellbare Kurzhanteln bis ~20–25 kg wären die
 sinnvollste Anschaffung (Vorschlag, keine Pflicht).
 
-**Planung:** L und O dürfen 24 h auseinander liegen (Stefan, 10.12.2026, R-2.4). **Kraft O ist die Einheit ohne Beine** → sie passt auch an den Vortag
+**Planung:** L und O mindestens 24 h auseinander (Folgetag ok) (Stefan, 10.12.2026, R-2.4). **Kraft O ist die Einheit ohne Beine** → sie passt auch an den Vortag
 einer Lauf-Qualität. **Kraft L hat Beinübungen** → nicht am Vortag einer Qualitätseinheit, und ab KW51 (mit
-Plyometrie) auf einen Tag mit frischen Beinen. An eine lockere Radeinheit anhängen oder als eigene
+Plyometrie) auf einen Tag mit frischen Beinen – am Longrun-Tag kommt der Plyo-Block vor den Longrun, nach dem Aufwärmen (wenig Volumen, frische Beine); der Rest von Kraft L kommt später am Tag (R-2.4). An eine lockere Radeinheit anhängen oder als eigene
 kurze Einheit. Ruhetag bleibt frei. Kraft ist
 **flexibel, kein Kern** – die Retro zählt sie aber (x/2). Tapering: Beinübungen ab T-10 weg, Oberkörper bis T-3.
 
