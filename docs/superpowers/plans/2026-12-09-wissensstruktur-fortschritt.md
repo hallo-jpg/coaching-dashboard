@@ -67,3 +67,12 @@ Task 7: implementer DONE 5dc5d31; review dispatched
 Task 7: review Approved (0 Critical/Important)
 Task 7: minor (deferred): Y-column rename/copy field parsing; /usr/bin/git, (git commit), bash -c not detected (fail-open, per ruling); argparse error exit 2 on misconfig; no direct main(--hook) stdin test. Ruling: whole-tree status may block a pipeline commit only if a checked file is dirty+red in the same checkout — routines run in fresh containers with clean trees — cost if wrong: one routine commit retried after fix.
 Task 7: complete (commits 3d38f94..5dc5d31, review clean)
+Task 8: BASE 8210881, dispatching implementer (opus)
+Task 8: implementer DONE_WITH_CONCERNS e5294e4 (test_pruefe_repo_heute_rot red until T9; Kadenz wording R-2.2/2.3)
+Task 8: pushed to session branch only; main push held until review (morning check-in reads COACH_MEMORY from main)
+Task 8: review round 0 → Needs fixes (Critical: R-4.2 "nie bestätigen" softened; Important: Kadenz "Hauptaufgabe"/"verkrampft 165→160" vs W-22; R-1.4 "Daraus gesetzt … HFmax 205" vs answer 1)
+Ruling: Kadenz — reword per Stefan's explicit answer 3 (W-22), no new question to Stefan — he said "gilt als erreicht, ohne große nachzudenken" — cost if wrong: one rule line reworded back
+Task 8: minor (deferred): Hintergrund readability (fragments H:127/150/165/198/307/336/359/401, dangling colons H:343/364, H:276, "**Warum:**" label in H-3.2); H-1.6 superseded paragraph needs inline "Überholt 6.12.2026 –" prefix; "Ermüdung" dropped from drift list (W-22 wording); R-6.10 "seinen Wert" rewording; R-6.12(4) Tacx freeride vs R-6.9 tension (pre-existing); Anwenden blocks > 4 lines (~50.8k chars)
+Task 8: fix round 1/5 (3 addressed, 0 open — R-4.2 nie, Kadenz W-22, R-1.4 HFmax; commits e5294e4..e2582dc)
+Task 8: minor (deferred): R-2.2 Warum lost "~6 spm" figure (still in CLAUDE.md/Hintergrund)
+Task 8: complete (commits 8210881..e2582dc, review clean) — test_pruefe_repo_heute_rot red until T9
