@@ -631,10 +631,10 @@ def get_zone_data() -> dict:
             {"label": "Z6 Anaerob",  "range": "429W+",    "pct": ">138%",    "color": "#742305", "text_class": "hot"},
         ],
         "lauf": [
-            {"label": "Z1 Easy",     "pace": "7:25–8:40", "hf_pct": "150–165", "color": "#ff9366", "text_class": "normal"},
-            {"label": "Z2 Aerob",    "pace": "6:55–7:25", "hf_pct": "165–176", "color": "#f9752f", "text_class": "normal"},
-            {"label": "Z3 Schwelle", "pace": "6:10–6:40", "hf_pct": "176–189", "color": "#bd400a", "text_class": "warm"},
-            {"label": "Z4 VO2max",   "pace": "5:25–6:10", "hf_pct": "189–200", "color": "#992f07", "text_class": "hot"},
+            {"label": "Z1 Easy",     "pace": "7:25–8:40", "hf_pct": "≤165", "color": "#ff9366", "text_class": "normal"},
+            {"label": "Z2 Aerob",    "pace": "6:55–7:25", "hf_pct": "166–174", "color": "#f9752f", "text_class": "normal"},
+            {"label": "Z3 Schwelle", "pace": "6:10–6:40", "hf_pct": "175–189", "color": "#bd400a", "text_class": "warm"},
+            {"label": "Z4 VO2max",   "pace": "5:25–6:10", "hf_pct": "≥190", "color": "#992f07", "text_class": "hot"},
         ],
     }
 

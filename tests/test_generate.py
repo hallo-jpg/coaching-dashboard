@@ -1401,3 +1401,8 @@ def test_planned_load_only_after_today():
     assert rough == expected
     for d in expected:
         assert load[d] == pytest.approx(40)
+
+
+def test_zone_data_lauf_hf_matches_icu():
+    from generate import get_zone_data
+    assert [z["hf_pct"] for z in get_zone_data()["lauf"]] == ["≤165", "166–174", "175–189", "≥190"]
