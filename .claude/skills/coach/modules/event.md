@@ -2,8 +2,8 @@
 
 *Geladen aus `SKILL.md`, sobald `tage_bis_event ≤ 14` (Taper/Rennwoche), 1–14 Tage nach einem Event
 (Recovery) oder bei einer Pacing-Frage. Events kommen ausschließlich aus `athlete/profil.md` →
-„Event-Kalender". Aktuell ist kein Event geplant – dann wird dieses Modul nur für Zeitläufe/Benchmarks
-(5km, 10km) in verkürzter Form genutzt (Mini-Taper 3 Tage, Pacing-Plan, keine Rennwoche).*
+„Event-Kalender". Liegt kein Event in diesem Fenster, wird das Modul für Zeitläufe/Benchmarks (5km, 10km) in
+verkürzter Form genutzt (Mini-Taper 3 Tage, Pacing-Plan, keine Rennwoche).*
 
 Zusätzlich laden: `coaching_science.md` Sektionen **6** (Tapering) · **10** (Fueling) · bei Rad-Rennen **13**
 (Pacing) · bei Hitze **16**.
@@ -31,15 +31,16 @@ TSB-Prognose zeigen, **kein Extra-Training**. Fitness verliert man in 14 Tagen n
 Drei Intensitäts-Touches, Volumen minimal:
 - **T-5:** kurze Schärfung (Rad 3–4 × 2min @ 105% FTP · Lauf 4 × 2min @ Rennpace)
 - **T-3:** Openers (Rad 4–5 × 30s @ > 120% FTP · Lauf 5 × 30s zügig)
-- **T-1:** Aktivierung – **immer T-1** (COACH_MEMORY), bei Zeitnot kürzen, nie verschieben
+- **T-1:** Aktivierung – **immer T-1** (R-1.14), bei Zeitnot kürzen, nie verschieben
 - Ruhetage dazwischen, KH ab T-2 hoch (Lauf-10km: 6–7 g/kg reichen; Rad > 3h: 8–10 g/kg)
 - **Beine flach / neuromuskuläre Stille:** 4–6 × 30s zügig, auch an T-2 noch wirksam.
 
 **Taper-Checkliste** (bei ≤ 7 Tagen immer ausgeben): Tag · Training · Ernährung (KH in g **mit dem aktuellen
 Gewicht aus profil.md** rechnen) · Schlaf · ☐.
 
-**Lauf-Rennplan:** Checkpoints an die km-Schilder, nicht an Auto-Lap (COACH_MEMORY). Entscheidungspunkt bei
-Halbdistanz (Split + HF), HF-Gates aus Wettkampf-HF (LTHR 185), nie darunter. Kadenz-Cue alle 2–3 km.
+**Lauf-Rennplan:** Checkpoints an die km-Schilder, nicht an Auto-Lap (R-2.5). Entscheidungspunkt bei
+Halbdistanz (Split + HF), HF-Gates aus Wettkampf-HF (LTHR 185), nie darunter (R-1.4, R-1.7). Kadenz-Cue alle
+2–3 km (R-2.2).
 
 ## Pacing (Rad-Events mit GPX, manuell oder automatisch bei T ≤ 7)
 

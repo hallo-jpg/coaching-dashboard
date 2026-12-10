@@ -1,12 +1,12 @@
 # Workout-Index (Kompakt)
 *Referenz für /coach Skill – alle 55 Rad-Workouts + Lauf-Status*
-*Stand: April 2026 · Basis: FTP 305W (Sentiero), 4iiii Precision*
+*Stand: April 2026, Wattangaben neu gerechnet 10.12.2026 · Basis: FTP 310W (`athlete/profil.md` → Kennzahlen) – alle Workouts laufen auf %FTP*
 *Dateipfad: `Workout-Library/` im Coaching-Ordner*
 *Dauern: aus .zwo-Dateien gemessen (inkl. Warmup/Cooldown)*
 
 ---
 
-## LIT – Low Intensity (Z2, ~55% FTP = 174W)
+## LIT – Low Intensity (Z2, `.zwo` ~55% FTP = 170W · auf der Rolle mit 60 % planen, R-6.6)
 
 | Datei | Dauer | TSS ca. | Einsatz-Phase |
 |---|---|---|---|
@@ -20,7 +20,7 @@
 
 ---
 
-## SwSp – Sweetspot / Schwelle leicht (Z3–Z4, ~88–91% FTP = 268–278W)
+## SwSp – Sweetspot / Schwelle leicht (Z3–Z4, ~88–91% FTP = 273–282W)
 
 | Datei | Dauer | TSS ca. | Einsatz-Phase |
 |---|---|---|---|
@@ -39,7 +39,7 @@
 
 ---
 
-## MIT – Schwelle (Z4, ~101% FTP = 308W)
+## MIT – Schwelle (Z4, ~101% FTP = 313W)
 
 | Datei | Dauer | TSS ca. | Einsatz-Phase |
 |---|---|---|---|
@@ -254,9 +254,9 @@ Kleinste darstellbare Einheit: **exakt 60 Sekunden.** Alles wird auf volle Minut
 
 ---
 
-### Kraft A/B
+### Kraft L/O
 
-Seit 28.9.2026 ersetzt durch **Kraft A (Drücken) / B (Ziehen)** – Übungslisten und Progression
+Seit 29.11.2026 Hybrid **1× Kraft L (Lauf-Athletik) + 1× Kraft O (Oberkörper)** – Übungslisten und Progression
 ausschließlich in `athlete/profil.md` → Krafttraining (eine Quelle, keine Kopien).
 
 ---

@@ -4,6 +4,11 @@
 (unten unter „Widersprüche“, Stefans Antworten vom 9.12. eingearbeitet); was dadurch inhaltlich neu zu formulieren ist,
 steht unter „Inhaltliche Änderungen (Stefan 9.12.)“.*
 
+*Task 9 (10.12.2026) umgesetzt: Skill, Module, CLAUDE.md, Profil auf Verweise; Ablauf des Morgen-Check-ins steht in
+`planung/checkins/ROUTINE.md`, `planung/checkins/routine_alt.md` ist gelöscht (Zeilen I-0584 ff. bleiben als
+Herkunftsnachweis). Verschoben: R-1.4-Zonentabellen und R-6.1-Gerätedaten → `athlete/profil.md`, Warmup-Standard aus
+R-6.4 → Skill Schritt 4 (Rad-Workouts).*
+
 ## Legende
 
 **Arten:**

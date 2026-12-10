@@ -254,33 +254,60 @@ def test_verweise(tmp_path):
     assert len(v("")) == 1  # H-3.3 ohne R-3.3
 
 
+def test_verweise_erzeugte_datei(tmp_path):
+    (tmp_path / "gen.py").write_text("x")
+    v = lambda t: pruefe_verweise({"x.md": t}, tmp_path)
+    # Ausgabe eines Generators: dieselbe Zeile sagt „erzeugt“ vor dem Pfad → kein Befund
+    assert v("`python3 gen.py` erzeugt `docs/pacing.html` (nicht Teil des Builds)") == []
+    assert v("`gen.py` erzeugt `docs/pacing.html`") == []
+    # ein fehlender Generator vor „erzeugt“ wird weiter gemeldet
+    assert len(v("`fehlt.py` erzeugt `docs/pacing.html`")) == 1
+    # ohne „erzeugt“ bleibt ein fehlender Pfad ein Befund
+    assert len(v("Vollanalyse: `docs/pacing.html`")) == 1
+    assert len(v("`docs/pacing.html` wird gelesen, nichts erzeugt")) == 1
+
+
 def test_kw_hinweis():
     t = "| **Aktuelle KW** | KW50 (7. – 13. Dezember 2026) · Block 2 |"
     assert kw_hinweis(t, date(2026, 12, 9)) is None
     assert "KW50" in kw_hinweis(t, date(2026, 12, 14))
 
 
+REPO = Path(__file__).resolve().parent.parent
+
+
 def _repo(tmp_path):
+    """Kopie des echten Repos (ohne .git, node_modules, Caches) – unabhängig vom Arbeitsverzeichnis."""
     root = tmp_path / "repo"
-    for muster in GEPRUEFT + ["COACH_MEMORY_HINTERGRUND.md"]:
-        for f in Path(".").glob(muster):
-            ziel = root / f
-            ziel.parent.mkdir(parents=True, exist_ok=True)
-            shutil.copy2(f, ziel)
+    shutil.copytree(REPO, root, ignore=shutil.ignore_patterns(
+        ".git", "node_modules", "__pycache__", ".pytest_cache", ".superpowers"))
     return root
 
 
-def test_pruefe_repo_heute_rot(tmp_path):
+def test_pruefe_repo_gruen(tmp_path):
     root = _repo(tmp_path)
-    befunde, _ = pruefe_repo(root, date(2026, 12, 9))
-    def da(datei, teil):
-        return any(b.datei.endswith(datei) and teil in b.text for b in befunde)
-    assert da("SKILL.md", "FTP 305")
-    assert da("SKILL.md", "Kraft A")
-    assert da("COACH_MEMORY.md", "Kraft A")
-    assert da("kw51.md", "Kraft A")
-    assert "planung/kw50.md" in gepruefte_dateien(root, date(2026, 12, 9))
-    assert "planung/kw1.md" in gepruefte_dateien(root, date(2026, 12, 9))
+    befunde, _ = pruefe_repo(root, date.today())
+    assert befunde == [], "\n".join(str(b) for b in befunde)
+
+
+def test_gepruefte_dateien_wochenplaene(tmp_path):
+    (tmp_path / "planung").mkdir()
+    for kw in (49, 50, 1):
+        (tmp_path / "planung" / f"kw{kw}.md").write_text("## Wochenplan\n")
+    dateien = gepruefte_dateien(tmp_path, date(2026, 12, 9))
+    assert "planung/kw50.md" in dateien and "planung/kw1.md" in dateien
+    assert "planung/kw49.md" not in dateien
+
+
+def test_rot_gruen_probe(tmp_path):
+    root = _repo(tmp_path)
+    profil = root / "athlete" / "profil.md"
+    text = profil.read_text(encoding="utf-8")
+    assert "| ftp_w | 310 |" in text
+    profil.write_text(text.replace("| ftp_w | 310 |", "| ftp_w | 320 |"), encoding="utf-8")
+    befunde, _ = pruefe_repo(root, date.today())
+    dateien = {b.datei for b in befunde}
+    assert len(dateien) >= 3, dateien
 
 
 def test_main_exit_codes(tmp_path, capsys):
