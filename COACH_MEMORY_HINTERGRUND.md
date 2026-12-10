@@ -55,6 +55,15 @@ hingehören.
 Die Schwelle 6:28 bleibt im Verdacht, zu langsam zu sein (Schwellenläufe 6.11. liefen 6:10–6:20 bei HF 175–177,
 RPE 5–6). Entschieden wird das vom **5-km-Test KW05/27**, nie aus einem Trainingslauf.
 
+**überholt 10.12.2026** – R-1.6 lautete: „Schwellenpace 6:28 und LTHR 185 bleiben, bis der **5-km-Test KW05/27**
+entscheidet – die Schwelle steht im Verdacht, zu langsam zu sein, wird aber nie aus einem Trainingslauf neu gesetzt
+oder vorab korrigiert.“ Stefan, 10.12.2026: „Das Ding ist ja die Schwelle stimmt aktuell nicht und ich laufe easy
+eher nach HF Cap 165.“ Seitdem: Paces bis zum Test nur Orientierung, Lauf-Steuerung über HF (R-1.6).
+
+*Nachgeschärft 10.12.2026 (Coach, Stefan hat nicht widersprochen):* Die erste Fassung vom selben Tag „bis zum
+5-km-Test KW05/27 Paces nur als Orientierung, Lauf-Steuerung über HF“ war zu breit. Gilt für Easy, Longrun und
+gleichmäßige Abschnitte; kurze Qualitätsintervalle behalten Pace-Ziele, weil die HF dort zu träge reagiert (R-1.6).
+
 ### H-1.7 Rennpace-Ableitung vor dem Seelauf
 Vor dem Seelauf leitete der Coach aus 3×7min (mit Trabpausen, ACWR 1,7, TSB −15, 2 Tage nach 5,5h Rad) 6:50/km
 ab. Stefan lief 6:31 – der Coach lag 20 sek/km daneben.
@@ -120,6 +129,15 @@ ausgeheilt.
 
 *Seit 9.12.2026 gilt (Ruling 10.12.2026): Ziel 165–170 im Training wie im Wettkampf und im Test (Kennzahl kadenz_ziel), im Easy-Lauf steuert die HF, die Kadenz läuft automatisch mit. Die Ableitung „165–170 im Training, damit im Wettkampf ~160 steht“ ist der Stand vom 20.9.2026.*
 
+**überholt 10.12.2026** – Kennzahl `kadenz_ziel` 165–170 (gültig seit 20.9.2026). R-2.2 lautete: „Ziel **165–170** –
+im Training wie im Wettkampf und im Test (5-km-Test KW05/27: ≥ 165 halten). Nicht höher als 170 ansetzen. Pläne
+nennen nur die Zielzahl.“ Skill Schritt 4: „Kadenz-Ziel in Name **und** Zeile 1 („Kadenz 165–170 nach Gefühl“)“.
+Saisonplan: „Ziel **165–170** in **jeder** Easy-Einheit … lieber konsequent 160 als verkrampft 170“ und
+„165–170 stabil im Training“. Langfristplan: „**Kadenz in jeder Easy-Einheit.** Ziel 165–170 … erweitert das
+orthopädische Budget — wichtigster Einzelhebel“.
+*Stefan, 10.12.2026: „kadenz 170 immer das Ziel aber nicht mehr Hauptgrund“ – seitdem Ziel ~170, im Blick behalten,
+nicht mehr Hauptthema eines Laufs (R-2.2).*
+
 ### H-2.3 „Langsames Laufen ist orthopädisch teuer“ – Stefan hat recht
 Spitzenkraft pro Schritt ist langsam zwar niedriger, aber Bodenkontaktzeit und Zeit-unter-Spannung des Soleus
 steigen, und Knochenbelastung akkumuliert **hoch potenziert mit Dehnung × Zyklenzahl**. Bei ~140 spm heißt
@@ -152,6 +170,17 @@ die Outdoor-Stange fällt im Winter aus (Stefan, 29.11.: „da werde ich nicht d
 
 **Soleus-Übung nur einbeinig stehend (Stefan, 7.12.2026):** Wadenheben sitzend mit 10 kg auf den Knien ist zu leicht („fühlt sich nutzlos an“) – mit max. 10 kg kein Satz nahe am Versagen. Ersetzt durch Wadenheben gebeugtes Knie, stehend, einbeinig auf Stufe (Knie 30–40° halten). Allgemein: Mit 2 × 10 kg nur Beinübungen planen, die über Einbeinigkeit/Körpergewicht schwer genug werden.
 
+**überholt 10.12.2026** – L und O ≥48h auseinander. R-2.4 lautete: „**Kraft L hat Beine** → nicht am Vortag einer
+Qualität, ab KW51 mit Plyometrie auf frische Beine. L und O ≥48h auseinander.“ Profil: „**Planung:** L und O mit
+≥ 48h Abstand.“ Skill Schritt 4: „L und O ≥ 48h Abstand“.
+*Stefan, 10.12.2026: „egal, 24h sind auch okay“ – L und O dürfen seitdem 24 h auseinander liegen; die übrigen
+Lage-Regeln (nicht an Lauftage, nie nach langen Einheiten, Kraft L nicht am Vortag einer Qualität, Plyometrie auf
+frische Beine) gelten unverändert (R-2.4).*
+
+*Klargestellt 10.12.2026 (Coach):* „oder So; das ist die einzige Lauftag-Ausnahme“ war mehrdeutig. So ist auch am
+Longrun-Tag erlaubt, Kraft L dann später am Tag – so liefen KW50/KW51 und Stefan hat es akzeptiert; „nach langen
+Einheiten nie“ meint die lange Radeinheit (3h LIT) (R-2.4).
+
 ---
 
 ## 3. Wochenstruktur & Verfügbarkeit
@@ -180,6 +209,12 @@ einen Longrun, der nicht wächst.
 KW46 lief Easy mit 7:07–7:10 bei HF 158–161 statt im Band 7:20–7:40; der Coach machte daraus den Lernpunkt „ruhig laufen".
 Stefan: „Wenn ich unter der HF bin, wo ist das Problem?" – keins. Das Problem war die Planung: Läufe nach Dauer mit zu
 langsamer Pace geplant, aber gegen eine km-Grenze gerechnet → 1,2 km drüber.
+
+**überholt 10.12.2026** – R-3.5 lautete: „Easy und Longrun-Grundteil mit Pace **84–91 % (~7:05–7:42)**, HF-Cap 165
+entscheidet.“ Saisonplan und Langfristplan nannten fest „Easy-Tempo **7:15–7:45/km** @ HF 155–165“.
+*Stefan, 10.12.2026: „Easy Tempo wie es sinnvoll ist. Das Ding ist ja die Schwelle stimmt aktuell nicht und ich laufe
+easy eher nach HF Cap 165.“ – seitdem Easy nach HF ≤ 165, die Pace ergibt sich, das Band 84–91 % ist nur
+Planungshilfe fürs km-Budget (R-3.5).*
 
 ### H-3.7 Test KW40 am Donnerstag (Stefan, 1.10.2026)
 Der KW40-Test am Donnerstag nach der Arbeit: 3min gut (441W), die 10min nach 2min abgebrochen – „mental zu
@@ -378,6 +413,17 @@ Beide Wintertests scheiterten am Pacing, nicht an der Form – KW40 die 10min na
 
 **Zustellweg bis 17.10.2026** – intervals.icu → **Garmin Connect → Tacx-App** (Schritte, Balkengrafik, Startknopf kommen an) und intervals.icu → **COROS** (Pace 3, DURA). Regeln daraus:
 
+**überholt 10.12.2026** – R-6.12 Regel 4 lautete: „**Workout mit `freeride`-Schritten → Tacx-App fährt das ganze
+Workout ohne ERG** (getestet 30.9.2026, 2:30-min-Testworkout): Stufen werden angezeigt, geregelt wird nicht, die Watt
+folgen dem Gang.“ Für MyWhoosh galt das als ungeprüft (Skill-Modul FTP-Test: „in MyWhoosh ungeprüft, vor dem Test
+KW05/27 mit Stefan klären“).
+*Stefan, 10.12.2026: „ja tut es und dann zählt die reale Strecke“ – `freeride` schaltet auch in MyWhoosh das ERG ab,
+dann zählt das Streckenprofil (Sim-Modus).*
+
+*Coach, 10.12.2026: Welchen Wert MyWhoosh aus einem Wattbereich hält, ist nicht geprüft – eine Rolle im ERG kann nur
+einen Wert halten, angeblich das untere Ende oder die Mitte, eine Quelle gibt es nicht. Deshalb gehen Indoor-Workouts
+als fester Wert über `workout_steps` (ein `power_pct`), nicht als Bereich (R-6.12 Regel 5).*
+
 ### H-6.13 intervals.icu-Fallen – Belege
 **falscher Stand, korrigiert 9.12.2026** – **Korridor ist Standard, überall** (Stefan, 21.9.2026) → dafür die **Description-Route** (`- 70m 52-69%`).
 
@@ -426,3 +472,20 @@ vorhandene Logik ohnehin schon aussortiert.
 - **ERG + Korridor:** Hält die Rolle bei einem Wattbereich den Mittelwert oder rampt sie über das Intervall
   hoch? Stefan schaut bei der ersten ERG-Einheit aufs Display. Rampt sie → Indoor-Einheiten auf feste Zielwerte,
   outdoor bleibt Korridor.
+
+**überholt 10.12.2026** – R-7.10 lautete: „Indoor (Rolle/ERG) Intervalle mit **festem Wert = Mitte des
+Zielbereichs**“ (z.B. HIT_EB 106–112 % → Mitte 109 %); gleich in R-6.13 und Skill Schritt 4 („Indoor: fester Wert =
+Mitte des Zielbereichs“).
+*Stefan, 10.12.2026: „leicht oberhalb der Mitte ist gut“ – seitdem fester Wert leicht oberhalb der Mitte
+(HIT_EB → ~110 % = 341W bei FTP 310).*
+
+---
+
+## 8. Offene Punkte
+
+### H-8.1 Flache Strecke in MyWhoosh
+**überholt 10.12.2026** – R-8.1 fragte: „Offen: bietet MyWhoosh eine flache Route oder einen Modus ohne
+Geländesimulation? Vor dem Test KW05/27 klären und in die Description schreiben.“
+*Stefan, 10.12.2026: „ja tut es und dann zählt die reale Strecke“ (freeride schaltet ERG ab) und zur flachen Strecke
+„ja bestimmt“ – ein Modus ohne Geländesimulation ist damit nicht der Weg, offen bleibt nur die Auswahl der konkreten
+flachen Strecke (R-8.1).*

@@ -1,6 +1,6 @@
 # Langfristiger Entwicklungsplan – Stefan
 
-*Erstellt: April 2026 · Überarbeitet: 21. September 2026 (Wintersaison-Ausrichtung)*
+*Erstellt: April 2026 · Überarbeitet: 21. September 2026 (Wintersaison-Ausrichtung) · aktualisiert 10. Dezember 2026 (Stefans Entscheidungen)*
 *Kein Ablaufdatum – wird bei wesentlichen Veränderungen aktualisiert*
 
 ---
@@ -19,11 +19,10 @@ Bis September 2026 war Laufen die zweite Sportart, die nebenher lief. Ab Winter 
 
 ## Mehrjährige FTP-Entwicklung
 
-⚠️ **Baseline-Reset September 2026:** Die 305W stammen vom 4iiii am alten Rad (Test 4.4.2026). Seit dem Setup-Wechsel (Tarmac SL8 / Cybrei / XCadey) ist die Messquelle eine andere. Der KW40-Test setzt den neuen Nullpunkt — alle Zielwerte unten beziehen sich ab dann auf diese Baseline.
+⚠️ **Baseline-Reset September 2026:** Seit dem Setup-Wechsel (Tarmac SL8 / Cybrei / XCadey) ist die Messquelle eine andere; ältere Werte vom 4iiii sind nicht vergleichbar (Verlauf in `athlete/fortschritt.md`). Der KW40-Test hat den neuen Nullpunkt gesetzt — alle Zielwerte unten beziehen sich auf diese Baseline, der aktuelle FTP-Wert steht in `athlete/profil.md` → Kennzahlen.
 
 | Zeitpunkt | FTP-Ziel | Anmerkung |
 |---|---|---|
-| Frühjahr 2026 | 305W (4iiii) | historisch, nicht mehr vergleichbar |
 | **KW40 2026** | **300W** (Baseline neu) | erster Test am XCadey · Form bei CTL 27, nicht Potenzial · 10min geschätzt |
 | März 2027 | **+8–12% über Baseline → ~325–335W** | nach dem Winterblock |
 | Herbst 2027 | +12–18% über Baseline | nach zweitem Aufbaujahr |
@@ -38,7 +37,7 @@ Bis September 2026 war Laufen die zweite Sportart, die nebenher lief. Ab Winter 
 | Zeitpunkt | Ziel | Volumen |
 |---|---|---|
 | 2026 ✅ | Erster 10km-Wettkampf: **1:05:08 / 6:31/km** (20.9., PR −6:20) | ~6,5 km/Woche |
-| **Winter 26/27** | **10km sub-60 (5:59/km)** · Kadenz 165–170 stabil · 5km <28:30 | **28–32 km/Woche** |
+| **Winter 26/27** | **10km sub-60 (5:59/km)** · Kadenz ~170 stabil · 5km <28:30 | **28–32 km/Woche** |
 | 2027 | 10km <57:00 · erster Halbmarathon optional | 32–38 km/Woche |
 | Langfristig | Triathlon-Option (Olympic) oder eigenständige Laufrennen | 35–40 km/Woche |
 
@@ -65,11 +64,11 @@ Tibia- und Achillessehnenbelastung skalieren mit dem Tempo (Achillessehnenkräft
 
 | Regel | Begründung |
 |---|---|
-| **Kein langsames Trotten.** Easy = 7:15–7:45/km @ HF 155–165 | briskes Ende des Bandes, kürzere Kontaktzeit |
-| **Kadenz in jeder Easy-Einheit.** Ziel 165–170 · Rückmeldung nach Gefühl (Stefan, 24.9.) | erweitert das orthopädische Budget — wichtigster Einzelhebel |
+| **Kein langsames Trotten.** Easy nach HF ≤ 165 (Easy-Cap), Pace ergibt sich (Band HF 155–165, R-3.5) | briskes Ende des HF-Bandes, kürzere Kontaktzeit |
+| **Kadenz ~170** – läuft automatisch, im Blick behalten (Abfall bei langen/schnellen Läufen), aber nicht mehr Hauptthema eines Laufs · Rückmeldung nach Gefühl (Stefan, 24.9. / 10.12., R-2.2) | erweitert das orthopädische Budget |
 | **Aerobes Volumen kommt vom Rad** | null Impact, und es dient ohnehin dem FTP-Ziel |
-| **Jeder Lauf hat einen Zweck** — Qualität, Longrun, Kadenz-Easy. Keine Füllkilometer | Volumen ohne Zweck kostet Gewebe ohne Ertrag |
-| **1× Kraft L + 1× Kraft O pro Woche** mit Läufer-Beinübungen (Soleus-Wadenheben gebeugtes Knie, einbeinige RDL, Split Squat, Copenhagen) | Gewebetoleranz bei 94 kg + Laufstil |
+| **Jeder Lauf hat einen Zweck** — Qualität, Longrun, Easy nach HF. Keine Füllkilometer | Volumen ohne Zweck kostet Gewebe ohne Ertrag |
+| **1× Kraft L + 1× Kraft O pro Woche** mit Läufer-Beinübungen (Wadenheben gestreckt und gebeugtes Knie einbeinig, einbeinige RDL, Hip Thrust, Copenhagen Plank, Monster Walks; ab KW51 Plyometrie – `athlete/profil.md` → Krafttraining) | Gewebetoleranz bei 94 kg + Laufstil |
 | **+10%-Regeln**: Wochenkilometer max. +10%/Woche, längster Lauf max. +10% gegenüber den letzten 30 Tagen | einzige belastbare Volumen-Leitplanke |
 | **Schuhrotation**, gedämpfte Trainingsschuhe bei 94 kg, Kilometerstand im Blick | Materialermüdung ist bei hohem Körpergewicht früher relevant |
 
@@ -99,38 +98,24 @@ Tibia- und Achillessehnenbelastung skalieren mit dem Tempo (Achillessehnenkräft
 
 ---
 
-## Leistungsmessung: zwei Radquellen getrennt halten
+## Leistungsmessung: zwei Radquellen
 
-Seit September 2026 gibt es zwei Leistungsquellen, die **nicht** vergleichbar sind:
+Seit September 2026 gibt es zwei Leistungsquellen:
 
 | Ort | Rad | Quelle |
 |---|---|---|
 | Outdoor | S-Works Tarmac SL8 | XCadey Spindle-Powermeter |
 | Indoor | Canyon Aeroad (ohne PM) | Tacx Flux S (Rollenleistung) |
 
-Direktantriebs-Rollen lesen typischerweise 2–5% unter Kurbel-/Spindelmessern (Antriebsstrangverluste), der Flux S hat ±3% Toleranz, dazu kommt die andere Sitzposition. Realistischer Gesamtversatz: 5–15%.
+**Offset Rolle ÷ XCadey = 1,00** (gemessen im Test KW48, 29.11.2026 – R-6.8): Indoor-Zielwatt = XCadey-Zielwatt,
+keine Umrechnung, keine Doppelkorridore. Nur unter 150W liest die Rolle ~5 % höher. Die frühere Erwartung eines
+Versatzes von 5–15 % ist damit überholt (Verlauf: `COACH_MEMORY_HINTERGRUND.md` H-6.8, H-6.11).
 
-**Vorgehen (Stefans Entscheidung 21.9.2026) — bewusst pragmatisch:**
-Der FTP-Test läuft **indoor auf der Rolle mit dem S-Works**. Das Rad wird für den Test einmalig
-aufgespannt, der XCadey zeichnet parallel zur Tacx-Leistung auf. Ergebnis aus einer einzigen Einheit:
-
-1. **FTP = XCadey-10min × 0,90** → der eine gültige FTP-Wert, für draußen wie drinnen.
-2. **Offset-Faktor** = Tacx-Ø ÷ XCadey-Ø über dieselben 10min → daraus die Indoor-Zielwatt für die
-   normalen Rolleneinheiten auf dem Aeroad (dort misst nur die Tacx).
-
-**Ein FTP-Wert, ein Korrekturfaktor.** Keine zwei parallel gepflegten FTPs — dafür ist der Ertrag zu klein.
-
-**Aufzeichnung am Testtag (Stefans Setup, 21.9.2026):**
-**XCadey → COROS DURA** · **Rolle → Tacx-App**. Zwei Aufzeichnungen derselben Fahrt, daraus der
-Vergleich der 10min-Mittelwerte. Die DURA ist die maßgebliche Datei (XCadey = Referenzmessgerät),
-die Tacx-Aufzeichnung dient nur dem Faktor.
-⚠️ **Doppelzählung vermeiden:** Laden beide Quellen hoch, liegt dieselbe Fahrt zweimal in intervals.icu
-und CTL/ATL zählen doppelt. Eine der beiden löschen oder von der Belastungsrechnung ausnehmen —
-behalten wird die DURA-Datei.
-**Modus am Testtag (entschieden, Stefan 24.9.2026):** Tarmac (S-Works SL8) mit XCadey auf den Flux,
-**kein ERG** – Level-/Standardmodus, geschaltet wird am Tarmac, die Intensität kommt von den Beinen.
-Das progressive Warmfahren in 5-min-Stufen (~50/60/70/80% FTP) liefert zusätzliche Offset-Punkte bei
-niedriger Last – so zeigt sich, ob der Versatz mit der Intensität schwankt.
+**FTP-Test (Stefans Entscheidung 21.9./24.9.2026, Setup R-6.11):** indoor auf der Rolle mit dem Tarmac (S-Works SL8)
+und XCadey, **kein ERG** – geschaltet wird am Tarmac, die Intensität kommt von den Beinen. In MyWhoosh schalten
+`freeride`-Schritte das ERG ab, dann zählt das reale Streckenprofil → flache Strecke (R-6.9, R-8.1).
+**Nur eine Datei:** XCadey → COROS DURA, keine Parallelaufzeichnung (seit 29.11.2026 – eine zweite Datei verdoppelt
+die Load). **FTP = XCadey-10min × 0,90** → der eine gültige FTP-Wert, für draußen wie drinnen.
 
 **Testbedingungen konstant halten** (sonst ist die nächste Messung nicht vergleichbar): immer indoor
 auf der Rolle mit dem S-Works, Ventilator an, 20min Warmfahren, XCadey vor dem Start nullen, Tacx-Spindown

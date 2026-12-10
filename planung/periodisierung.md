@@ -11,10 +11,10 @@ Der Winter ist der einzige Abschnitt im Jahr, in dem das gleichzeitig geht — i
 
 | Ziel | Startwert (21.9.2026) | Ziel März 2027 |
 |---|---|---|
-| **FTP** | wird KW40 neu gemessen (XCadey) | **+8–12%** über die KW40-Baseline |
+| **FTP** | Baseline KW40: **300W** (XCadey, 1.10.2026) · seit 29.11.2026 **FTP 310W** (Modellwert aus dem Test KW48) | **+8–12%** über die KW40-Baseline |
 | **10 km Laufen** | 1:05:08 · 6:31/km | **sub-60:00 · 5:59/km** |
 | **Laufvolumen** | ~6,5 km/Woche (Schnitt 2026) | **28–32 km/Woche** gehalten |
-| **Laufkadenz** | 140 gewohnt / 154 im Wettkampf | **165–170 stabil im Training** |
+| **Laufkadenz** | 140 gewohnt / 154 im Wettkampf | **~170** – läuft automatisch, im Blick behalten, nicht mehr Hauptthema (R-2.2) |
 | **CTL** | 23,3 | ~~60–68~~ **~50 Ende Januar, ~55–58 Ende Februar** (nach 11 Tagen Urlaub ohne Rad, Stand 29.11.) |
 | **Wochenvolumen** | ~3,2h (letzte 4 Wochen) | **9–10h** |
 | **Prozess** | 4 Wochen Ausfall 2026 durch Infekte | **≤1 ungeplant verlorene Woche pro Quartal** |
@@ -25,7 +25,7 @@ Der Winter ist der einzige Abschnitt im Jahr, in dem das gleichzeitig geht — i
 |---|---|---|---|---|---|
 | **Nullpunkt** | KW40 | 28.9.–4.10. | 🔬 FTP-Test auf der Rolle ✅ **300W** | ~195 | 70:30 |
 | **Rampe** | KW41–43 | 5.–25.10. | Volumen 5→7h · Kadenz-Projekt · Laufen nur Easy · Rad-SwSp ab KW42 | 170 / 294 / 327 | 70:30 |
-| **Entlastung** | KW44 | 26.10.–1.11. | −40% · Kadenz-Easy | ~194 | 70:30 |
+| **Entlastung** | KW44 | 26.10.–1.11. | −40% · nur Easy-Läufe | ~194 | 70:30 |
 | **Block 1 · Schwelle** | KW45–47 | 2.–22.11. | Rad SwSp/KA · 1× Lauf-Schwelle · Longrun wächst | 340 / 370 / 400 | 65:35 |
 | **Entlastung** | KW48 | 23.–29.11. | −50% · 🔬 FTP-Test So 29.11. (vorgezogen) | ~200 | 65:35 |
 | **Block 2 · VO2max** | KW49–52 | 30.11.–26.12. | Rad HIT_EB/IE · Lauf-Intervalle · 9–10h erreicht · **KW52 = 4. Belastungswoche bis Sa 26.12.** (Stefan, 29.11.) | 420 / 440 / 460 / ~410 | 60:40 |
@@ -46,12 +46,12 @@ Der Winter ist der einzige Abschnitt im Jahr, in dem das gleichzeitig geht — i
 
 Werktags max. 90 min (Ausnahme 2h), Wochenende trägt die langen Einheiten. Vor oder nach der Arbeit — Slot wird in der Wochenplanung festgelegt.
 
-**🎯 Kern-Einheiten (Stefan, 24.9.):** Rad-Qualität (Di) · Lauf-Qualität (Fr, bis KW44 Kadenz-Easy) · eine lange Einheit am Wochenende (Sa oder So). Kern wird bei Ausfall verschoben, alles andere ist flexibel und entfällt ersatzlos. Die Wochen-Retro bewertet, ob der Kern steht – nicht die TSS-Quote.
+**🎯 Kern-Einheiten (Stefan, 24.9.):** Rad-Qualität (Di) · Lauf-Qualität (Fr) · eine lange Einheit am Wochenende (Sa oder So). Kern wird bei Ausfall verschoben, alles andere ist flexibel und entfällt ersatzlos. Die Wochen-Retro bewertet, ob der Kern steht – nicht die TSS-Quote.
 
 | Tag | Einheit | Dauer | Charakter |
 |---|---|---|---|
-| Mo | 🏃 Easy-brisk + Kadenz-Fokus · + 💪 Kraft O | 45–60min + 30min | niedrig |
-| Di | 🚴 **Rad-Qualität** (indoor wenn Wetter schlecht) | 75–90min | **hoch** |
+| Mo | 🏃 Easy-brisk · + 💪 Kraft O | 45–60min + 30min | niedrig |
+| Di | 🚴 **Rad-Qualität** (Nov–Feb indoor, R-6.7) | 75–90min | **hoch** |
 | Mi | 🏃 Easy-brisk + 6 Steigerungen | 45–50min | niedrig |
 | Do | Ruhetag | – | – |
 | Fr | 🏃 **Lauf-Qualität** (Schwelle/Intervalle) | 60–70min | **hoch** |
@@ -68,12 +68,12 @@ Von 6,5 auf 30 km/Woche ist eine Vervierfachung. Sie hält nur mit harten Obergr
 |---|---|
 | Wochenkilometer-Zuwachs | **max. +10% pro Woche**, Entlastungswoche −30% |
 | Längster Einzellauf | **max. +10% gegenüber den letzten 30 Tagen** → 10 km (Sept) → ~15–16 km (Feb) |
-| Easy-Tempo | **7:15–7:45/km @ HF 155–165** — briskes Ende, nie langsames Trotten |
-| Kadenz | Ziel **165–170** in **jeder** Easy-Einheit · Rückmeldung **nach Gefühl** (Stefan, 24.9.) — schneller, kürzere Schritte, kein Metronom · lieber konsequent 160 als verkrampft 170 |
+| Easy-Tempo | **nach HF ≤ 165 (Easy-Cap), Pace ergibt sich** (Band HF 155–165, R-3.5) — nie langsames Trotten |
+| Kadenz | Ziel **~170** – läuft automatisch, im Blick behalten (Abfall bei langen/schnellen Läufen), aber nicht mehr Hauptgrund/Hauptthema eines Laufs (Stefan, 10.12.) · Rückmeldung **nach Gefühl** (Stefan, 24.9.) — kein Metronom (R-2.2) |
 | Kraft | **1× Kraft L + 1× Kraft O** (Oberkörper-Aufbau + Läufer-Beinübungen) · Programm in `athlete/profil.md` |
-| Qualität | **max. 1×/Woche** bis KW47, ab KW49 zusätzlich Intervalle im Longrun |
+| Qualität | **1 Lauf-Qualität pro Woche** (Kern), dazu Intervalle im Longrun |
 
-**Warum kein langsames Trotten:** Bei niedriger Kadenz und 94 kg steigen Bodenkontaktzeit, Bremsimpuls und Biegemoment auf die Tibia — langsam bei 140 spm ist der teuerste Laufmodus. Bei 165 spm wird dieselbe Einheit zur billigsten. Details → `planung/langfristplan.md`, Abschnitt Laufbelastungs-Budget.
+**Warum kein langsames Trotten:** Bei niedriger Kadenz und 94 kg steigen Bodenkontaktzeit, Bremsimpuls und Biegemoment auf die Tibia — langsam bei 140 spm ist der teuerste Laufmodus. Bei ~170 spm wird dieselbe Einheit zur billigsten. Details → `planung/langfristplan.md`, Abschnitt Laufbelastungs-Budget.
 
 ## Radaufbau
 
@@ -85,7 +85,7 @@ Von 6,5 auf 30 km/Woche ist eine Vervierfachung. Sie hält nur mit harten Obergr
 | Block 3 KW02–04 | Volumen-Peak · SwSp + KA · lange Einheiten 3–3,5h |
 | Block 4 KW06–08 | Over-Under · MIT 4×16 · Schwellenausdauer |
 
-**Leistungsmessung:** FTP-Test läuft indoor auf der Rolle mit dem S-Works, XCadey zeichnet parallel mit → ein FTP-Wert (XCadey) + ein Offset-Faktor für die Tacx. Die normalen Rolleneinheiten auf dem Aeroad laufen über den Faktor. Rollen- und XCadey-Watt im Training nie gegeneinander vergleichen. Details → `langfristplan.md`, Abschnitt Leistungsmessung.
+**Leistungsmessung:** FTP-Test läuft indoor auf der Rolle mit dem Tarmac (S-Works) und XCadey, **nur eine Datei** XCadey → DURA (R-6.11) → ein FTP-Wert für draußen und drinnen. Offset Rolle ÷ XCadey = 1,00 (R-6.8) → die Rolleneinheiten auf dem Aeroad laufen mit denselben Watt, keine Umrechnung. Fortschritt trotzdem immer Quelle gegen sich selbst. Details → `langfristplan.md`, Abschnitt Leistungsmessung.
 
 ## Testfenster
 
@@ -94,11 +94,11 @@ Von 6,5 auf 30 km/Woche ist eine Vervierfachung. Sie hält nur mit harten Obergr
 | Test | KW | Zweck |
 |---|---|---|
 | 🔬 FTP #1 (Baseline) | **KW40** · Do 1.10. ✅ | **300W** (3min 441W gemessen, 10min geschätzt) · Offset Tacx ÷ XCadey ≈ 1,0 |
-| 🔬 FTP #1b | **KW48** · So 29.11. ✅ | 10min **331W** gefahren, aber unterpaced (letzte 2min 390W) → **FTP 310W** gesetzt (Erwartungsbereich 303–310W, oberes Ende; Stefan 29.11.: nicht nachtesten, in KW01 bestätigen). Offset Rolle ÷ XCadey = 1,00 bestätigt |
+| 🔬 FTP #1b | **KW48** · So 29.11. ✅ | 10min **331W** gefahren, aber unterpaced (letzte 2min 390W) → **FTP 310W** gesetzt (Erwartungsbereich 303–310W, oberes Ende; Stefan 29.11.: nicht nachtesten, im nächsten Test bestätigen – KW05/27, wegen Urlaub nicht KW01). Offset Rolle ÷ XCadey = 1,00 bestätigt |
 | 🔬 5km-Zeitfahren | **KW05/27** · Sa 6.2. | Zwischenstand Laufen · Ziel <28:30 · verschoben aus KW01 wegen Urlaub (Stefan, 29.11.) |
 | 🔬 FTP #2 | **KW05/27** · So 7.2. | bestätigt die 310W (10min ≥ 344W) · Ende der Entlastung, nach Block 2 + Block 3 · verschoben aus KW01: 3 Tage nach 11 Tagen ohne Rad wäre der Wert zu tief ausgefallen (Stefan, 29.11.) |
 | 🔬 FTP #3 | **KW09/27** · Sa 6. oder So 7.3. | Abschluss Winter · Ziel +8–12% über Baseline → ~325–335W |
-| 🏁 10km-Benchmark | **KW09/27** | Ziel sub-60 · **als eigener Zeitlauf auf Standardstrecke** (kein Lauf-Event geplant) |
+| 🏁 10km-Benchmark | **KW09/27** | Ziel sub-60 · **als eigener Zeitlauf auf Standardstrecke** (im Winter kein Lauf-Event; Wings for Life World Run erst KW18/27) |
 | 📈 Pace bei HF 160 | **laufend** | kein eigener Test mehr (Stefan, 26.10.2026) – Dashboard-Chart wertet jeden Easy-Lauf aus (HF 157–163, ab Min 10, ohne Pendelläufe) |
 
 ## Was den Plan kippen darf (und was nicht)
@@ -109,17 +109,17 @@ Von 6,5 auf 30 km/Woche ist eine Vervierfachung. Sie hält nur mit harten Obergr
 - **Volle Arbeitswoche** → Qualität hat Vorrang vor Volumen. Erst der lange Ausdauerblock fällt, dann die Easy-Einheit, zuletzt die Qualität.
 - **Nicht kippen darf:** die Entlastungswoche. Sie wird nie „genutzt", weil es gerade gut läuft.
 
-## Rahmenbedingungen (Stand 21.9.2026)
+## Rahmenbedingungen (Stand 10.12.2026)
 
 | | |
 |---|---|
-| **Events** | 🏔️ **Hauptevent 2027: L'Étape du Tour, So 11.7.2027** (angemeldet, 23.10.2026) · Ötztaler 2027 nur Verlosung · Winter bleibt ohne Zielrennen, Lauf-Benchmarks als eigene Zeitläufe · Details `athlete/profil.md` → Event-Kalender |
+| **Events** | 🏔️ **Hauptevent 2027: L'Étape du Tour, So 11.7.2027** (angemeldet, 23.10.2026) · 🏃 **Wings for Life World Run München, So 9.5.2027 (KW18)**, B-Event Laufen, angemeldet · Ötztaler 2027 nur Verlosung · Winter bleibt ohne Zielrennen, Lauf-Benchmarks als eigene Zeitläufe · Details `athlete/profil.md` → Event-Kalender |
 | **Kraft** | 2 KH bis 10 kg, Bänder, alles zuhause · **1× Kraft L (Lauf-Athletik) + 1× Kraft O (Oberkörper)** – Hybrid seit 29.11.2026 |
 | **Schuhe** | zwei Paar im Wechsel, je ~200 km · reichlich Reserve (bei 94 kg ~500–700 km pro Paar) |
-| **Indoor** | Canyon **ohne Schaltung → ERG**. **Nur noch Tacx-App** (seit 1.10.2026). Strukturierte Intervalle inkl. 30/30 laufen dort seit Jahren — keine Sonderregeln bei den Workout-Formaten. **Max. 4h am Stück.** |
-| **Workout-Zustellung** | Planung läuft über **intervals.icu** → synct automatisch zu **Garmin Connect** und **COROS**. Damit landen Einheiten auf **COROS Pace 3** (Lauf) und **COROS DURA** (Rad). Über Garmin Connect kommen sie auch in der **Tacx-App** an (verifiziert 21.9.) |
-| **Outdoor im Winter** | **selten** — nur Wochenende oder Urlaub. Nov–Feb ist faktisch Rolle. Lange Einheiten am Wochenende laufen deshalb überwiegend indoor |
+| **Indoor** | Canyon **ohne Schaltung → ERG**. Indoor-App **MyWhoosh** (seit 17.10.2026, Tacx-App raus – R-6.1). Strukturierte Intervalle inkl. 30/30 in ERG — keine Sonderregeln bei den Workout-Formaten (R-6.2). **Max. 4h am Stück.** |
+| **Workout-Zustellung** | Planung läuft über **intervals.icu** → **MyWhoosh** (indoor) und → **COROS** (**Pace 3** Lauf, **DURA** Rad) – R-6.12 |
+| **Outdoor im Winter** | **Nov–Feb Rolle** — alle Radeinheiten, auch die langen am Wochenende; outdoor nur, wenn Stefan es ansagt, dann max. ~1h45 (R-6.7) |
 | **Trainingstage** | **5–6/Woche** |
-| **Testaufbau** | **entschieden (24.9.)**: Tarmac mit XCadey auf den Flux, kein ERG (Level-/Standardmodus), XCadey → DURA + Tacx-App parallel → FTP + Offset-Faktor aus einer Einheit · alle Wintertests identisch |
+| **Testaufbau** | **entschieden (24.9.)**: Tarmac mit XCadey auf den Flux, kein ERG (MyWhoosh `freeride`, flache Strecke – R-6.9, R-8.1), **nur eine Datei** XCadey → DURA, keine Parallelaufzeichnung · Offset 1,00 fest (R-6.8) · alle Wintertests identisch (R-6.11) |
 | **Gewicht** | Stefans Einordnung: ggf. Richtung 90 kg, darunter nicht · unterstützender Faktor, kein Coach-Ziel |
 | **Infekte** | kein erkennbares Muster → nur strukturelle Prävention (siehe `langfristplan.md`) · Vitamin-D-Messung: von Stefan verneint, Thema erledigt |

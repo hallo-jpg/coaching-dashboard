@@ -2,7 +2,7 @@
 
 *Führende Quelle für alles, was der Coach über Stefan gelernt hat oder was Stefan korrigiert hat und das nicht aus
 den Daten oder der allgemeinen Methodik folgt. Gilt in jeder Session – lokal wie in der Claude-App. Stand:
-9. Dezember 2026.*
+10. Dezember 2026.*
 
 **Leseregel:** Ist die Anwendung einer Regel nicht eindeutig – und bei jeder Korrektur durch Stefan – den
 Hintergrund lesen: `COACH_MEMORY_HINTERGRUND.md`, gleiche Nummer (R-1.3 → H-1.3).
@@ -62,9 +62,11 @@ Max-Test – R-1.1). HF-Obergrenzen in Rennplänen nie unter 185.
 3min → 114–119% (5:25–5:40) · 4min → 110–115% (5:37–5:52) · 5–6min → 106–112% (5:47–6:06) · ab 8min → 105–108%.
 `get_pace_curve` ist nur **Plausibilitätscheck**, nicht Quelle: eine Zielpace schneller als der 1,5-km-Bestwert
 (aktuell 5:27/km) ist zu schnell; langsamer als die 5-km-Bestpace ist zu langsam.
-Schwellenpace 6:28 und LTHR 185 bleiben, bis der **5-km-Test KW05/27** entscheidet – die Schwelle steht im Verdacht,
-zu langsam zu sein, wird aber nie aus einem Trainingslauf neu gesetzt oder vorab korrigiert. Bis dahin die
-Schwellenläufe je Intervall beobachten (Pace/HF/RPE); Start der Intervalle trotzdem nicht schneller als Plan.
+**Schwellenpace 6:28 stimmt laut Stefan aktuell nicht (10.12.2026)** – bis zum 5-km-Test KW05/27 Easy, Longrun und gleichmäßige Abschnitte nach HF (Pace nur Orientierung); kurze Qualitätsintervalle (VO2max, Schwelle, Steigerungen) behalten Pace-Ziele, kalibriert an den letzten echten Daten (Pace/HF/RPE je Intervall,
+Plausibilitätscheck `get_pace_curve`), weil die HF dort zu träge reagiert. Neu setzen nach dem Test; bis dahin
+bleiben Schwellenpace 6:28 und LTHR 185 als Kennzahl stehen – nie aus einem Trainingslauf neu setzen oder vorab
+korrigieren. Die Schwellenläufe je Intervall
+beobachten (Pace/HF/RPE); Start der Intervalle trotzdem nicht schneller als Plan.
 **Warum:** Die Zone war richtig, falsch war das langsame Ende für 3-min-Intervalle – Zielpaces aus der Pace-Kurve
 wären ein Workaround für eine vermutlich zu langsame Schwelle (Stefan hat widersprochen).
 → H-1.6
@@ -164,14 +166,15 @@ ausgehen, wenn nichts erwähnt wird.
 **Warum:** Wade und Nacken sind okay, und Stefan meldet Beschwerden selbst.
 → H-2.1
 
-### R-2.2 Kadenz: Ziel 165–170 im Training, Rückmeldung nach Gefühl
+### R-2.2 Kadenz: Ziel ~170, läuft automatisch – im Blick behalten, nicht mehr Hauptthema eines Laufs
 **Anwenden:**
-- Ziel **165–170** – im Training wie im Wettkampf und im Test (5-km-Test KW05/27: ≥ 165 halten). Nicht höher als
-  170 ansetzen. Pläne nennen nur die Zielzahl.
+- **Ziel ~170 – läuft automatisch, im Blick behalten (Abfall bei langen/schnellen Läufen), aber nicht mehr
+  Hauptgrund/Hauptthema eines Laufs** (Stefan, 10.12.2026: „kadenz 170 immer das Ziel aber nicht mehr Hauptgrund“;
+  erreicht seit 9.12.2026). Gilt im Training wie im Wettkampf und im Test (5-km-Test KW05/27: nicht unter 165
+  fallen). Nicht höher als 170 ansetzen. Kein Lauf bekommt die Kadenz als Zweck oder Aufgabe – Pläne nennen höchstens
+  die Zielzahl als Erinnerung in Zeile 1. Nicht mehr in jedem Check-in nach Kadenz fragen.
 - **Werkzeug nach Gefühl** (Stefan, 24.9.2026) – schneller laufen, bewusst kurze Schritte, hohe Frequenz. Kein
   Metronom, keine Musik, kein Kadenzalarm vorschreiben.
-- Kadenz gilt als erreicht (Stefan, 9.12.2026) – im Kopf behalten, auf Abfall bei langen und schnellen Läufen
-  achten. Nicht mehr in jedem Check-in nach Kadenz-Fokus fragen.
 - Im Easy-Lauf steuert die HF; die Kadenz läuft automatisch mit (~170) – auf Abfall bei langen, schnellen und müden
   Läufen achten (Ermüdung, Tempo/Wettkampf). Es geht um Stabilität über die ganze Dauer, auch im Longrun, nicht um
   eine höhere Zahl. Im Wettkampf kein Zahlenjagen, aber ein Cue alle 2–3 km („kürzere Schritte, Fuß unter den
@@ -182,7 +185,8 @@ wurde schon zweimal falsch kalibriert.
 → H-2.2
 
 ### R-2.3 „Langsames Laufen ist orthopädisch teuer“ – die fünf Regeln
-**Anwenden:** (1) Kein langsames Trotten; Easy = ~7:05–7:42/km @ HF 155–165, die HF steuert (R-3.5). (2) Im Easy-Lauf
+**Anwenden:** (1) Kein langsames Trotten; Easy nach HF 155–165 (Cap 165), die Pace ergibt sich – Easy-Band
+~7:05–7:42/km nur als Planungshilfe (R-3.5). (2) Im Easy-Lauf
 steuert die HF; die Kadenz läuft automatisch mit (~170) – auf Abfall bei langen, schnellen und müden Läufen achten
 (R-2.2). (3) Aerobes Volumen kommt vom Rad. (4) Jeder Lauf hat einen Zweck – keine Füllkilometer. (5) 1× Kraft L
 + 1× Kraft O pro Woche (Kraft L enthält die Läufer-Übungen für Wade und Hüfte, R-2.4).
@@ -207,10 +211,12 @@ hoch potenziert mit Dehnung × Zyklenzahl – Stefan hat recht.
   stehend, einbeinig auf Stufe, Knie 30–40° halten – nicht sitzend mit KH auf den Knien; Stefan, 7.12.2026).
 - Lage **jeder Kraft (L und O)**: an eine lockere Radeinheit hängen, **nicht an einen Lauftag** – nach einem Lauf am
   Nachmittag ist Stefan hungrig und müde und isst erst, die Kraft fällt dann aus (1.11.2026). Nach langen Einheiten
-  nie (nach 3h LIT keine Kraft, Stefan 16.11.2026) – dann lieber an einen kurzen Lauftag (Mi nach Easy 30min ist für
-  Stefan ok) oder So; das ist die einzige Lauftag-Ausnahme.
+  nie (nach 3h LIT keine Kraft, Stefan 16.11.2026; gemeint sind lange Radeinheiten, nicht der Longrun) – dann lieber
+  an einen kurzen Lauftag (Mi nach Easy 30min ist für Stefan ok) oder So. **So auch am Longrun-Tag erlaubt, Kraft L
+  dann später am Tag** (Praxis KW50/KW51, von Stefan akzeptiert). Einzige Lauftag-Ausnahmen: kurzer Lauftag, So.
 - **Kraft O hat keine Beine** → darf an den Vortag einer Lauf-Qualität. **Kraft L hat Beine** → nicht am Vortag
-  einer Qualität, ab KW51 mit Plyometrie auf frische Beine. L und O ≥48h auseinander.
+  einer Qualität, ab KW51 mit Plyometrie auf frische Beine. **L und O dürfen 24 h auseinander liegen** (Stefan,
+  10.12.2026: „egal, 24h sind auch okay“).
 - **Plyometrie und Laufvolumen nie gleichzeitig steigern:** Steigerung der Plyometrie erst, wenn die Wochen-km eine
   Woche flach bleiben – Programm und Start KW51: `athlete/profil.md` → Krafttraining (Plyometrie).
 - Zustellung als `WeightTraining`-Einheit mit vollständiger Übungsliste als **Text** in intervals.icu – Stefan liest
@@ -266,10 +272,12 @@ sonst sieht es aus wie vergessen.
 **Warum:** Bei einer Wochengrenze von 17 km bedeuten 4 Läufe Ø 4,3 km und einen Longrun, der nicht wächst.
 → H-3.4
 
-### R-3.5 Easy-Läufe: HF steuert, Pace ist Orientierung – km-Budget mit echter Pace planen (Stefan, 15.11.2026)
-**Anwenden:** Easy und Longrun-Grundteil mit Pace **84–91 % (~7:05–7:42)**, HF-Cap 165 entscheidet. Bei bindender
-km-Grenze die Distanz mit Stefans echter Easy-Pace (~7:05–7:10) rechnen und die km-Obergrenze in den Workout-Text
-schreiben. Schnellere Easy-Pace unter dem Cap nie als Fehler bewerten – sie ist ein aerober Fortschritt.
+### R-3.5 Easy-Läufe: HF steuert, Pace ergibt sich – km-Budget mit echter Pace planen (Stefan, 15.11. / 10.12.2026)
+**Anwenden:** Easy und Longrun-Grundteil **nach HF ≤ 165 (Easy-Cap)** – die Pace ergibt sich und ist nur
+Orientierung (Stefan, 10.12.2026: „Easy Tempo wie es sinnvoll ist … ich laufe easy eher nach HF Cap 165“). Das
+Pace-Band **84–91 % (~7:05–7:42)** bleibt nur als Planungshilfe fürs km-Budget. Bei bindender km-Grenze die Distanz
+mit Stefans echter Easy-Pace (~7:05–7:10) rechnen und die km-Obergrenze in den Workout-Text schreiben. Schnellere
+Easy-Pace unter dem Cap nie als Fehler bewerten – sie ist ein aerober Fortschritt.
 **Warum:** Stefan: „Wenn ich unter der HF bin, wo ist das Problem?“ – keins; der Fehler lag in der Planung mit zu
 langsamer Pace gegen eine km-Grenze.
 → H-3.5
@@ -563,8 +571,9 @@ reiner Pacing-Fehler rechtfertigt keinen zusätzlichen Test.
 **Anwenden:**
 - **Tarmac mit XCadey auf den Flux**, **nur eine Datei:** XCadey → COROS DURA (seit 29.11.2026 keine
   Parallelaufzeichnung). **Kein ERG-Modus** (Ausbelastung unmöglich) – Level-/Standardmodus, geschaltet wird am
-  Tarmac. Protokoll und Auswertung (FTP = XCadey-10min-Ø × 0,90, Sentiero 3+10min): `modules/ftp-test.md`.
-  Flache Strecke: R-6.9.
+  Tarmac. In MyWhoosh über `freeride`-Schritte: sie schalten das ERG ab, dann zählt das reale Streckenprofil
+  (Stefan, 10.12.2026, R-6.12) → **flache Strecke Pflicht** (R-6.9, Auswahl R-8.1). Protokoll und Auswertung
+  (FTP = XCadey-10min-Ø × 0,90, Sentiero 3+10min): `modules/ftp-test.md`.
 - Liegt doch eine zweite Datei vor: in intervals.icu löschen oder von der Belastungsrechnung ausnehmen (Häkchen
   „Exclude from fitness/Not on fitness chart“ in der Aktivität). Gleiche Watt machen sie nicht harmlos – intervals.icu
   zählt die TSS beider Aktivitäten (CTL, ATL, TSB, ACWR, Readiness, Rampenrechnung). Beim nächsten Fall einmal klar
@@ -580,27 +589,32 @@ verdoppelt.
 
 ### R-6.12 Workout-Zustellung (verifiziert 21.9.2026)
 **Anwenden:** Wege: intervals.icu → **MyWhoosh** (indoor, seit 17.10.2026, kommt an) und intervals.icu → **COROS**
-(Pace 3, DURA). Regeln aus der Tacx-Zeit, die vorsichtshalber weiter gelten (was MyWhoosh anzeigt: R-8.2):
+(Pace 3, DURA). Regeln 1–3 stammen aus der Tacx-Zeit und gelten vorsichtshalber weiter (was MyWhoosh anzeigt:
+R-8.2); Regel 4 ist für MyWhoosh bestätigt, Regel 5 umgeht eine offene Frage:
 1. **Keine Emojis in intervals.icu-Workoutnamen** (Tacx zeigt `������`). Umlaute, `×`, `–` gehen. Emojis nur in
    `planung/kw*.md`.
 2. **Nur Zeile 1 der Description kam in der Tacx-App an** → dort steht die Steueranweisung.
 3. **Absolute Watt in Zeile 1**, kurz, ohne Erklärbär.
-4. **Workout mit `freeride`-Schritten → Tacx-App fährt das ganze Workout ohne ERG** (getestet 30.9.2026,
-   2:30-min-Testworkout): Stufen werden angezeigt, geregelt wird nicht, die Watt folgen dem Gang. Passt für den
-   FTP-Test. Normale Workouts ohne freie Schritte laufen weiter in ERG.
+4. **`freeride`-Schritte schalten das ERG ab** – in MyWhoosh bestätigt (Stefan, 10.12.2026: „ja tut es und dann
+   zählt die reale Strecke“): dann zählt das reale Streckenprofil (Sim-Modus, R-6.9), die Watt folgen dem Gang.
+   Passt für den FTP-Test, verlangt aber eine flache Strecke (R-8.1). Normale Workouts ohne freie Schritte laufen
+   weiter in ERG.
+5. **Indoor-Intervalle als fester Wert über `workout_steps` (ein `power_pct`), nie als Bereich:** Welchen Wert
+   MyWhoosh aus einem Wattbereich nimmt, ist nicht geprüft – eine Rolle im ERG kann nur einen Wert halten,
+   angeblich das untere Ende oder die Mitte, eine Quelle dafür gibt es nicht (offen: R-8.2). Welcher Wert: R-7.10.
 
 **Warum:** Was in der App ankommt, entscheidet, ob Stefan das Workout so fährt wie geplant.
 → H-6.12
 
 ### R-6.13 intervals.icu-Workouts: Fallen
 **Anwenden:**
-- **Drinnen fester Wert = Mitte des Zielbereichs, draußen Korridor** (Stefan, 9.12.2026: „Drinnen Fixer Wert in der
-  Mitte, draußen Bereich dann“, R-7.10). `workout_steps` kann keine Korridore – `power_pct_low/high` wird zu einem
+- **Drinnen fester Wert leicht oberhalb der Mitte des Zielbereichs (Stefan, 10.12.2026), draußen Korridor**
+  (R-7.10). `workout_steps` kann keine Korridore – `power_pct_low/high` wird zu einem
   festen Wert (verifiziert: 56–68% → 55%) – für Outdoor-Korridore die Description-Route (`- 70m 52-69%`).
   `workout_doc` bleibt dann leer, bis Stefan das Workout **einmal in intervals.icu öffnet** – Hinweis dazu in die
   Beschreibung.
-- Deshalb: Indoor-Intervalle über `workout_steps` mit `reps` und festem Wert in der Mitte des Zielbereichs (Stefan,
-  9.12.2026; Zielbereich = %FTP-Bereich des Intervalltyps laut `athlete/profil.md` → Workout-Zielwattwerte, R-7.10); die Description-Route bleibt für Outdoor-Einheiten mit Wattkorridor und für Schritte < 1 min. (Bei der
+- Deshalb: Indoor-Intervalle über `workout_steps` mit `reps` und festem Wert leicht oberhalb der Mitte des
+  Zielbereichs (Stefan, 10.12.2026; Zielbereich = %FTP-Bereich des Intervalltyps laut `athlete/profil.md` → Workout-Zielwattwerte, R-7.10); die Description-Route bleibt für Outdoor-Einheiten mit Wattkorridor und für Schritte < 1 min. (Bei der
   Description-Route ist die Struktur nicht per API prüfbar; `workout_steps` zeigt Balken auf Uhr/App, ICU rechnet die
   Load selbst.)
 - **`workout_steps`** rundet auf ganze Minuten (20s → weg, 30/45s → 60s) → nur für Einheiten ohne Schritte <1min.
@@ -692,25 +706,32 @@ Einzeltest.
 Zielwert.
 **Warum:** Belastbarkeit wächst mit der Steigerung, nicht mit dem Zielwert.
 
-### R-7.10 Indoor fester Wert in der Mitte des Zielbereichs, outdoor Korridor (Stefan, 9.12.2026)
-**Anwenden:** Indoor (Rolle/ERG) Intervalle mit **festem Wert = Mitte des Zielbereichs** (über `workout_steps`,
-prüfbar); outdoor Korridor/Bereich (Description-Route). **Zielbereich** = der %FTP-Bereich, den die Vorgabe für
+### R-7.10 Indoor fester Wert leicht oberhalb der Mitte des Zielbereichs, outdoor Korridor (Stefan, 9.12. / 10.12.2026)
+**Anwenden:** Indoor (Rolle/ERG) Intervalle mit **festem Wert leicht oberhalb der Mitte des Zielbereichs (Stefan,
+10.12.2026)** (über `workout_steps`, prüfbar – warum kein Bereich: R-6.12); outdoor Korridor/Bereich
+(Description-Route). **Zielbereich** = der %FTP-Bereich, den die Vorgabe für
 diesen Intervalltyp nennt (Bibliotheks-/Zonenbereich, `athlete/profil.md` → Workout-Zielwattwerte; z.B. HIT_EB 106–112 %
-→ Mitte 109 %). Umsetzung: R-6.13.
-**Warum:** Stefan: „Vorschlag folgen wir. Drinnen Fixer Wert in der Mitte, draußen Bereich dann.“
+→ Mitte 109 %, leicht darüber ~110 % = 341W). Umsetzung: R-6.13.
+**Warum:** Stefan: „Vorschlag folgen wir. Drinnen Fixer Wert in der Mitte, draußen Bereich dann.“ (9.12.) und
+„leicht oberhalb der Mitte ist gut“ (10.12.2026).
 → H-7.10
 
 ---
 
 ## 8. Offene Punkte (nur hier führen)
 
-### R-8.1 Flache Strecke in MyWhoosh – Frage an Stefan (29.11.2026)
-**Anwenden:** Für Tests und alle Einheiten mit exaktem Wattziel braucht es eine ebene Strecke (die freie Fahrt
-simuliert das Profil, R-6.9). Offen: bietet MyWhoosh eine flache Route oder einen Modus ohne Geländesimulation? Vor
-dem Test KW05/27 klären und in die Description schreiben. **Nicht selbst entscheiden** – Ausstattungsfrage (R-5.1).
+### R-8.1 Flache Strecke in MyWhoosh – vor dem Test KW05/27 auswählen (offen seit 29.11.2026)
+**Anwenden:** Für Tests und alle Einheiten mit exaktem Wattziel braucht es eine ebene Strecke: `freeride`-Schritte
+schalten das ERG ab, dann zählt das reale Streckenprofil (R-6.9, R-6.12). Eine flache Strecke gibt es laut Stefan
+(10.12.2026: „ja bestimmt“). Offen: **konkrete flache Strecke vor dem Test KW05/27 auswählen und hier eintragen**,
+dann in die Description schreiben. **Nicht selbst entscheiden** – mit Stefan festlegen, Ausstattungsfrage (R-5.1).
 **Warum:** Ohne ebene Strecke muss Stefan im Test schalten, obwohl er konstante Watt treten will.
+→ H-8.1
 
 ### R-8.2 Was zeigt MyWhoosh von Name und Description? (offen seit 18.10.2026)
 **Anwenden:** Ungeklärt, ob MyWhoosh Emojis und mehr als Zeile 1 der Description anzeigt. Bis dahin gelten die
-Tacx-Regeln aus R-6.12 vorsichtshalber weiter. Für Stefan „eigentlich egal“ – nicht ausführlich nachfragen.
+Tacx-Regeln 1–3 aus R-6.12 vorsichtshalber weiter. Ebenso ungeprüft: welchen Wert MyWhoosh im ERG aus einem
+Wattbereich hält (angeblich unteres Ende oder Mitte, keine Quelle) – umgangen, indem Indoor-Intervalle immer als
+fester Wert über `workout_steps` gehen (R-6.12 Regel 5). Dass `freeride` das ERG abschaltet, ist geklärt (R-6.12
+Regel 4). Für Stefan „eigentlich egal“ – nicht ausführlich nachfragen.
 **Warum:** Die Regeln stammen aus der Tacx-App; ob MyWhoosh dieselben Grenzen hat, hat niemand geprüft.

@@ -161,7 +161,7 @@ Pace = 388 sek / (pace_pct / 100)        # Schwellenpace 6:28/km in Sekunden (R-
 | 55% | 11:45/km | **Gehen** – nie als Laufschritt verwenden |
 | 62–70% | 10:26–9:14/km | Auslaufen |
 | 65–73% | 9:57–8:52/km | Einlaufen |
-| 84–91% | 7:42–7:05/km | **Easy Run** – Planungsband, HF-Cap entscheidet (R-3.5) |
+| 84–91% | 7:42–7:05/km | **Easy Run** – nur Planungsband fürs km-Budget, gesteuert nach HF ≤ 165 (R-3.5) |
 | 97–105% | 6:40–6:10/km | Z3 Schwelle |
 | 105–119% | 6:10–5:25/km | Z4 VO2max |
 | 118–122% | 5:29–5:18/km | Strides (Warmup-Primer, R-6.4) |
@@ -230,7 +230,7 @@ Intervall. Als Description-Route ausgeschrieben, je Steigerung:
 
 ---
 
-### Easy Runs (Z1 · Planungsband 84–91 % (~7:05–7:42/km), R-3.5)
+### Easy Runs (Z1 · nach HF ≤ 165, Pace ergibt sich · Planungsband 84–91 % (~7:05–7:42/km) fürs km-Budget, R-3.5)
 
 | Name | Dauer | rTSS ca. | Einsatz |
 |---|---|---|---|
