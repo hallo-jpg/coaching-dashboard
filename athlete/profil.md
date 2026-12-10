@@ -100,7 +100,7 @@ Ab KW10 wird der Frühjahrsplan **rückwärts von der Étape** gerechnet (Rahmen
 | Parameter | Wert | Anmerkung |
 |---|---|---|
 | VO2max (COROS) | 44 (unzuverlässig – Sentiero: 59) | Erwarteter Lauf-VO2max ~52–54 initial |
-| Schwellenpace | **6:28 /km** | Basis für rTSS-Berechnung (IF = 1.0) · **aktualisiert 20.09.2026** aus dem 10km-Wettkampf (6:31/km @ Ø HF 183 über 66min) · bleibt bis zum 5-km-Test KW05/27, stimmt laut Stefan aktuell nicht (10.12.2026) – Paces bis dahin nur Orientierung, Lauf-Steuerung über HF (R-1.6) · Verlauf in `fortschritt.md` |
+| Schwellenpace | **6:28 /km** | Basis für rTSS-Berechnung (IF = 1.0) · **aktualisiert 20.09.2026** aus dem 10km-Wettkampf (6:31/km @ Ø HF 183 über 66min) · bleibt als Kennzahl stehen, stimmt laut Stefan aktuell nicht (10.12.2026) – bis zum 5-km-Test KW05/27 Easy, Longrun und gleichmäßige Abschnitte nach HF (Pace nur Orientierung); kurze Qualitätsintervalle (VO2max, Schwelle, Steigerungen) behalten Pace-Ziele, kalibriert an den letzten echten Daten (R-1.6) · Verlauf in `fortschritt.md` |
 | HF-Schwelle | **185 bpm** | LTHR · **aktualisiert 20.09.2026**, Quelle: TrainingPeaks-Auto-Erkennung nach dem Seelauf · deckt sich mit Wettkampf-Ø 183 über 66min (41% der Zeit über 184) · Verlauf in `fortschritt.md` |
 | **HFmax** | **205 bpm** | beim Laufen beobachtet (kein Max-Test, Stefan 9.12.2026) · auf dem Rad schon höher gesehen · Laufzonen hängen an LTHR 185, nicht an der HFmax |
 | 5km Prognose | ~31:15 (6:15/km) | aus Schwellenpace 6:28/km |
