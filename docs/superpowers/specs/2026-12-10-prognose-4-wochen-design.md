@@ -40,8 +40,9 @@ Grafik.“* Perfekt muss sie nicht sein, aber realistisch mit dem Wissen von heu
      KW52/KW1 haben Tageswerte → Stufe 2.
 
 **Darstellung:**
-- Bis zum letzten Tag mit fester Last bleibt die Prognose gestrichelt wie heute.
-- Danach wird sie **heller und gepunktet** gezeichnet (gilt für Fitness, Ermüdung und Form).
+- Bis zum Tag vor dem ersten groben Tag bleibt die Prognose gestrichelt wie heute.
+- Ab dem ersten groben Tag wird sie **heller und gepunktet** gezeichnet (gilt für Fitness, Ermüdung und Form) –
+  auch über spätere Wochen mit Tageswerten, weil Fitness und Ermüdung die Schätzung weitertragen (Coach-Entscheidung).
 - Die Legende bekommt den Eintrag „grob (Wochenwert)“.
 - Der Tooltip zeigt bei groben Tagen „Prognose (grob)“.
 - Die Kopfzeile bleibt: „Prognose [Enddatum] aus dem Plan: CTL x · Form y“, mit dem Ende von KW+3.
