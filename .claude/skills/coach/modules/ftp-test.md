@@ -6,8 +6,8 @@
 ## Setup (entschieden, Stefan 24.9.2026 – Regel R-6.11)
 
 **Tarmac SL8 mit XCadey auf den Tacx Flux.** **Nur eine Datei: XCadey → COROS DURA** – keine
-Parallelaufzeichnung (Offset Rolle ÷ XCadey = 1,00, R-6.8). **Kein ERG-Modus** – Level-/Standardmodus,
-geschaltet wird am Tarmac. Ventilator an, XCadey vor dem Start nullen, Tacx-Spindown nach 10min Warmfahren.
+Parallelaufzeichnung (Offset Rolle ÷ XCadey = 1,00, R-6.8). **Kein ERG-Modus** – freie Fahrt (`freeride`,
+Sim-Modus, flache Strecke), geschaltet wird am Tarmac. Ventilator an, XCadey vor dem Start nullen, Tacx-Spindown nach 10min Warmfahren.
 Flache Strecke in MyWhoosh (R-6.9, Auswahl offen: R-8.1). Alle Wintertests (KW40, KW48, KW05/27, KW09/27) identisch
 aufbauen – nur die Differenz zählt.
 
