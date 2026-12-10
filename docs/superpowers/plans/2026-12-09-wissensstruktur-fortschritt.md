@@ -88,3 +88,7 @@ Task 9: fix round 1 implementer DONE 38920f1 (310 passed; probe 6:15 → 49 find
 Task 9: fix round 1/5 (3 addressed, 0 open — MyWhoosh ERG ungeprüft, Schwellenpace Karte+Check, KW51 460; commits d17853e..38920f1)
 Task 9: minor (deferred → final review / KW51 planning): workout_index.md:244-249 Qualitätsläufe library % rows (95–103 %, 110–120 %) predate the 97–105/105–119 zone bands; `Easy ~` label pattern flags wider easy ranges in future plans (intended per R-3.5)
 Task 9: complete (commits 1de6b26..38920f1, review clean)
+Task 10: implementer DONE_WITH_CONCERNS 8c06d67 (311 passed; probe commit c9bc31f created+removed, not on any branch, tree clean — verified by controller); review dispatched
+Task 10: review Approved (0 Critical/Important)
+Task 10: minor (deferred): broken python3 → hook fail-open with warning per Bash call; dirty checked file in same checkout can block data commit (routines run clean); test imports _repo from other test module; long docstring line
+Task 10: complete (commits e8a4165..8c06d67, review clean)
