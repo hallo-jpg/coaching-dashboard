@@ -33,7 +33,9 @@ _SEP = r"\s*(?:=\s*|:\s*)?\**\s*"   # Trenner zwischen Bezeichner und Wert
 MUSTER: dict[str, re.Pattern] = {
     "ftp_w": re.compile(r"(?<!%)(?<!% )\bFTP\b(?![-‑ ]?(?:Test|Baseline|\+))\s*(?:von\s*|=\s*|:\s*)?\**\s*(\d{3})(?!\d)"),
     "ftp_baseline_w": re.compile(r"FTP[-‑ ]Baseline(?:\s*KW\d+)?\s*(?:✅\s*)?\**\s*(\d{3})(?!\d)"),
-    "gewicht_kg": re.compile(r"(?<![\d,])(\d{2,3},\d)\s*kg\b(?!/)"),
+    # nur mit Label: „Gewicht | 93,6 kg“, „W/kg · 93,6 kg“, „310W / 93,6kg“ – eine „KH 12,5 kg“ ist kein Körpergewicht
+    "gewicht_kg": re.compile(r"(?:\bGewicht\b[^\d\n]{0,12}|W/kg\s*·\s*\**\s*|\d{3}\s?W\s*/\s*)"
+                             r"(?<![\d,])(\d{2,3},\d)\s*kg\b(?!/)"),
     "schwellenpace": re.compile(r"Schwellenpace" + _SEP + r"(\d:\d{2})"),
     "lthr": re.compile(r"\bLTHR\b" + _SEP + r"(\d{3})(?!\d)"),
     "hfmax": re.compile(r"(?<!%)(?<!% )\bHFmax\b" + _SEP + r"(\d{3})(?!\d)"),
@@ -168,12 +170,19 @@ def pruefe_abgeleitet(dateien: dict[str, str], kz: dict[str, str]) -> list[Befun
             elif zeile.startswith("|") and re.search(r"/km|\bPace\b", zeile, re.I) and "---" not in zeile:
                 in_zonen_tabelle = True   # Kopfzeile einer Pace-Tabelle
             elif not zeile.strip():
-                in_zonen_tabelle = in_zonen_tabelle and False
+                in_zonen_tabelle = False
             if HISTORIE in zeile:
                 continue
             # 1. Prozent ↔ Watt
-            for m in _PROZ_WATT.finditer(zeile):
+            pos = 0
+            while (m := _PROZ_WATT.search(zeile, pos)):
+                if (m.group(2) is None) != (m.group(4) is None):
+                    # Bereich/Einzelwert passen nicht zusammen („106–112 % FTP → ~110 % FTP = 341W“):
+                    # hinter dem % weitersuchen, damit der nächste %-Wert seine Watt bekommt
+                    pos = zeile.index("%", m.end(2) if m.group(2) else m.end(1)) + 1
+                    continue
                 befunde += _paare(m.group(1, 2), m.group(3, 4), ftp, datei, nr)
+                pos = m.end()
             for m in _TAB_PROZ_WATT.finditer(zeile):
                 befunde += _paare(m.group(1, 2), m.group(3, 4), ftp, datei, nr)
             # 2. LIT-Watt
@@ -305,7 +314,11 @@ VERWEIS_BASEN = ("", ".claude/skills/coach/")
 
 
 def _pfad_kandidat(tok: str) -> bool:
-    return bool(_ENDUNG.search(tok)) and not re.search(r"[$…<\[*\s]", tok) and not tok.startswith(("/", ".")) and "://" not in tok
+    """Backtick-Token, das wie ein Repo-Pfad aussieht. Punkt-Verzeichnisse (`.claude/…`) zählen mit,
+    eine bloße Endung (`.zwo`) oder `./`, `../` nicht."""
+    if tok.startswith(".") and not re.match(r"\.[\w-]+/", tok):
+        return False
+    return bool(_ENDUNG.search(tok)) and not re.search(r"[$…<\[*\s]", tok) and not tok.startswith("/") and "://" not in tok
 
 
 def _ueberschrift_ids(root: Path, name: str, art: str) -> set[str] | None:
@@ -334,6 +347,8 @@ def pruefe_verweise(dateien: dict[str, str], root: Path) -> list[Befund]:
                     continue
                 if 0 <= erzeugt < m.start():
                     continue   # Ausgabe eines Generators („… erzeugt `docs/x.html`“), muss nicht im Repo liegen
+                if tok.startswith(".") and not (root / tok.split("/")[0]).is_dir():
+                    continue   # Punkt-Verzeichnis fehlt in dieser Kopie (z.B. ohne .superpowers) – nicht prüfbar
                 kandidaten = [root / (b + tok) for b in VERWEIS_BASEN]
                 if tok.endswith(".zwo"):
                     kandidaten.append(root / "Workout-Library" / Path(tok).name)
@@ -378,6 +393,14 @@ GEPRUEFT = [
     "planung/checkins/ROUTINE.md", "athlete/profil.md", "planung/periodisierung.md",
     "planung/langfristplan.md", "planung/workout_index.md", "planung/kw*.md",
 ]
+# nicht selbst auf Kennzahlen geprüft (alte Werte sind dort Absicht), aber Ziel der H-/R-Verweisprüfung
+HOOK_AUSLOESER = ["COACH_MEMORY_HINTERGRUND.md"]
+
+
+def _loest_check_aus(pfad: str) -> bool:
+    """Berührt der (geänderte, gelöschte oder umbenannte) Pfad eine geprüfte Datei? Per Muster, nicht per
+    Existenz – eine gelöschte Datei steht nicht mehr im Repo, ihr Fehlen bricht aber Verweise."""
+    return any(fnmatch.fnmatch(pfad, m) for m in GEPRUEFT + HOOK_AUSLOESER)
 
 
 def gepruefte_dateien(root: Path, today: date) -> dict[str, str]:
@@ -442,15 +465,11 @@ def hook(stdin_json: str, root: Path, today: date, status: Callable[[], list[str
     if not isinstance(befehl, str) or not _ist_commit(befehl):
         return 0, ""
     pfade = status()
+    if not any(_loest_check_aus(p) for p in pfade):
+        return 0, ""
     try:
-        geprueft = set(gepruefte_dateien(root, today))
-        betroffen = [p for p in pfade if p in geprueft]
-        if not betroffen:
-            return 0, ""
         befunde, _ = pruefe_repo(root, today)
-    except Exception as e:  # fail closed, sobald eine geprüfte Datei betroffen sein kann
-        if not any(fnmatch.fnmatch(p, m) for p in pfade for m in GEPRUEFT):
-            return 0, ""
+    except Exception as e:  # fail closed: eine geprüfte Datei ist betroffen
         return 2, f"Konsistenz-Check abgestürzt ({type(e).__name__}: {e}) – Commit blockiert. Check reparieren, dann erneut committen."
     if not befunde:
         return 0, ""
@@ -463,7 +482,7 @@ def hook(stdin_json: str, root: Path, today: date, status: Callable[[], list[str
 
 
 def status_pfade(roh: str) -> list[str]:
-    """Pfade aus `git status --porcelain=v1 -z` (bei Umbenennung der neue Pfad)."""
+    """Pfade aus `git status --porcelain=v1 -z` (bei Umbenennung/Kopie neuer und alter Pfad)."""
     felder = roh.split("\0")
     out, i = [], 0
     while i < len(felder):
@@ -472,8 +491,10 @@ def status_pfade(roh: str) -> list[str]:
         if len(f) < 4:
             continue
         out.append(f[3:])
-        if f[0] in "RC":
-            i += 1  # alter Pfad
+        if f[0] in "RC" and i < len(felder):
+            if felder[i]:
+                out.append(felder[i])   # alter Pfad
+            i += 1
     return out
 
 
