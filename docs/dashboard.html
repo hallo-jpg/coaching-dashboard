@@ -523,15 +523,18 @@
         </defs>
         <circle cx="65" cy="65" r="55" fill="none" stroke="#ecebe7" stroke-width="9"/>
         <circle cx="65" cy="65" r="55" fill="none" stroke="url(#g-gr)" stroke-width="9"
-                stroke-linecap="round" stroke-dasharray="345.4" stroke-dashoffset="345.6"
+                stroke-linecap="round" stroke-dasharray="345.4" stroke-dashoffset="172.8"
                 transform="rotate(-90 65 65)"/>
       </svg>
       <div class="ring-center">
-        <span class="ring-num" style="color:var(--muted)">–</span>
+        <span class="ring-num" style="color:#c2321a">50</span>
         <span class="ring-sub">/ 100</span>
       </div>
     </div>
     <div class="ring-status">
+      
+      <div class="ring-status-tag">🟠 Reduziert trainieren</div>
+      <div class="ring-status-sub">HRV unter Schnitt · Puls erhöht</div>
       
     </div>
   </div>
@@ -615,7 +618,7 @@
     <!-- Datenquellen heute: grün = für heute geliefert, rot = fehlt noch -->
     <div style="position:absolute;top:12px;right:12px;display:flex;flex-direction:column;gap:4px;align-items:stretch">
       
-      <span style="font-size:0.55rem;font-weight:800;letter-spacing:.04em;text-align:center;padding:2px 7px;border-radius:6px;color:#fff;background:var(--red-mark)">COROS</span>
+      <span style="font-size:0.55rem;font-weight:800;letter-spacing:.04em;text-align:center;padding:2px 7px;border-radius:6px;color:#fff;background:var(--green-mark)">COROS</span>
       
       <span style="font-size:0.55rem;font-weight:800;letter-spacing:.04em;text-align:center;padding:2px 7px;border-radius:6px;color:#fff;background:var(--red-mark)">intervals</span>
       
@@ -624,22 +627,19 @@
 
     <div style="display:flex;align-items:baseline;gap:10px;margin-bottom:14px">
       
-      <div class="readiness-score" style="color:var(--muted)">–</div>
+      <div class="readiness-score" style="color:#c2321a">50</div>
+      <div class="readiness-tag" style="color:#c2321a">🟠 Reduziert trainieren</div>
       
     </div>
 
     
-    <div style="background:var(--card);border:1px solid var(--border);border-radius:8px;padding:8px 12px;font-size:0.65rem;color:var(--muted);text-align:center;margin-bottom:10px">
-      ⏳ Uhr noch nicht synchronisiert – Werte folgen
-    </div>
-    
 
     
 
-    <div style="display:flex;align-items:center;gap:10px;padding:10px;background:var(--surface);border:1px solid var(--red);border-color:var(--red);opacity-border:0.3;border-radius:10px;margin-bottom:10px;border-color:color-mix(in srgb,var(--red) 35%,transparent);opacity:0.15">
+    <div style="display:flex;align-items:center;gap:10px;padding:10px;background:var(--surface);border:1px solid var(--red);border-color:var(--red);opacity-border:0.3;border-radius:10px;margin-bottom:10px;border-color:color-mix(in srgb,var(--red) 35%,transparent)">
       <div>
         <div class="rbar-lbl" style="margin-bottom:3px">Nächtliche HRV (RMSSD)</div>
-        <div style="font-size:1.4rem;font-weight:900;color:var(--text);line-height:1">0 ms</div>
+        <div style="font-size:1.4rem;font-weight:900;color:var(--text);line-height:1">37 ms</div>
       </div>
       <div style="margin-left:auto;text-align:right">
         <div style="font-size:0.6rem;font-weight:700;color:var(--red);background:var(--track);padding:3px 8px;border-radius:12px;margin-bottom:4px">● Niedrig</div>
@@ -648,9 +648,9 @@
     </div>
 
     <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin-bottom:12px">
-      <div style="background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:7px;text-align:center;opacity:0.15">
+      <div style="background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:7px;text-align:center">
         <div class="rbar-lbl" style="margin-bottom:3px">Schlaf</div>
-        <div style="font-size:0.85rem;font-weight:800;color:var(--red-mark)">0.0h</div>
+        <div style="font-size:0.85rem;font-weight:800;color:var(--green-mark)">6.3h</div>
         <div class="rbar-lbl">/ 8h</div>
       </div>
       <div style="background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:7px;text-align:center">
@@ -663,9 +663,9 @@
         </div>
         
       </div>
-      <div style="background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:7px;text-align:center;opacity:0.15">
+      <div style="background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:7px;text-align:center">
         <div class="rbar-lbl" style="margin-bottom:3px">Ruhepuls</div>
-        <div style="font-size:0.85rem;font-weight:800;color:var(--text)">0 bpm</div>
+        <div style="font-size:0.85rem;font-weight:800;color:var(--text)">61 bpm</div>
         <div class="rbar-lbl">bpm</div>
       </div>
     </div>
@@ -688,7 +688,7 @@
         
         <div class="spark-bar " style="height:92%;background:#5b8f3a"></div>
         
-        <div class="spark-bar spark-today" style="height:87%;background:#5b8f3a"></div>
+        <div class="spark-bar spark-today" style="height:50%;background:#d03b3b"></div>
         
       </div>
     </div>
@@ -1562,10 +1562,10 @@
         </defs>
         <!-- 8h Ziel-Linie: fixed axis 0–10h → y = 80-(8/10)*80 = 16 -->
         <line x1="0" y1="16" x2="300" y2="16" stroke="#8b837e" stroke-width="0.8" stroke-dasharray="4,3" opacity="0.6"/>
-        <path d="M0.0,12.5 L10.0,11.2 L20.0,24.0 L30.0,9.1 L40.0,16.8 L50.0,19.6 L60.0,28.5 L70.0,11.1 L80.0,10.9 L90.0,36.1 L100.0,15.2 L110.0,0.7 L120.0,23.7 L130.0,14.9 L140.0,28.4 L150.0,25.6 L160.0,8.7 L170.0,9.7 L180.0,10.9 L190.0,18.7 L200.0,18.5 L210.0,18.3 L220.0,17.5 L230.0,25.1 L240.0,22.7 L250.0,5.6 L260.0,15.2 L270.0,12.8 L280.0,18.7 L290.0,17.5 L300,80 L0,80 Z" fill="url(#sleepGradFill)"/>
-        <path d="M0.0,12.5 L10.0,11.2 L20.0,24.0 L30.0,9.1 L40.0,16.8 L50.0,19.6 L60.0,28.5 L70.0,11.1 L80.0,10.9 L90.0,36.1 L100.0,15.2 L110.0,0.7 L120.0,23.7 L130.0,14.9 L140.0,28.4 L150.0,25.6 L160.0,8.7 L170.0,9.7 L180.0,10.9 L190.0,18.7 L200.0,18.5 L210.0,18.3 L220.0,17.5 L230.0,25.1 L240.0,22.7 L250.0,5.6 L260.0,15.2 L270.0,12.8 L280.0,18.7 L290.0,17.5" fill="none" stroke="#57504c" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
-        <circle cx="300" cy="17.5" r="3" fill="#57504c"/>
-        <circle cx="300" cy="17.5" r="5" fill="#57504c" opacity="0.2"/>
+        <path d="M0.0,12.5 L10.0,11.2 L20.0,24.0 L30.0,9.1 L40.0,16.8 L50.0,19.6 L60.0,28.5 L70.0,11.1 L80.0,10.9 L90.0,36.1 L100.0,15.2 L110.0,0.7 L120.0,23.7 L130.0,14.9 L140.0,28.4 L150.0,25.6 L160.0,8.7 L170.0,9.7 L180.0,10.9 L190.0,18.7 L200.0,18.5 L210.0,18.3 L220.0,17.5 L230.0,25.1 L240.0,22.7 L250.0,5.6 L260.0,15.2 L270.0,12.8 L280.0,18.7 L290.0,17.5 L300.0,29.3 L300,80 L0,80 Z" fill="url(#sleepGradFill)"/>
+        <path d="M0.0,12.5 L10.0,11.2 L20.0,24.0 L30.0,9.1 L40.0,16.8 L50.0,19.6 L60.0,28.5 L70.0,11.1 L80.0,10.9 L90.0,36.1 L100.0,15.2 L110.0,0.7 L120.0,23.7 L130.0,14.9 L140.0,28.4 L150.0,25.6 L160.0,8.7 L170.0,9.7 L180.0,10.9 L190.0,18.7 L200.0,18.5 L210.0,18.3 L220.0,17.5 L230.0,25.1 L240.0,22.7 L250.0,5.6 L260.0,15.2 L270.0,12.8 L280.0,18.7 L290.0,17.5 L300.0,29.3" fill="none" stroke="#57504c" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+        <circle cx="300" cy="29.3" r="3" fill="#57504c"/>
+        <circle cx="300" cy="29.3" r="5" fill="#57504c" opacity="0.2"/>
         <!-- 8h label nach den Pfaden → immer sichtbar -->
         <text x="296" y="13" font-size="7" fill="#8b837e" opacity="0.8" text-anchor="end">8h</text>
       </svg>
@@ -1575,16 +1575,19 @@
     <div style="display:flex;align-items:center;gap:8px;margin-top:4px">
       <div>
         <div style="font-size:1.1rem;font-weight:900;color:var(--text);line-height:1">
-          7.8h
+          6.3h
         </div>
-        <div style="font-size:0.6rem;color:var(--muted)">Heute · Schlaf</div>
+        <div style="font-size:0.6rem;color:var(--muted)">Heute · Schlaf (COROS, 6.6h im Bett)</div>
       </div>
       <div style="flex:1;height:1px;background:var(--border)"></div>
       <div style="text-align:right">
-        <div style="font-size:0.85rem;font-weight:700;color:var(--green)">Ø 7.9h</div>
+        <div style="font-size:0.85rem;font-weight:700;color:var(--green)">Ø 7.8h</div>
         <div style="font-size:0.6rem;color:var(--muted)">30-Tage Schnitt</div>
       </div>
     </div>
+    
+    <div style="font-size:0.65rem;color:var(--muted);margin-top:8px">Score 57 · Tief 23 % · REM 18 % · 14 min wach</div>
+    
     
     
   </div>
@@ -1738,96 +1741,96 @@
     <div id="st-wrap" class="chart-touch" style="position:relative;width:100%;height:80px;margin-bottom:4px;cursor:crosshair">
       <svg width="100%" height="80" viewBox="0 0 300 80" preserveAspectRatio="none">
         
-        <rect x="1.5" y="14.6" width="7.0" height="65.4" rx="1"
+        <rect x="1.5" y="31.0" width="7.0" height="49.0" rx="1"
               fill="var(--brand)" opacity="0.75"/>
         
-        <rect x="11.5" y="62.2" width="7.0" height="17.8" rx="1"
+        <rect x="11.5" y="66.7" width="7.0" height="13.3" rx="1"
               fill="#8b837e" opacity="0.45"/>
         
-        <rect x="21.5" y="11.3" width="7.0" height="68.7" rx="1"
+        <rect x="21.5" y="28.5" width="7.0" height="51.5" rx="1"
               fill="var(--brand)" opacity="0.75"/>
         
-        <rect x="31.5" y="71.1" width="7.0" height="8.9" rx="1"
+        <rect x="31.5" y="73.3" width="7.0" height="6.7" rx="1"
               fill="#8b837e" opacity="0.45"/>
         
-        <rect x="41.5" y="53.3" width="7.0" height="26.7" rx="1"
+        <rect x="41.5" y="60.0" width="7.0" height="20.0" rx="1"
               fill="#8b837e" opacity="0.45"/>
         
-        <rect x="51.5" y="41.6" width="7.0" height="38.4" rx="1"
+        <rect x="51.5" y="51.2" width="7.0" height="28.8" rx="1"
               fill="#8b837e" opacity="0.45"/>
         
-        <rect x="61.5" y="65.1" width="7.0" height="14.9" rx="1"
+        <rect x="61.5" y="68.8" width="7.0" height="11.2" rx="1"
               fill="#8b837e" opacity="0.45"/>
         
-        <rect x="71.5" y="29.4" width="7.0" height="50.6" rx="1"
+        <rect x="71.5" y="42.0" width="7.0" height="38.0" rx="1"
               fill="#8b837e" opacity="0.45"/>
         
-        <rect x="81.5" y="66.1" width="7.0" height="13.9" rx="1"
+        <rect x="81.5" y="69.5" width="7.0" height="10.5" rx="1"
               fill="#8b837e" opacity="0.45"/>
         
-        <rect x="91.5" y="17.2" width="7.0" height="62.8" rx="1"
+        <rect x="91.5" y="32.9" width="7.0" height="47.1" rx="1"
               fill="var(--brand)" opacity="0.75"/>
         
-        <rect x="101.5" y="59.1" width="7.0" height="20.9" rx="1"
+        <rect x="101.5" y="64.3" width="7.0" height="15.7" rx="1"
               fill="#8b837e" opacity="0.45"/>
         
-        <rect x="111.5" y="68.9" width="7.0" height="11.1" rx="1"
+        <rect x="111.5" y="71.7" width="7.0" height="8.3" rx="1"
               fill="#8b837e" opacity="0.45"/>
         
-        <rect x="121.5" y="32.8" width="7.0" height="47.2" rx="1"
+        <rect x="121.5" y="44.6" width="7.0" height="35.4" rx="1"
               fill="#8b837e" opacity="0.45"/>
         
-        <rect x="131.5" y="57.0" width="7.0" height="23.0" rx="1"
+        <rect x="131.5" y="62.7" width="7.0" height="17.3" rx="1"
               fill="#8b837e" opacity="0.45"/>
         
-        <rect x="141.5" y="66.5" width="7.0" height="13.5" rx="1"
+        <rect x="141.5" y="69.9" width="7.0" height="10.1" rx="1"
               fill="#8b837e" opacity="0.45"/>
         
-        <rect x="151.5" y="11.4" width="7.0" height="68.6" rx="1"
+        <rect x="151.5" y="28.6" width="7.0" height="51.4" rx="1"
               fill="var(--brand)" opacity="0.75"/>
         
-        <rect x="161.5" y="61.1" width="7.0" height="18.9" rx="1"
+        <rect x="161.5" y="65.8" width="7.0" height="14.2" rx="1"
               fill="#8b837e" opacity="0.45"/>
         
-        <rect x="171.5" y="67.6" width="7.0" height="12.4" rx="1"
+        <rect x="171.5" y="70.7" width="7.0" height="9.3" rx="1"
               fill="#8b837e" opacity="0.45"/>
         
-        <rect x="181.5" y="50.7" width="7.0" height="29.3" rx="1"
+        <rect x="181.5" y="58.1" width="7.0" height="21.9" rx="1"
               fill="#8b837e" opacity="0.45"/>
         
-        <rect x="191.5" y="33.4" width="7.0" height="46.6" rx="1"
+        <rect x="191.5" y="45.1" width="7.0" height="34.9" rx="1"
               fill="#8b837e" opacity="0.45"/>
         
-        <rect x="201.5" y="63.6" width="7.0" height="16.4" rx="1"
+        <rect x="201.5" y="67.7" width="7.0" height="12.3" rx="1"
               fill="#8b837e" opacity="0.45"/>
         
-        <rect x="211.5" y="24.5" width="7.0" height="55.5" rx="1"
+        <rect x="211.5" y="38.3" width="7.0" height="41.7" rx="1"
               fill="var(--brand)" opacity="0.75"/>
         
-        <rect x="221.5" y="58.8" width="7.0" height="21.2" rx="1"
+        <rect x="221.5" y="64.1" width="7.0" height="15.9" rx="1"
               fill="#8b837e" opacity="0.45"/>
         
-        <rect x="231.5" y="5.9" width="7.0" height="74.1" rx="1"
+        <rect x="231.5" y="24.5" width="7.0" height="55.5" rx="1"
               fill="var(--brand)" opacity="0.75"/>
         
-        <rect x="241.5" y="61.9" width="7.0" height="18.1" rx="1"
+        <rect x="241.5" y="66.5" width="7.0" height="13.5" rx="1"
               fill="#8b837e" opacity="0.45"/>
         
-        <rect x="251.5" y="36.3" width="7.0" height="43.7" rx="1"
+        <rect x="251.5" y="47.2" width="7.0" height="32.8" rx="1"
               fill="#8b837e" opacity="0.45"/>
         
-        <rect x="261.5" y="72.7" width="7.0" height="7.3" rx="1"
+        <rect x="261.5" y="74.6" width="7.0" height="5.4" rx="1"
               fill="#8b837e" opacity="0.45"/>
         
-        <rect x="271.5" y="49.2" width="7.0" height="30.8" rx="1"
+        <rect x="271.5" y="56.9" width="7.0" height="23.1" rx="1"
               fill="#8b837e" opacity="0.45"/>
         
-        <rect x="281.5" y="29.4" width="7.0" height="50.6" rx="1"
-              fill="#8b837e" opacity="0.45"/>
+        <rect x="281.5" y="10.3" width="7.0" height="69.7" rx="1"
+              fill="var(--brand)" opacity="0.75"/>
         
-        <line x1="0" y1="26.7" x2="300" y2="26.7" stroke="#8b837e" stroke-width="0.8" stroke-dasharray="4,3" opacity="0.6"/>
+        <line x1="0" y1="40.0" x2="300" y2="40.0" stroke="#8b837e" stroke-width="0.8" stroke-dasharray="4,3" opacity="0.6"/>
       </svg>
-      <span style="position:absolute;right:0;top:calc(33.375% - 12px);font-size:0.55rem;color:var(--muted)">10k</span>
+      <span style="position:absolute;right:0;top:calc(50.0% - 12px);font-size:0.55rem;color:var(--muted)">10k</span>
       <div id="st-ch" style="display:none;position:absolute;top:0;bottom:0;width:1px;background:rgba(22,17,15,0.25);pointer-events:none;z-index:5"></div>
       <div id="st-tt" style="display:none;position:absolute;top:2px;background:var(--card);border:1px solid var(--border);border-radius:6px;padding:5px 8px;white-space:nowrap;pointer-events:none;z-index:20;box-shadow:0 4px 14px rgba(22,17,15,0.14);font-size:0.65rem"></div>
     </div>
@@ -1844,16 +1847,16 @@
     </div>
     <div style="display:flex;align-items:center;gap:8px">
       <div>
-        <div style="font-size:1.1rem;font-weight:900;color:var(--text);line-height:1">9.489</div>
+        <div style="font-size:1.1rem;font-weight:900;color:var(--text);line-height:1">17.426</div>
         <div style="font-size:0.6rem;color:var(--muted)">Gestern · Schritte</div>
       </div>
       <div style="flex:1;height:1px;background:var(--border)"></div>
       <div style="text-align:right">
-        <div style="font-size:0.85rem;font-weight:700;color:var(--text)">Ø 7.016</div>
+        <div style="font-size:0.85rem;font-weight:700;color:var(--text)">Ø 8.338</div>
         <div style="font-size:0.6rem;color:var(--muted)">7 Tage</div>
       </div>
       <div style="text-align:right">
-        <div style="font-size:0.85rem;font-weight:700;color:var(--muted)">Ø 6.319</div>
+        <div style="font-size:0.85rem;font-weight:700;color:var(--muted)">Ø 6.592</div>
         <div style="font-size:0.6rem;color:var(--muted)">30 Tage</div>
       </div>
     </div>
@@ -2278,14 +2281,14 @@
   
 
   
-  var stPts = [{"x":1.7,"d":"13.11.26","v":12257},{"x":5.0,"d":"14.11.26","v":3330},{"x":8.3,"d":"15.11.26","v":12887},{"x":11.7,"d":"16.11.26","v":1674},{"x":15.0,"d":"17.11.26","v":5008},{"x":18.3,"d":"18.11.26","v":7192},{"x":21.7,"d":"19.11.26","v":2800},{"x":25.0,"d":"20.11.26","v":9491},{"x":28.3,"d":"21.11.26","v":2614},{"x":31.7,"d":"22.11.26","v":11780},{"x":35.0,"d":"23.11.26","v":3923},{"x":38.3,"d":"24.11.26","v":2078},{"x":41.7,"d":"25.11.26","v":8849},{"x":45.0,"d":"26.11.26","v":4319},{"x":48.3,"d":"27.11.26","v":2527},{"x":51.7,"d":"28.11.26","v":12855},{"x":55.0,"d":"29.11.26","v":3540},{"x":58.3,"d":"30.11.26","v":2326},{"x":61.7,"d":"01.12.26","v":5487},{"x":65.0,"d":"02.12.26","v":8737},{"x":68.3,"d":"03.12.26","v":3084},{"x":71.7,"d":"04.12.26","v":10414},{"x":75.0,"d":"05.12.26","v":3980},{"x":78.3,"d":"06.12.26","v":13887},{"x":81.7,"d":"07.12.26","v":3385},{"x":85.0,"d":"08.12.26","v":8201},{"x":88.3,"d":"09.12.26","v":1362},{"x":91.7,"d":"10.12.26","v":5769},{"x":95.0,"d":"11.12.26","v":9489}];
+  var stPts = [{"x":1.7,"d":"13.11.26","v":12257},{"x":5.0,"d":"14.11.26","v":3330},{"x":8.3,"d":"15.11.26","v":12887},{"x":11.7,"d":"16.11.26","v":1674},{"x":15.0,"d":"17.11.26","v":5008},{"x":18.3,"d":"18.11.26","v":7192},{"x":21.7,"d":"19.11.26","v":2800},{"x":25.0,"d":"20.11.26","v":9491},{"x":28.3,"d":"21.11.26","v":2614},{"x":31.7,"d":"22.11.26","v":11780},{"x":35.0,"d":"23.11.26","v":3923},{"x":38.3,"d":"24.11.26","v":2078},{"x":41.7,"d":"25.11.26","v":8849},{"x":45.0,"d":"26.11.26","v":4319},{"x":48.3,"d":"27.11.26","v":2527},{"x":51.7,"d":"28.11.26","v":12855},{"x":55.0,"d":"29.11.26","v":3540},{"x":58.3,"d":"30.11.26","v":2326},{"x":61.7,"d":"01.12.26","v":5487},{"x":65.0,"d":"02.12.26","v":8737},{"x":68.3,"d":"03.12.26","v":3084},{"x":71.7,"d":"04.12.26","v":10414},{"x":75.0,"d":"05.12.26","v":3980},{"x":78.3,"d":"06.12.26","v":13887},{"x":81.7,"d":"07.12.26","v":3385},{"x":85.0,"d":"08.12.26","v":8201},{"x":88.3,"d":"09.12.26","v":1362},{"x":91.7,"d":"10.12.26","v":5769},{"x":95.0,"d":"11.12.26","v":17426}];
   bindChartHover('st-wrap','st-ch','st-tt', stPts, '#d1450f', function(p){
     return p.v.toLocaleString('de-DE') + ' Schritte';
   });
   
 
   
-  var slPts = [{"x":0.0,"d":"12.11.26","v":8.4},{"x":3.3,"d":"13.11.26","v":8.6},{"x":6.7,"d":"14.11.26","v":7.0},{"x":10.0,"d":"15.11.26","v":8.9},{"x":13.3,"d":"16.11.26","v":7.9},{"x":16.7,"d":"17.11.26","v":7.5},{"x":20.0,"d":"18.11.26","v":6.4},{"x":23.3,"d":"19.11.26","v":8.6},{"x":26.7,"d":"20.11.26","v":8.6},{"x":30.0,"d":"21.11.26","v":5.5},{"x":33.3,"d":"22.11.26","v":8.1},{"x":36.7,"d":"23.11.26","v":9.9},{"x":40.0,"d":"24.11.26","v":7.0},{"x":43.3,"d":"25.11.26","v":8.1},{"x":46.7,"d":"26.11.26","v":6.5},{"x":50.0,"d":"27.11.26","v":6.8},{"x":53.3,"d":"28.11.26","v":8.9},{"x":56.7,"d":"29.11.26","v":8.8},{"x":60.0,"d":"30.11.26","v":8.6},{"x":63.3,"d":"01.12.26","v":7.7},{"x":66.7,"d":"02.12.26","v":7.7},{"x":70.0,"d":"03.12.26","v":7.7},{"x":73.3,"d":"04.12.26","v":7.8},{"x":76.7,"d":"05.12.26","v":6.9},{"x":80.0,"d":"06.12.26","v":7.2},{"x":83.3,"d":"07.12.26","v":9.3},{"x":86.7,"d":"08.12.26","v":8.1},{"x":90.0,"d":"09.12.26","v":8.4},{"x":93.3,"d":"10.12.26","v":7.7},{"x":96.7,"d":"11.12.26","v":7.8}];
+  var slPts = [{"x":0.0,"d":"12.11.26","v":8.4},{"x":3.3,"d":"13.11.26","v":8.6},{"x":6.7,"d":"14.11.26","v":7.0},{"x":10.0,"d":"15.11.26","v":8.9},{"x":13.3,"d":"16.11.26","v":7.9},{"x":16.7,"d":"17.11.26","v":7.5},{"x":20.0,"d":"18.11.26","v":6.4},{"x":23.3,"d":"19.11.26","v":8.6},{"x":26.7,"d":"20.11.26","v":8.6},{"x":30.0,"d":"21.11.26","v":5.5},{"x":33.3,"d":"22.11.26","v":8.1},{"x":36.7,"d":"23.11.26","v":9.9},{"x":40.0,"d":"24.11.26","v":7.0},{"x":43.3,"d":"25.11.26","v":8.1},{"x":46.7,"d":"26.11.26","v":6.5},{"x":50.0,"d":"27.11.26","v":6.8},{"x":53.3,"d":"28.11.26","v":8.9},{"x":56.7,"d":"29.11.26","v":8.8},{"x":60.0,"d":"30.11.26","v":8.6},{"x":63.3,"d":"01.12.26","v":7.7},{"x":66.7,"d":"02.12.26","v":7.7},{"x":70.0,"d":"03.12.26","v":7.7},{"x":73.3,"d":"04.12.26","v":7.8},{"x":76.7,"d":"05.12.26","v":6.9},{"x":80.0,"d":"06.12.26","v":7.2},{"x":83.3,"d":"07.12.26","v":9.3},{"x":86.7,"d":"08.12.26","v":8.1},{"x":90.0,"d":"09.12.26","v":8.4},{"x":93.3,"d":"10.12.26","v":7.7},{"x":96.7,"d":"11.12.26","v":7.8},{"x":100.0,"d":"12.12.26","v":6.3}];
   bindChartHover('sl-wrap','sl-ch','sl-tt', slPts, '#57504c', function(p){
     return p.v + 'h ' + (p.v < 7 ? '\u{1F62C}' : p.v >= 8 ? '\u{1F634}' : '');
   });
