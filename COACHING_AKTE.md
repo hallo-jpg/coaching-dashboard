@@ -1,9 +1,18 @@
 # Coaching-Akte – Logs & Notizen
 
-*Letzte Aktualisierung: 10. Dezember 2026*
+*Letzte Aktualisierung: 13. Dezember 2026*
 
 ---
 
+
+## 13. Dezember 2026 – KW51 geplant · KW50 Retro
+
+**KW50 Retro:** 🟢 Kern 3/3 · Lauf 19,3 km (+14 %, Grenze 18,6 – Longrun 8,1 statt 7,4 km) · Kadenz Easy 170 · Kraft 2/2 ·
+HIT 4×5 @ 340W 4/4 ohne Abfall, Lauf 5×3 5/5 @ 5:27–5:37 – beide Qualitäten mit Reserve.
+**KW51 (Stefan 13.12.: Di abends ok · Mi Weihnachtsfeier → Ruhetag · Fr nach der Arbeit · Sa 3h · So früh):**
+Di HIT_EB 4×6 @ 341W (Pause 4min, 3×6 zählt) · Fr Lauf 4×4 @ 5:37–5:52 · Sa LIT 2h45 · So Plyo-Start + Longrun 54min
++ Kraft L. ~408 TSS (+9 % auf 374 Ist, daher 2h45 statt 3h). Lauf 19,5 km bewusst flach, weil die Plyometrie startet
+(R-2.4).
 
 ## 10. Dezember 2026 – Wissensstruktur abgeschlossen
 
