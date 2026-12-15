@@ -1,9 +1,17 @@
 # Coaching-Akte – Logs & Notizen
 
-*Letzte Aktualisierung: 13. Dezember 2026*
+*Letzte Aktualisierung: 15. Dezember 2026*
 
 ---
 
+
+## 15. Dezember 2026 – Bugfix: Cooldown-Rampe lief aufwärts
+
+Stefan: der Cooldown der HIT 4×6 stieg an statt abzufallen. Ursache im intervals-MCP (`intervals-mcp/server.js`,
+`buildZwo` + `generate_zwo`): intervals.icu liest beim `<Cooldown>` `PowerLow` als Start und `PowerHigh` als Ende –
+der Server schrieb es vertauscht, und `buildZwo` ignorierte zudem `power_pct_low/high` (Defaults 40→55). Gefixt und
+gegen intervals.icu geprüft (55 → 45 % kommt absteigend an). Keine weiteren geplanten Workouts betroffen. Wirkt nach
+Neustart des MCP-Servers.
 
 ## 13. Dezember 2026 – KW51 geplant · KW50 Retro
 

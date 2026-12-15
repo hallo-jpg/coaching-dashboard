@@ -287,7 +287,10 @@ function buildZwo(name, description, steps) {
     if (s.warmup) {
       return `    <Warmup Duration="${s.duration_secs}" PowerLow="${p(s.power_pct_low ?? 40)}" PowerHigh="${p(s.power_pct_high ?? s.power_pct ?? 55)}"/>`;
     } else if (s.cooldown) {
-      return `    <Cooldown Duration="${s.duration_secs}" PowerLow="${p(s.power_pct_end ?? s.power_pct ?? 40)}" PowerHigh="${p(s.power_pct_start ?? s.power_pct ?? 55)}"/>`;
+      // ZWO/intervals.icu: PowerLow = Startwert, PowerHigh = Endwert (auch beim Cooldown) → absteigend high → low
+      const cdStart = s.power_pct_high ?? s.power_pct_start ?? s.power_pct ?? 55;
+      const cdEnd = s.power_pct_low ?? s.power_pct_end ?? s.power_pct ?? 40;
+      return `    <Cooldown Duration="${s.duration_secs}" PowerLow="${p(cdStart)}" PowerHigh="${p(cdEnd)}"/>`;
     } else if (s.reps) {
       return `    <IntervalsT Repeat="${s.reps}" OnDuration="${s.steps[0].duration_secs}" OffDuration="${s.steps[1]?.duration_secs ?? 60}" OnPower="${p(s.steps[0].power_pct ?? 100)}" OffPower="${p(s.steps[1]?.power_pct ?? 50)}"/>`;
     } else {
@@ -520,7 +523,7 @@ server.tool(
       if (s.type === "warmup") {
         return `    <Warmup Duration="${s.duration_secs}" PowerLow="${pct(s.power_pct_start ?? 40)}" PowerHigh="${pct(s.power_pct_end ?? s.power_pct ?? 55)}">${s.text ? `\n      <textevent timeoffset="0" message="${s.text}"/>` : ""}\n    </Warmup>`;
       } else if (s.type === "cooldown") {
-        return `    <Cooldown Duration="${s.duration_secs}" PowerLow="${pct(s.power_pct_end ?? 40)}" PowerHigh="${pct(s.power_pct_start ?? s.power_pct ?? 55)}">${s.text ? `\n      <textevent timeoffset="0" message="${s.text}"/>` : ""}\n    </Cooldown>`;
+        return `    <Cooldown Duration="${s.duration_secs}" PowerLow="${pct(s.power_pct_start ?? s.power_pct ?? 55)}" PowerHigh="${pct(s.power_pct_end ?? 40)}">${s.text ? `\n      <textevent timeoffset="0" message="${s.text}"/>` : ""}\n    </Cooldown>`;
       } else if (s.type === "ramp") {
         return `    <Ramp Duration="${s.duration_secs}" PowerLow="${pct(s.power_pct_start ?? 40)}" PowerHigh="${pct(s.power_pct_end ?? 80)}">${s.text ? `\n      <textevent timeoffset="0" message="${s.text}"/>` : ""}\n    </Ramp>`;
       } else {
