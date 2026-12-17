@@ -6,7 +6,7 @@ import html
 import math
 import json
 import re
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 import requests
 from jinja2 import Environment, FileSystemLoader
@@ -2299,6 +2299,67 @@ def _key_workouts(days: list) -> str:
                if d["workout"] and not d["rest"]
                and not d["workout"].lower().startswith("lit")]
     return " · ".join(non_lit[:3]) if non_lit else "–"
+
+# ── iPhone-Widget (docs/widget.json) ──────────────────────────────────────────
+# Spec: docs/superpowers/specs/2026-12-17-iphone-widget-design.md
+
+WIDGET_SHORT_MAX = 15
+_WIDGET_TAGS = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"]
+
+
+def short_workout(text: str) -> str:
+    """Kurzname einer Einheit fürs Widget, höchstens 15 Zeichen."""
+    import unicodedata
+    t = "".join(ch for ch in (text or "")
+                if unicodedata.category(ch) not in ("So", "Sk", "Cf", "Mn", "Cs"))
+    t = re.sub(r"\s+", " ", t).strip().split(" – ")[0]
+    parts = [p.strip() for p in t.split(" + ") if p.strip()]
+    main = next((p for p in parts if not re.match(r"(Plyo|Kraft)\b", p)), parts[0] if parts else "")
+    main = re.sub(r"\([^)]*\)", "", main)
+    main = re.sub(r"\b(progressiv|locker)\b", "", main)
+    if main.startswith("Lauf-"):
+        m = re.search(r"\d+×\S+", main)
+        if m:
+            main = "Lauf " + m.group()
+    main = re.sub(r"\s+", " ", main).strip()
+    if not main:
+        return "Training"
+    if len(main) <= WIDGET_SHORT_MAX:
+        return main
+    out = ""
+    for word in main.split(" "):
+        cand = f"{out} {word}".strip()
+        if len(cand) > WIDGET_SHORT_MAX:
+            break
+        out = cand
+    return out or main[:WIDGET_SHORT_MAX]
+
+
+def build_widget_data(ctx: dict, monday: date, now: datetime) -> dict:
+    """Die Werte des Dashboards, die das iPhone-Widget zeigt – ohne HRV, Schlaf, Gewicht."""
+    days = []
+    for d in ctx.get("days") or []:
+        if d.get("tag") not in _WIDGET_TAGS:
+            continue
+        day = monday + timedelta(days=_WIDGET_TAGS.index(d["tag"]))
+        days.append({"date": day.isoformat(), "name": d.get("workout") or "",
+                     "short": short_workout(d.get("workout") or ""),
+                     "tss": d.get("tss_plan") or 0, "kern": bool(d.get("kern")),
+                     "done": bool(d.get("done")), "rest": bool(d.get("rest"))})
+    chart = ctx.get("fitness_chart") or {}
+    pts = chart.get("pts") or [] if chart.get("available") else []
+    hist = [round(p["c"], 1) for p in pts if not p.get("p")][-42:]
+    fc = ([hist[-1]] + [round(p["c"], 1) for p in pts if p.get("p")])[:15] if hist else []
+    ctl, atl = ctx.get("ctl") or 0, ctx.get("atl") or 0
+    return {
+        "at": now.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "kw": ctx.get("kw"),
+        "readiness": None if ctx.get("biometrics_pending") else ctx.get("readiness_score"),
+        "ctl": round(ctl, 1), "atl": round(atl, 1), "tsb": round(ctl - atl, 1),
+        "tss_done": round(ctx.get("tss_ist") or 0), "tss_plan": round(ctx.get("tss_plan") or 0),
+        "days": days, "ctl_hist": hist, "ctl_fc": fc,
+    }
+
 
 # ── Renderer + entry point ────────────────────────────────────────────────────
 
