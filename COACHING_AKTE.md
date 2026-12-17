@@ -1,9 +1,15 @@
 # Coaching-Akte – Logs & Notizen
 
-*Letzte Aktualisierung: 15. Dezember 2026*
+*Letzte Aktualisierung: 17. Dezember 2026*
 
 ---
 
+
+## 17. Dezember 2026 – KW51 Fr: 4×800m statt 4×4min
+
+Stefan läuft Fr mit einem Kumpel → Lauf-Qualität als 4×800m (4:30–4:42 = 5:37–5:52/km, Zone für ~4,5-min-Intervalle,
+R-1.6), Trabpause 400m, Distanz über `distance_m`. Gleicher Reiz, ~18 statt 16 min im Zielbereich, 7,0 km (Woche
+~19,7, Grenze 21,2). Load 71 statt 65 → KW51 ~414. Altes 4×4 in intervals.icu gelöscht.
 
 ## 15. Dezember 2026 – Bugfix: Cooldown-Rampe lief aufwärts
 
