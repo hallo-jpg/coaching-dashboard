@@ -89,3 +89,14 @@ def test_widget_data_empty_week():
 def test_widget_data_without_chart():
     w = build_widget_data(_ctx(fitness_chart={"available": False}), date(2026, 12, 14), NOW)
     assert w["ctl_hist"] == [] and w["ctl_fc"] == []
+
+
+def test_main_writes_widget_json(tmp_path, monkeypatch):
+    import generate
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr(generate, "build_context", lambda kw, monday, sunday: _ctx())
+    monkeypatch.setattr(generate, "render", lambda ctx: "<html></html>")
+    generate.main()
+    assert (tmp_path / "docs" / "dashboard.html").read_text() == "<html></html>"
+    data = json.loads((tmp_path / "docs" / "widget.json").read_text(encoding="utf-8"))
+    assert len(data["days"]) == 7 and data["readiness"] == 75

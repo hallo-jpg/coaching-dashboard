@@ -2380,6 +2380,10 @@ def main() -> None:
     out.parent.mkdir(exist_ok=True)
     out.write_text(html, encoding="utf-8")
     print(f"✓ docs/dashboard.html generated for KW{kw}")
+    # erst nach dem Dashboard: ein Fehler hier darf die Seite nicht verhindern
+    widget = build_widget_data(ctx, monday, datetime.now(timezone.utc))
+    (out.parent / "widget.json").write_text(json.dumps(widget, ensure_ascii=False), encoding="utf-8")
+    print("✓ docs/widget.json generated")
 
 if __name__ == "__main__":
     main()
