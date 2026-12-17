@@ -15,6 +15,8 @@ from generate import build_widget_data, short_workout
     ("🤸 Plyo + 🏃 Longrun 54min progressiv + 💪 Kraft L", "Longrun 54min"),
     ("Longrun locker (optional, vor der Abfahrt)", "Longrun"),
     ("Ruhetag", "Ruhetag"),
+    ("🏖️ Urlaub · 💪 optional: Kraft L (Band)", "Urlaub"),
+    ("optional: Easy 30–50min", "Easy 30–50min"),
     ("💪", "Training"),
     ("", "Training"),
 ])
@@ -100,3 +102,30 @@ def test_main_writes_widget_json(tmp_path, monkeypatch):
     assert (tmp_path / "docs" / "dashboard.html").read_text() == "<html></html>"
     data = json.loads((tmp_path / "docs" / "widget.json").read_text(encoding="utf-8"))
     assert len(data["days"]) == 7 and data["readiness"] == 75
+
+
+def test_widget_data_week_without_plan_file_is_empty():
+    from generate import _empty_days
+    for d in (_empty_days()):
+        d["done"] = False
+    assert build_widget_data(_ctx(days=_empty_days()), date(2026, 12, 14), NOW)["days"] == []
+
+
+def test_widget_data_drops_unplanned_day():
+    ctx = _ctx()
+    ctx["days"][3] = {"tag": "Do", "workout": "", "tss_plan": 0, "kern": False, "done": False, "rest": False}
+    dates = [d["date"] for d in build_widget_data(ctx, date(2026, 12, 14), NOW)["days"]]
+    assert "2026-12-17" not in dates and len(dates) == 6
+
+
+def test_main_keeps_dashboard_when_widget_fails(tmp_path, monkeypatch, capsys):
+    import generate
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr(generate, "build_context", lambda kw, monday, sunday: _ctx())
+    monkeypatch.setattr(generate, "render", lambda ctx: "<html></html>")
+    def boom(*a, **k):
+        raise ValueError("kaputt")
+    monkeypatch.setattr(generate, "build_widget_data", boom)
+    generate.main()  # darf nicht werfen, sonst committet der Workflow das Dashboard nicht
+    assert (tmp_path / "docs" / "dashboard.html").exists()
+    assert "widget.json" in capsys.readouterr().out

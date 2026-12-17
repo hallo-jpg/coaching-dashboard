@@ -2313,7 +2313,7 @@ def short_workout(text: str) -> str:
     t = "".join(ch for ch in (text or "")
                 if unicodedata.category(ch) not in ("So", "Sk", "Cf", "Mn", "Cs"))
     t = re.sub(r"\s+", " ", t).strip().split(" – ")[0]
-    parts = [p.strip() for p in t.split(" + ") if p.strip()]
+    parts = [re.sub(r"^optional:\s*", "", p.strip()) for p in re.split(r" [+·] ", t) if p.strip()]
     main = next((p for p in parts if not re.match(r"(Plyo|Kraft)\b", p)), parts[0] if parts else "")
     main = re.sub(r"\([^)]*\)", "", main)
     main = re.sub(r"\b(progressiv|locker)\b", "", main)
@@ -2338,9 +2338,12 @@ def short_workout(text: str) -> str:
 def build_widget_data(ctx: dict, monday: date, now: datetime) -> dict:
     """Die Werte des Dashboards, die das iPhone-Widget zeigt – ohne HRV, Schlaf, Gewicht."""
     days = []
-    for d in ctx.get("days") or []:
+    planned = [d for d in ctx.get("days") or [] if (d.get("workout") or "").strip()]
+    for d in (ctx.get("days") or []) if planned else []:
         if d.get("tag") not in _WIDGET_TAGS:
             continue
+        if not (d.get("workout") or "").strip() and not d.get("rest"):
+            continue  # ungeplanter Tag: keine Zeile „Training · 0 TSS“
         day = monday + timedelta(days=_WIDGET_TAGS.index(d["tag"]))
         days.append({"date": day.isoformat(), "name": d.get("workout") or "",
                      "short": short_workout(d.get("workout") or ""),
@@ -2380,10 +2383,14 @@ def main() -> None:
     out.parent.mkdir(exist_ok=True)
     out.write_text(html, encoding="utf-8")
     print(f"✓ docs/dashboard.html generated for KW{kw}")
-    # erst nach dem Dashboard: ein Fehler hier darf die Seite nicht verhindern
-    widget = build_widget_data(ctx, monday, datetime.now(timezone.utc))
-    (out.parent / "widget.json").write_text(json.dumps(widget, ensure_ascii=False), encoding="utf-8")
-    print("✓ docs/widget.json generated")
+    # erst nach dem Dashboard und abgefangen: sonst endet der Lauf mit Fehler und
+    # der Workflow committet auch das Dashboard nicht
+    try:
+        widget = build_widget_data(ctx, monday, datetime.now(timezone.utc))
+        (out.parent / "widget.json").write_text(json.dumps(widget, ensure_ascii=False), encoding="utf-8")
+        print("✓ docs/widget.json generated")
+    except Exception as e:
+        print(f"⚠️ docs/widget.json nicht geschrieben: {e}")
 
 if __name__ == "__main__":
     main()
