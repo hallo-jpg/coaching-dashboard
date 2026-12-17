@@ -1,0 +1,130 @@
+{
+ "https://hallo-jpg.github.io/coaching-dashboard/widget.json": {
+  "at": "2026-12-17T07:40:00Z",
+  "kw": 51,
+  "readiness": 75,
+  "hrv": 46,
+  "sleep_h": 7.2,
+  "ctl": 41.2,
+  "atl": 49.0,
+  "tsb": -7.8,
+  "tss_done": 123,
+  "tss_plan": 414,
+  "days": [
+   {
+    "date": "2026-12-14",
+    "name": "LIT 45min + Kraft O",
+    "short": "LIT + Kraft O",
+    "tss": 33,
+    "kern": false,
+    "done": true
+   },
+   {
+    "date": "2026-12-15",
+    "name": "HIT_EB 4×6min @ 341W",
+    "short": "HIT 4×6 341W",
+    "tss": 90,
+    "kern": true,
+    "done": true
+   },
+   {
+    "date": "2026-12-16",
+    "name": "Ruhetag",
+    "short": "Ruhetag",
+    "tss": 0,
+    "kern": false,
+    "done": false,
+    "rest": true
+   },
+   {
+    "date": "2026-12-17",
+    "name": "Easy 30min nach HF",
+    "short": "Easy 30min",
+    "tss": 38,
+    "kern": false,
+    "done": false
+   },
+   {
+    "date": "2026-12-18",
+    "name": "Lauf-VO2max 4×800m",
+    "short": "Lauf 4×800m",
+    "tss": 71,
+    "kern": true,
+    "done": false
+   },
+   {
+    "date": "2026-12-19",
+    "name": "LIT 2h45 @ 186W",
+    "short": "LIT 2h45",
+    "tss": 99,
+    "kern": true,
+    "done": false
+   },
+   {
+    "date": "2026-12-20",
+    "name": "Longrun 54min progressiv",
+    "short": "Longrun 54min",
+    "tss": 83,
+    "kern": true,
+    "done": false
+   }
+  ],
+  "ctl_hist": [
+   36.1,
+   36.4,
+   36.2,
+   36.9,
+   37.3,
+   37.1,
+   36.8,
+   37.4,
+   37.9,
+   38.2,
+   38.0,
+   37.7,
+   38.3,
+   38.8,
+   39.0,
+   38.7,
+   38.4,
+   38.9,
+   39.4,
+   39.6,
+   39.3,
+   39.0,
+   39.5,
+   40.0,
+   40.2,
+   39.9,
+   39.6,
+   40.1,
+   40.6,
+   40.8,
+   40.5,
+   40.2,
+   40.6,
+   41.1,
+   41.4,
+   41.1,
+   40.8,
+   41.2,
+   41.6,
+   41.4,
+   41.0,
+   41.2
+  ],
+  "ctl_fc": [
+   41.2,
+   41.4,
+   42.0,
+   43.1,
+   44.2,
+   43.9,
+   43.6,
+   44.0,
+   44.8,
+   45.3,
+   45.0
+  ]
+ }
+}

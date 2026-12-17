@@ -1,0 +1,8 @@
+{"level": 3, "use": "personal", "core": "readiness score today, today's training session (name, kern flag), tomorrow's session, form (TSB), week TSS done vs planned, week list with done ticks, CTL/form trend", "asked": "", "theme": false, "build": "trip",
+"things": ["heart rate monitor ring", "bike computer screen", "race bib number", "training log page", "start line banner", "track lane"],
+"ideas": [
+ {"name": "Bike computer", "body": "dark screen, big readiness digit in a ring, data fields in a grid like a head unit", "holds": "ring = readiness, fields = today, TSB, week TSS", "detail": "no buttons drawn on the device", "own": false, "ground": "#111418 #1C2128 #3DDC84 #F5F7FA, dark twin same", "type": "rounded", "rows": "day abbrev, session name, TSS right, tick when done", "fit": 5, "calm": false},
+ {"name": "Race bib", "body": "white bib card with big number = readiness, red bar on top with today's session", "holds": "number = readiness, red bar = today", "detail": "no safety pins or texture", "own": false, "ground": "#FFFFFF #E4002B #111111, dark #15171A", "type": "default", "rows": "plain lines with red kern mark", "fit": 3, "calm": false},
+ {"name": "Track lanes", "body": "week as 7 lanes, filled to TSS done", "holds": "lane length = TSS per day", "detail": "no track curve", "own": false, "ground": "#C8553D #F4EDE4 #1D1D1D, dark #1A1614", "type": "rounded", "rows": "lane per day", "fit": 3, "calm": false},
+ {"name": "Calm card", "body": "white card, ink and gray text, one green accent for ring and week bar", "holds": "ring = readiness, bar = week TSS", "detail": "no decoration", "own": false, "ground": "#FFFFFF #111111 #8A8F98 #1E9E5A, dark #121417", "type": "default", "rows": "day, session, tick", "fit": 4, "calm": true}
+]}
