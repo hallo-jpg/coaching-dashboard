@@ -22,3 +22,5 @@ venv/
 *.log
 .superpowers/
 .worktrees/
+widget-ios/index.html
+widget-ios/preview.json
