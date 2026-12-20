@@ -1,9 +1,21 @@
 # Coaching-Akte – Logs & Notizen
 
-*Letzte Aktualisierung: 17. Dezember 2026*
+*Letzte Aktualisierung: 20. Dezember 2026*
 
 ---
 
+
+## 20. Dezember 2026 – KW51 Retro + KW52 geplant
+
+**KW51 Retro:** 🟢 Kern 3/3 · Lauf 19,9 km (+3 %) · Kadenz Easy 174 · Kraft 1/2 (Kraft L ausgelassen, Zeit) · HIT 4×6
+@ 340W 4/4 ohne Abfall (RPE 8), Lauf 4×800 gehalten (I1 22 s zu schnell, RPE 8, Bahn) – beide Qualitäten mit Reserve.
+TSS 433 / 414.
+**KW52 (Stefan 20.12.: Mo abends · Di · Mi nur morgens · Do ~2h, „egal“ → Ruhetag · Fr bis 3h morgens · Sa max. 3h ·
+So ~1,5h vormittags, keine Bahn):** Mo LIT 1h + Kraft O · Di HIT_EB 4×6 @ 341W, Pause 3 statt 4min (3×6 zählt) ·
+Mi Easy 35min + Kraft L früh · Do Ruhetag · Fr Lauf-VO2max 4×4min @ 5:37–5:52 vormittags (auf Zeit, weil keine Bahn) ·
+Sa LIT 3h · So Plyo + Longrun 58min. ~427 TSS, flach auf 433 (4. Belastungswoche, Urlaub = Entlastung). Lauf ~20,5 km
+(Grenze 21,9). **R-8.4 geklärt** (Coach-Ruling, kein Einwand): R-1.13 gilt vor der Arbeit, am Feiertag ist Qualität
+vormittags mit Frühstück 2–2,5h vorher ok → in R-1.13 ergänzt. Stub KW02 angelegt.
 
 ## 17. Dezember 2026 – KW51 Fr: 4×800m statt 4×4min
 

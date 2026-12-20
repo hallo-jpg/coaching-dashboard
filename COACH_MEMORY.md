@@ -2,7 +2,7 @@
 
 *Führende Quelle für alles, was der Coach über Stefan gelernt hat oder was Stefan korrigiert hat und das nicht aus
 den Daten oder der allgemeinen Methodik folgt. Gilt in jeder Session – lokal wie in der Claude-App. Stand:
-10. Dezember 2026.*
+20. Dezember 2026.*
 
 **Leseregel:** Ist die Anwendung einer Regel nicht eindeutig – und bei jeder Korrektur durch Stefan – den
 Hintergrund lesen: `COACH_MEMORY_HINTERGRUND.md`, gleiche Nummer (R-1.3 → H-1.3).
@@ -139,6 +139,8 @@ gestrichen, nicht die Qualität.
 wandert die **Qualität auf einen anderen Abend** und der Morgen-Slot bekommt den Easy-Lauf oder eine lockere
 Rolleneinheit (locker morgens ist unkritisch und geht auch nüchtern). Erst wenn kein Abend frei ist, morgens planen –
 dann mit kürzerem Format und Snack 2–2,5h vorher.
+An **freien Tagen** (Feiertag, Urlaub, kein Arbeitstag danach) greift die Regel nicht: Qualität am Vormittag ist ok,
+Start ab ~9:30 mit Frühstück 2–2,5h vorher (Coach-Ruling 20.12.2026 für KW52 Fr 25.12., Stefan ohne Einwand).
 Harte Einheiten mit einer **Untergrenze** planen, nicht mit einem Soll: bei Zweifeln an einem neuen Format die
 bestandene Einheit explizit kleiner definieren als das Maximum (z.B. „3×5 zählt, das 4. Intervall ist Bonus – nur
 anfangen, wenn nach der Pause die Beine mitgehen“).
@@ -749,9 +751,6 @@ Regel 4). Für Stefan „eigentlich egal“ – nicht ausführlich nachfragen.
 
 *R-8.3 entfällt – geklärt 10.12.2026: Kraft-Lage flexibel (R-2.4).*
 
-### R-8.4 kw52 Fr Lauf-VO2max „morgens“ gegen R-1.13 (offen seit 10.12.2026)
-**Anwenden:** `planung/kw52.md` legt die Lauf-VO2max am Fr (1. Feiertag) auf morgens – R-1.13: keine Qualität im
-Morgen-Slot. **In der Planung von KW52 klären** (Feiertag ohne Arbeit = Ausnahme, oder auf den Nachmittag legen).
-**Warum:** Der Plan wurde vor R-1.13 geschrieben; ob die Regel an einem freien Tag greift, ist nicht entschieden.
+*R-8.4 entfällt – geklärt 20.12.2026: R-1.13 gilt vor der Arbeit, an freien Tagen ist Qualität am Vormittag ok (R-1.13).*
 
 *R-8.5 entfällt – geklärt 10.12.2026: Kraft-Lage flexibel, Entscheidung in der Planung (R-2.4).*

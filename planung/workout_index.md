@@ -80,6 +80,7 @@
 | HIT_EB_8x1_Glykolyse_Aktivierung.zwo | 1:45h | 96 | KW21 – Glykolyse-Aktivierung |
 | 🤖 HIT_EB 4×5min – 340W · Coach (workout_steps) | ~1:15h | ~85 | KW50 – 4×5 @ 110%, 3min Pause · ⚠️ Version 9.12. ohne Primer – bei Wiederverwendung Warmup aus `HIT_EB_4x4` (3min 60/75/90% + 5min locker) |
 | 🤖 HIT_EB 4×6min – 341W · Coach (workout_steps) | 1:12h | ~90 | KW51 – 4×6 @ 110 %, 4min Pause (Bibliothek 3min) · Warmup aus `HIT_EB_4x6` gekürzt: 10min Einfahren + 3min 60/75/90 % + 5min locker |
+| 🤖 HIT_EB 4×6min – 341W · Coach, Pause 3min (workout_steps) | 1:08h | 87 | KW52 – 4×6 @ 110 %, 3min Pause wie Bibliothek · Warmup wie KW51 (10min Einfahren + 3min 60/75/90 % + 5min locker) |
 
 ---
 
