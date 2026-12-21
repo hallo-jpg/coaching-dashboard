@@ -218,16 +218,19 @@ Der Rad-Kraftreiz bleibt **KA auf der Rolle (91% FTP @ 55rpm)**.
 - **Volumen Oberkörper:** ~6–8 harte Sätze pro Muskelgruppe und Woche (vorher ~10 auf zwei Einheiten).
   Ehrlich: das ist Erhalt plus langsamer Aufbau. In der Praxis kein Verlust, weil die zweite Einheit
   ohnehin regelmäßig ausfiel.
-- **Ablauf:** Übungen als Paare (a/b im Wechsel), 60–90s Pause pro Paar.
+- **Ablauf:** Übung für Übung – erst alle Sätze einer Übung, dann die nächste, **keine Paare** (Stefan, 21.12.2026:
+  „hab es bisher schon immer so gemacht“). **60 s Pause** zwischen den Sätzen, bei den Grundübungen (Liegestütze,
+  Schulterdrücken, Pike-Liegestütze, Hip Thrust) bis 90 s, wenn die Wdh stark einbrechen. Einbeinig: beide Seiten
+  direkt hintereinander, dann die Pause. Beschreibung in intervals.icu nach R-6.16.
 
 | Kraft L – Lauf-Athletik (~25–30min) | Sätze × Wdh |
 |---|---|
-| 1a Wadenheben gestreckt, einbeinig, KH in der Hand | 3 × 12–15 je Seite, 3s runter |
-| 1b Einbeinige RDL mit KH | 3 × 10 je Seite |
-| 2a Wadenheben gebeugtes Knie, **stehend, einbeinig** auf Stufe (Knie 30–40° halten, KH auf derselben Seite) | 3 × 12–15 je Seite, 3s runter, 1s Pause unten |
-| 2b Hip Thrust mit KH auf der Hüfte | 3 × 12–15 |
-| 3a Copenhagen Plank | 2 × 20–30s je Seite |
-| 3b Monster Walks mit Mini-Band | 2 × 15 Schritte je Richtung |
+| 1. Wadenheben gestreckt, einbeinig, KH in der Hand | 3 × 12–15 je Seite, 3s runter |
+| 2. Einbeinige RDL mit KH | 3 × 10 je Seite |
+| 3. Wadenheben gebeugtes Knie, **stehend, einbeinig** auf Stufe (Knie 30–40° halten, KH auf derselben Seite) | 3 × 12–15 je Seite, 3s runter, 1s Pause unten |
+| 4. Hip Thrust mit KH auf der Hüfte | 3 × 12–15 |
+| 5. Copenhagen Plank | 2 × 20–30s je Seite |
+| 6. Monster Walks mit Mini-Band | 2 × 15 Schritte je Richtung |
 
 **Plyometrie ab KW51** (nicht früher – Wadengeschichte 8/2026, und Sprünge belasten dieselben Strukturen wie
 die Laufkilometer): 5–8min **vor** dem Kräftigungsteil, auf frischen Beinen. Pogo Hops 3 × 20 · Ankle Hops
@@ -236,14 +239,14 @@ gleichzeitig hochfahren.
 
 | Kraft O – Oberkörper (~30–35min, alles zuhause) | Sätze × Wdh |
 |---|---|
-| 1a Liegestütze (Füße erhöht = schwerer) | 3 × bis 1–2 vor Versagen |
-| 1b Band-Latzug kniend (Band oben an der Tür) | 3 × 12–20 |
-| 2a KH-Schulterdrücken | 3 × 10–20 |
-| 2b Vorgebeugtes Rudern mit beiden KH | 3 × 12–20 |
-| 3a Pike-Liegestütze (Schulter) | 2 × bis 1–2 vor Versagen |
-| 3b Band Pull-Apart oder Face Pull | 3 × 15–25 |
-| 4a KH-Bizepscurl | 2 × 12–20 |
-| 4b Trizeps überkopf mit KH | 2 × 12–20 |
+| 1. Liegestütze (Füße erhöht = schwerer) | 3 × bis 1–2 vor Versagen |
+| 2. Band-Latzug kniend (Band oben an der Tür) | 3 × 12–20 |
+| 3. KH-Schulterdrücken | 3 × 10–20 |
+| 4. Vorgebeugtes Rudern mit beiden KH | 3 × 12–20 |
+| 5. Pike-Liegestütze (Schulter) | 2 × bis 1–2 vor Versagen |
+| 6. Band Pull-Apart oder Face Pull | 3 × 15–25 |
+| 7. KH-Bizepscurl | 2 × 12–20 |
+| 8. Trizeps überkopf mit KH | 2 × 12–20 |
 
 **Reise-Variante (nur Bänder, z. B. London):** Liegestütze (Füße aufs Bett) · Band-Rudern (Tür/Bettpfosten) ·
 Band-Schulterdrücken (aufs Band stellen) · Band Pull-Apart · Band-Curls · Pike-Liegestütze · einbeiniges

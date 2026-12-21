@@ -9,9 +9,10 @@
 
 Stefan: Kraft-Workouts in intervals.icu schlecht lesbar. Ursache: intervals.icu rendert Markdown, einfache
 Zeilenumbrüche fallen weg. Neues Format getestet an Kraft O (Mo), Kraft L (Mi), Plyo-Block (So) – abgenommen →
-R-6.16, Skill Kraft-Abschnitt. Hevy/COROS als Weg geprüft und zurückgestellt (H-6.16). **Test läuft noch:** Kraft KW52
-Übung für Übung statt in Paaren, 60 s Pause (bis 90 s bei Grundübungen) – nach Stefans Feedback zu Kraft O
-`athlete/profil.md` → Ablauf umstellen und die schon angelegten Kraft-Einheiten KW53–KW02 nachziehen.
+R-6.16, Skill Kraft-Abschnitt. Hevy/COROS als Weg geprüft und zurückgestellt (H-6.16). **Ablauf dauerhaft umgestellt**
+(Stefan: „hab es bisher schon immer so gemacht und nie paarweise“): Übung für Übung statt Paare, 60 s Pause (bis 90 s
+bei Grundübungen) → `athlete/profil.md` → Krafttraining, Übungslisten 1.–n. statt a/b. KW52 schon so angelegt; ab KW53
+noch keine Kraft-Einheiten in intervals.icu.
 
 ## 20. Dezember 2026 – KW51 Retro + KW52 geplant
 
