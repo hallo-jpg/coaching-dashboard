@@ -1,9 +1,17 @@
 # Coaching-Akte – Logs & Notizen
 
-*Letzte Aktualisierung: 20. Dezember 2026*
+*Letzte Aktualisierung: 21. Dezember 2026*
 
 ---
 
+
+## 21. Dezember 2026 – Kraft-Beschreibungen neu formatiert (R-6.16)
+
+Stefan: Kraft-Workouts in intervals.icu schlecht lesbar. Ursache: intervals.icu rendert Markdown, einfache
+Zeilenumbrüche fallen weg. Neues Format getestet an Kraft O (Mo), Kraft L (Mi), Plyo-Block (So) – abgenommen →
+R-6.16, Skill Kraft-Abschnitt. Hevy/COROS als Weg geprüft und zurückgestellt (H-6.16). **Test läuft noch:** Kraft KW52
+Übung für Übung statt in Paaren, 60 s Pause (bis 90 s bei Grundübungen) – nach Stefans Feedback zu Kraft O
+`athlete/profil.md` → Ablauf umstellen und die schon angelegten Kraft-Einheiten KW53–KW02 nachziehen.
 
 ## 20. Dezember 2026 – KW51 Retro + KW52 geplant
 

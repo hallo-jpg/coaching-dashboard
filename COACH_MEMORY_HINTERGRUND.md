@@ -471,6 +471,14 @@ Qualitätseinheit der letzten 6 Monate (14–89% über HF 175) lieferte schon
 deshalb keinen Wert. Vor dem Bau eines Filters erst prüfen, was die
 vorhandene Logik ohnehin schon aussortiert.
 
+### H-6.16 Formattest Kraft-Beschreibungen (Stefan, 21.12.2026)
+Stefan: Die Kraft-Datei in intervals.icu sei „schrecklich formatiert“ – die Übungen standen je in einer Zeile, intervals.icu
+zeigte sie als einen Fließtextblock. Test in KW52 an Kraft O, Kraft L und dem Plyo-Block:
+- Leerzeile vor jeder Übung → `1.` wurde als Markdown-Liste gelesen, jede Übung eine eigene Liste, Zählung `1. 1. 2. 1. 2.`.
+- Durchgehende Liste ohne Leerzeilen, fette Titelzeile und fettes Abschluss-Stichwort → sauber (Screenshots Stefan: „Sieht gut aus“).
+Geprüfte Alternativen: Hevy (intervals.icu-Integration laut Ankündigung 18.12.2026 Richtung Hevy → icu, Routinen anlegen nur über
+die Hevy-API mit Pro) und COROS (MCP legt keine Kraft-Workouts an) – beide zurückgestellt.
+
 ---
 
 ## 7. Erledigte Rahmenentscheidungen

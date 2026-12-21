@@ -661,6 +661,20 @@ per `workout_steps` ergänzen (bei `KA_1x10_SwSp_3x12` die KA-Treppe) oder die A
 `Warmup-Abweichung: <Grund>` in der Description begründen.
 **Warum:** So ist die Abweichung eine dokumentierte Ausnahme statt eines Widerspruchs zur Warmup-Regel (R-6.4).
 
+### R-6.16 Kraft- und Plyo-Beschreibungen in intervals.icu: Markdown-Format (Stefan, 21.12.2026)
+**Anwenden:** intervals.icu zeigt die Description einer `WeightTraining`-Einheit als Markdown – ein einfacher
+Zeilenumbruch wird zum Leerzeichen, erst eine Leerzeile beginnt einen Absatz. Aufbau:
+1. **Titelzeile fett:** `**Kraft O · Oberkörper · ~35 min**` (bzw. Kraft L, Plyo-Block), dann Leerzeile.
+2. **Hinweise als Absatz** (wann, Pausen, Satzende), je Absatz eine Leerzeile dazwischen.
+3. **Übungen als eine durchgehende nummerierte Liste** `1. Übung · 3 × 12–20` – Zeilen direkt untereinander,
+   **keine Leerzeile zwischen den Punkten** (sonst beginnt jede Übung eine neue Liste und zählt wieder ab 1).
+4. Abschluss (Progression, Technik) als eigener Absatz mit fettem Stichwort: `**Progression:** …`.
+5. Echte Umlaute, `×`, `–`, `s`/`Meter` ausgeschrieben (`3 × 20 Meter`, nicht `20m`). Keine Zeile mit `- `
+   beginnen (wird als Workout-Schritt geparst, R-6.13). Keine Emojis im Namen (R-6.12).
+Gilt für jede neu angelegte Kraft- und Plyo-Einheit; nach dem Anlegen den Text per `get_planned_events` gegenlesen.
+**Warum:** Im alten Format (eine Zeile je Übung, ohne Leerzeilen) lief die ganze Übungsliste zu einem Block zusammen.
+→ H-6.16
+
 ---
 
 ## 7. Erledigte Rahmenentscheidungen – nicht erneut aufmachen

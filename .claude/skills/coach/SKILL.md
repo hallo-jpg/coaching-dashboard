@@ -207,6 +207,8 @@ setzen, wie es die Reise zulässt, und das im Plan sagen.
   (R-2.4), als eigene
   `WeightTraining`-Einheit mit der Übungsliste aus `athlete/profil.md` → Krafttraining (Reise: Band-Variante).
   Im Wochenplan an die Workout-Zeile anhängen (`+ 💪 Kraft O`) oder als eigene Zeile `💪 Kraft L`.
+  Description in intervals.icu im Markdown-Format: fette Titelzeile, Hinweise als Absatz, Übungen als durchgehende
+  nummerierte Liste ohne Leerzeilen dazwischen (R-6.16) – gilt auch für den Plyo-Block.
 - Flexibel, kein Kern. Ruhetag bleibt frei. **Kraft-Tage setzen (R-2.4, gilt für L und O):** flexibel, wo es in
   der Woche Sinn macht – Tag vorschlagen, Stefan verschiebt bei Bedarf; Erfahrungen aus R-2.4 beachten (lockere
   Radeinheit klappt, nach Nachmittagslauf erst nach dem Essen, nach 3h LIT keine Kraft). **Kraft O hat keine Beine** → darf an den Vortag einer Lauf-Qualität.
