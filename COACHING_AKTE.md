@@ -1,9 +1,14 @@
 # Coaching-Akte – Logs & Notizen
 
-*Letzte Aktualisierung: 21. Dezember 2026*
+*Letzte Aktualisierung: 22. Dezember 2026*
 
 ---
 
+## 22. Dezember 2026 – KW52 Di: Ruhetag statt Rad-HIT
+
+Stefan seit dem Wochenende körperlich erschöpft (nicht krank, nicht nur die Beine), Mo sehr stressig, Kraft O ausgefallen.
+Readiness 73, HRV 45, TSB −16. HIT_EB 4×6 entfällt ersatzlos statt verschoben (Ausnahme von R-3.2: keine zwei Qualitäten in
+drei Tagen bei Erschöpfung, 4×6 saß in KW51). Rest unverändert auf Stefans Wunsch, Lauf-VO2max 4×4 bleibt am Fr. Plan 427 → ~340 TSS.
 
 ## 21. Dezember 2026 – Kraft-Beschreibungen neu formatiert (R-6.16)
 
