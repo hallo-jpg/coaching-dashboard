@@ -2,7 +2,7 @@
 
 *Führende Quelle für alles, was der Coach über Stefan gelernt hat oder was Stefan korrigiert hat und das nicht aus
 den Daten oder der allgemeinen Methodik folgt. Gilt in jeder Session – lokal wie in der Claude-App. Stand:
-20. Dezember 2026.*
+23. Dezember 2026.*
 
 **Leseregel:** Ist die Anwendung einer Regel nicht eindeutig – und bei jeder Korrektur durch Stefan – den
 Hintergrund lesen: `COACH_MEMORY_HINTERGRUND.md`, gleiche Nummer (R-1.3 → H-1.3).
@@ -362,6 +362,14 @@ HF 160“ (viele Easy-Läufe) und die 5km-/10km-Zeitläufe – nie über einen E
 
 **Warum:** Gewicht ist für Stefan eine Variable unter mehreren, keine Bewertungsfrage.
 → H-4.5
+
+### R-4.6 Ausgefallene Einheiten machen Stefan unruhig – den Ausfall als Entscheidung einordnen (Stefan, 23.12.2026)
+**Anwenden:** Fällt eine Einheit aus oder wird sie gestrichen: kurz und sachlich begründen, warum das richtig ist (mit
+Daten, sobald sie da sind, z.B. HRV/Ermüdung am Folgetag), und sagen, was als Nächstes kommt. Nicht als Lücke oder
+Rückstand formulieren, nicht zum Nachholen drängen. Wunsch nach einer Ersatzeinheit am Ruhetag: erst fragen, ob
+Erholung oder Unruhe dahintersteckt. Kein Thema daraus machen, nicht regelmäßig nachfragen.
+**Warum:** Stefan tut sich mit Ausfällen mental schwer, auch wenn es um nichts geht – rational weiß er, dass die Pause
+richtig war.
 
 ---
 
