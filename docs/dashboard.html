@@ -455,7 +455,7 @@
     
     <div class="cd-main-right">
       <div class="cd-item">
-        <div class="cd-num" id="cd-wfl2027-days">136</div>
+        <div class="cd-num" id="cd-wfl2027-days">135</div>
         <div class="cd-label">Tage <span id="cd-wfl2027-weeks" style="font-size:0.7em;opacity:0.6;font-weight:400"></span></div>
       </div>
     </div>
@@ -476,7 +476,7 @@
     
     <div class="cd-main-right">
       <div class="cd-item">
-        <div class="cd-num" id="cd-etape2027-days">199</div>
+        <div class="cd-num" id="cd-etape2027-days">198</div>
         <div class="cd-label">Tage <span id="cd-etape2027-weeks" style="font-size:0.7em;opacity:0.6;font-weight:400"></span></div>
       </div>
     </div>
@@ -523,18 +523,15 @@
         </defs>
         <circle cx="65" cy="65" r="55" fill="none" stroke="#ecebe7" stroke-width="9"/>
         <circle cx="65" cy="65" r="55" fill="none" stroke="url(#g-gr)" stroke-width="9"
-                stroke-linecap="round" stroke-dasharray="345.4" stroke-dashoffset="41.5"
+                stroke-linecap="round" stroke-dasharray="345.4" stroke-dashoffset="345.6"
                 transform="rotate(-90 65 65)"/>
       </svg>
       <div class="ring-center">
-        <span class="ring-num" style="color:#46702c">88</span>
+        <span class="ring-num" style="color:var(--muted)">–</span>
         <span class="ring-sub">/ 100</span>
       </div>
     </div>
     <div class="ring-status">
-      
-      <div class="ring-status-tag">🟢 Voll trainieren</div>
-      <div class="ring-status-sub">HRV unter Schnitt</div>
       
     </div>
   </div>
@@ -556,15 +553,15 @@
         </defs>
         <circle cx="65" cy="65" r="55" fill="none" stroke="#ecebe7" stroke-width="9"/>
         <circle cx="65" cy="65" r="55" fill="none" stroke="url(#g-pu)" stroke-width="9"
-                stroke-linecap="round" stroke-dasharray="345.4" stroke-dashoffset="179.6"
+                stroke-linecap="round" stroke-dasharray="345.4" stroke-dashoffset="177.6"
                 transform="rotate(-90 65 65)"/>
         <circle cx="65" cy="65" r="41" fill="none" stroke="#ecebe7" stroke-width="8"/>
         <circle cx="65" cy="65" r="41" fill="none" stroke="url(#g-re)" stroke-width="8"
-                stroke-linecap="round" stroke-dasharray="257.6" stroke-dashoffset="62.8"
+                stroke-linecap="round" stroke-dasharray="257.6" stroke-dashoffset="51.6"
                 transform="rotate(-90 65 65)"/>
       </svg>
       <div class="ring-center">
-        <span class="ring-num" style="color:#a4540b;font-size:1.8rem">-2</span>
+        <span class="ring-num" style="color:#a4540b;font-size:1.8rem">-4</span>
         <span class="ring-sub">TSB</span>
       </div>
     </div>
@@ -572,12 +569,12 @@
       <div class="dual-legend-item">
         <div class="dl-dot" style="background:var(--ctl)"></div>
         <span class="dl-name">CTL · Fitness</span>
-        <span class="dl-val" style="color:var(--text)">43.2 <span style="font-size:.5rem;color:var(--muted)">/ 90</span></span>
+        <span class="dl-val" style="color:var(--text)">43.7 <span style="font-size:.5rem;color:var(--muted)">/ 90</span></span>
       </div>
       <div class="dual-legend-item">
         <div class="dl-dot" style="background:var(--atl)"></div>
         <span class="dl-name">ATL · Fatigue</span>
-        <span class="dl-val" style="color:var(--text)">45.4</span>
+        <span class="dl-val" style="color:var(--text)">48.0</span>
       </div>
     </div>
   </div>
@@ -618,134 +615,66 @@
     <!-- Datenquellen heute: grün = für heute geliefert, rot = fehlt noch -->
     <div style="position:absolute;top:12px;right:12px;display:flex;flex-direction:column;gap:4px;align-items:stretch">
       
-      <span style="font-size:0.55rem;font-weight:800;letter-spacing:.04em;text-align:center;padding:2px 7px;border-radius:6px;color:#fff;background:var(--green-mark)">COROS</span>
+      <span style="font-size:0.55rem;font-weight:800;letter-spacing:.04em;text-align:center;padding:2px 7px;border-radius:6px;color:#fff;background:var(--red-mark)">COROS</span>
       
-      <span style="font-size:0.55rem;font-weight:800;letter-spacing:.04em;text-align:center;padding:2px 7px;border-radius:6px;color:#fff;background:var(--green-mark)">intervals</span>
+      <span style="font-size:0.55rem;font-weight:800;letter-spacing:.04em;text-align:center;padding:2px 7px;border-radius:6px;color:#fff;background:var(--red-mark)">intervals</span>
       
     </div>
     <div class="chard"><div class="chard-icon"><svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><path d="M12 20C7 16.5 4 13.7 4 10.3A4.3 4.3 0 0 1 12 7.8 4.3 4.3 0 0 1 20 10.3C20 13.7 17 16.5 12 20Z"/></svg></div>Readiness Score</div>
 
     <div style="display:flex;align-items:baseline;gap:10px;margin-bottom:14px">
       
-      <div class="readiness-score" style="color:#46702c">88</div>
-      <div class="readiness-tag" style="color:#46702c">🟢 Voll trainieren</div>
+      <div class="readiness-score" style="color:var(--muted)">–</div>
       
     </div>
 
     
-
-    
-    <div style="display:flex;gap:8px;margin-bottom:12px">
-      <div style="flex:1;background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:8px;text-align:center">
-        <div style="font-size:0.58rem;color:var(--muted);margin-bottom:2px;text-transform:uppercase;letter-spacing:.05em">Körper</div>
-        <div style="font-size:1.2rem;font-weight:900;color:var(--text)">84</div>
-        <div style="font-size:0.55rem;color:var(--muted)">HRV · Puls · Schlaf</div>
-      </div>
-      <div style="flex:1;background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:8px;text-align:center">
-        <div style="font-size:0.58rem;color:var(--muted);margin-bottom:2px;text-transform:uppercase;letter-spacing:.05em">Gefühl</div>
-        <div style="font-size:1.2rem;font-weight:900;color:var(--text)">100</div>
-        <div style="font-size:0.55rem;color:var(--muted)">Ermüdung · Kater · Stress</div>
-      </div>
+    <div style="background:var(--card);border:1px solid var(--border);border-radius:8px;padding:8px 12px;font-size:0.65rem;color:var(--muted);text-align:center;margin-bottom:10px">
+      ⏳ Uhr noch nicht synchronisiert – Werte folgen
     </div>
     
 
-    <div style="display:flex;align-items:center;gap:10px;padding:10px;background:var(--surface);border:1px solid var(--green);border-color:var(--green);opacity-border:0.3;border-radius:10px;margin-bottom:10px;border-color:color-mix(in srgb,var(--green) 35%,transparent)">
+    
+
+    <div style="display:flex;align-items:center;gap:10px;padding:10px;background:var(--surface);border:1px solid var(--red);border-color:var(--red);opacity-border:0.3;border-radius:10px;margin-bottom:10px;border-color:color-mix(in srgb,var(--red) 35%,transparent);opacity:0.15">
       <div>
         <div class="rbar-lbl" style="margin-bottom:3px">Nächtliche HRV (RMSSD)</div>
-        <div style="font-size:1.4rem;font-weight:900;color:var(--text);line-height:1">47 ms</div>
+        <div style="font-size:1.4rem;font-weight:900;color:var(--text);line-height:1">0 ms</div>
       </div>
       <div style="margin-left:auto;text-align:right">
-        <div style="font-size:0.6rem;font-weight:700;color:var(--green);background:var(--track);padding:3px 8px;border-radius:12px;margin-bottom:4px">● Normal</div>
-        <div class="rbar-lbl">Normalber. 44–54 ms</div>
+        <div style="font-size:0.6rem;font-weight:700;color:var(--red);background:var(--track);padding:3px 8px;border-radius:12px;margin-bottom:4px">● Niedrig</div>
+        <div class="rbar-lbl">Normalber. 44–55 ms</div>
       </div>
     </div>
 
     <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin-bottom:12px">
-      <div style="background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:7px;text-align:center">
+      <div style="background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:7px;text-align:center;opacity:0.15">
         <div class="rbar-lbl" style="margin-bottom:3px">Schlaf</div>
-        <div style="font-size:0.85rem;font-weight:800;color:var(--green-mark)">10.0h</div>
+        <div style="font-size:0.85rem;font-weight:800;color:var(--red-mark)">0.0h</div>
         <div class="rbar-lbl">/ 8h</div>
       </div>
       <div style="background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:7px;text-align:center">
         <div class="rbar-lbl" style="margin-bottom:3px">TSB</div>
-        <div style="font-size:0.85rem;font-weight:800;color:var(--red-mark)">-2</div>
+        <div style="font-size:0.85rem;font-weight:800;color:var(--red-mark)">-4</div>
         <div class="rbar-lbl">Form</div>
         
         <div style="font-size:0.6rem;font-weight:700;color:var(--blue);margin-top:2px">
-          ATL -2.1
+          ATL -4.1
         </div>
         
       </div>
-      <div style="background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:7px;text-align:center">
+      <div style="background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:7px;text-align:center;opacity:0.15">
         <div class="rbar-lbl" style="margin-bottom:3px">Ruhepuls</div>
-        <div style="font-size:0.85rem;font-weight:800;color:var(--text)">55 bpm</div>
+        <div style="font-size:0.85rem;font-weight:800;color:var(--text)">0 bpm</div>
         <div class="rbar-lbl">bpm</div>
       </div>
     </div>
 
     
-    <div style="font-size:0.6rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin:10px 0 6px">── Gefühl</div>
-    <div style="display:flex;flex-direction:column;gap:6px;margin-bottom:12px">
-
-      
-      <div>
-        <div style="display:flex;justify-content:space-between;margin-bottom:2px">
-          <span style="font-size:0.62rem;color:var(--muted)">Ermüdung</span>
-          <span style="font-size:0.62rem;color:var(--text2)">Niedrig (1/4)</span>
-        </div>
-        <div style="background:var(--track);border-radius:3px;height:4px">
-          <div style="background:#5b8f3a;width:100%;height:4px;border-radius:3px"></div>
-        </div>
-      </div>
-      
-
-      
-      <div>
-        <div style="display:flex;justify-content:space-between;margin-bottom:2px">
-          <span style="font-size:0.62rem;color:var(--muted)">Muskelkater</span>
-          <span style="font-size:0.62rem;color:var(--text2)">Niedrig (1/4)</span>
-        </div>
-        <div style="background:var(--track);border-radius:3px;height:4px">
-          <div style="background:#5b8f3a;width:100%;height:4px;border-radius:3px"></div>
-        </div>
-      </div>
-      
-
-      
-      <div>
-        <div style="display:flex;justify-content:space-between;margin-bottom:2px">
-          <span style="font-size:0.62rem;color:var(--muted)">Stress</span>
-          <span style="font-size:0.62rem;color:var(--text2)">Niedrig (1/4)</span>
-        </div>
-        <div style="background:var(--track);border-radius:3px;height:4px">
-          <div style="background:#5b8f3a;width:100%;height:4px;border-radius:3px"></div>
-        </div>
-      </div>
-      
-
-      
-      <div>
-        <div style="display:flex;justify-content:space-between;margin-bottom:2px">
-          <span style="font-size:0.62rem;color:var(--muted)">Verletzung</span>
-          <span style="font-size:0.62rem;color:var(--text2)">
-            Keine ✅ (1/4)
-            
-          </span>
-        </div>
-        <div style="background:var(--track);border-radius:3px;height:4px">
-          <div style="background:#5b8f3a;width:100%;height:4px;border-radius:3px"></div>
-        </div>
-      </div>
-      
-
-    </div>
-    
 
     <div class="sparkline-wrap">
       <div class="spark-label">Readiness · 7 Tage</div>
       <div class="sparkline">
-        
-        <div class="spark-bar " style="height:93%;background:#5b8f3a"></div>
         
         <div class="spark-bar " style="height:76%;background:#fab219"></div>
         
@@ -757,7 +686,9 @@
         
         <div class="spark-bar " style="height:90%;background:#5b8f3a"></div>
         
-        <div class="spark-bar spark-today" style="height:88%;background:#5b8f3a"></div>
+        <div class="spark-bar " style="height:88%;background:#5b8f3a"></div>
+        
+        <div class="spark-bar spark-today" style="height:84%;background:#5b8f3a"></div>
         
       </div>
     </div>
@@ -954,9 +885,9 @@
       <svg viewBox="0 0 120 120" width="120" height="120" style="flex-shrink:0">
   <circle cx="60" cy="60" r="46" fill="none" stroke="#ecebe7" stroke-width="20"/>
 <circle cx="60" cy="60" r="46" fill="none" stroke="#ff9366" stroke-width="20" stroke-dasharray="211.0 289.0" stroke-dashoffset="-72.3" opacity="0.75"/>
-<circle cx="60" cy="60" r="46" fill="none" stroke="#e05613" stroke-width="20" stroke-dasharray="52.0 289.0" stroke-dashoffset="-283.2" opacity="0.75"/>
-<circle cx="60" cy="60" r="46" fill="none" stroke="#bd400a" stroke-width="20" stroke-dasharray="17.3 289.0" stroke-dashoffset="-335.3" opacity="0.75"/>
-<circle cx="60" cy="60" r="46" fill="none" stroke="#992f07" stroke-width="20" stroke-dasharray="8.7 289.0" stroke-dashoffset="-352.6" opacity="0.75"/>
+<circle cx="60" cy="60" r="46" fill="none" stroke="#e05613" stroke-width="20" stroke-dasharray="49.1 289.0" stroke-dashoffset="-283.2" opacity="0.75"/>
+<circle cx="60" cy="60" r="46" fill="none" stroke="#bd400a" stroke-width="20" stroke-dasharray="17.3 289.0" stroke-dashoffset="-332.4" opacity="0.75"/>
+<circle cx="60" cy="60" r="46" fill="none" stroke="#992f07" stroke-width="20" stroke-dasharray="11.6 289.0" stroke-dashoffset="-349.7" opacity="0.75"/>
   <text x="60" y="55" text-anchor="middle" font-size="16" font-weight="700" fill="#16110f" font-family="system-ui">73%</text>
   <text x="60" y="69" text-anchor="middle" font-size="8" fill="#8b837e" font-family="system-ui">LIT 8W</text>
 </svg>
@@ -969,7 +900,7 @@
         <div style="display:flex;align-items:center;gap:6px;margin-bottom:5px">
           <span style="width:8px;height:8px;border-radius:50%;background:var(--z3);display:inline-block;flex-shrink:0"></span>
           <span style="font-size:0.68rem;color:var(--muted)">Grauzone</span>
-          <span style="font-size:0.75rem;font-weight:700;color:var(--text);margin-left:auto">18%</span>
+          <span style="font-size:0.75rem;font-weight:700;color:var(--text);margin-left:auto">17%</span>
         </div>
         <div style="display:flex;align-items:center;gap:6px;margin-bottom:5px">
           <span style="width:8px;height:8px;border-radius:50%;background:var(--z4);display:inline-block;flex-shrink:0"></span>
@@ -979,15 +910,15 @@
         <div style="display:flex;align-items:center;gap:6px;margin-bottom:10px">
           <span style="width:8px;height:8px;border-radius:50%;background:var(--z5);display:inline-block;flex-shrink:0"></span>
           <span style="font-size:0.68rem;color:var(--muted)">HIT</span>
-          <span style="font-size:0.75rem;font-weight:700;color:var(--text);margin-left:auto">3%</span>
+          <span style="font-size:0.75rem;font-weight:700;color:var(--text);margin-left:auto">4%</span>
         </div>
         <div class="polar-note">Ziel ≥80% LIT · Grauzone &lt;15% · Rad nach Watt, Lauf nach HF</div>
       </div>
     </div>
     <div class="split-row">
       <span class="split-lbl">Zeit Rad : Lauf</span>
-      <div class="split-bar"><div style="width:68%;background:var(--brand)"></div><div style="width:32%;background:var(--z1)"></div></div>
-      <span class="split-val">68 : 32 <span style="color:var(--muted);font-weight:500">· Soll 60 : 40</span></span>
+      <div class="split-bar"><div style="width:69%;background:var(--brand)"></div><div style="width:31%;background:var(--z1)"></div></div>
+      <span class="split-val">69 : 31 <span style="color:var(--muted);font-weight:500">· Soll 60 : 40</span></span>
     </div>
     
   </div>
@@ -1222,22 +1153,22 @@
 <div class="ausblick-card">
   <div class="card-headline" style="margin-bottom:12px">Fitness &amp; Form · 6 Monate</div>
   <div class="fc-stats">
-    <div>Fitness<b style="color:var(--ctl)">43</b></div>
-    <div>Ermüdung<b style="color:var(--atl)">45</b></div>
-    <div>Form<b style="color:var(--text)">-2 <span class="fc-zone">Grauzone</span></b></div>
+    <div>Fitness<b style="color:var(--ctl)">44</b></div>
+    <div>Ermüdung<b style="color:var(--atl)">48</b></div>
+    <div>Form<b style="color:var(--text)">-4 <span class="fc-zone">Grauzone</span></b></div>
   </div>
   <div class="fc-proj">Prognose 17.1. aus dem Plan: <b>CTL 40 · Form -7</b> (Grauzone)</div>
   <div id="fc-wrap" class="chart-touch" style="position:relative;cursor:crosshair">
     <div class="fc-top">
       <svg width="100%" height="100%" viewBox="0 0 300 80" preserveAspectRatio="none">
         <defs><linearGradient id="fcGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#d1450f" stop-opacity="0.18"/><stop offset="100%" stop-color="#d1450f" stop-opacity="0.02"/></linearGradient></defs>
-        <rect x="265.05" y="0" width="34.94999999999999" height="80" fill="var(--track)" opacity="0.5"/>
-        <path d="M0.0,26.89 L1.46,28.14 L2.91,27.38 L4.37,25.98 L5.83,27.25 L7.28,28.49 L8.74,29.7 L10.19,30.89 L11.65,32.04 L13.11,33.17 L14.56,34.27 L16.02,35.35 L17.48,36.4 L18.93,37.42 L20.39,38.43 L21.84,39.4 L23.3,40.36 L24.76,41.29 L26.21,42.2 L27.67,43.09 L29.13,43.96 L30.58,44.81 L32.04,45.64 L33.5,46.44 L34.95,47.23 L36.41,48.0 L37.86,48.76 L39.32,49.49 L40.78,50.21 L42.23,50.1 L43.69,50.81 L45.15,50.52 L46.6,51.21 L48.06,51.89 L49.51,51.44 L50.97,52.11 L52.43,51.4 L53.88,49.88 L55.34,50.58 L56.8,51.28 L58.25,51.95 L59.71,51.47 L61.17,50.56 L62.62,51.25 L64.08,51.92 L65.53,52.59 L66.99,52.01 L68.45,52.66 L69.9,53.31 L71.36,53.94 L72.82,54.55 L74.27,55.15 L75.73,55.73 L77.18,56.3 L78.64,56.86 L80.1,57.41 L81.55,57.85 L83.01,58.37 L84.47,58.88 L85.92,56.99 L87.38,57.53 L88.83,58.06 L90.29,58.57 L91.75,59.08 L93.2,58.09 L94.66,58.61 L96.12,59.11 L97.57,59.6 L99.03,60.08 L100.49,60.55 L101.94,61.01 L103.4,60.37 L104.85,60.83 L106.31,60.14 L107.77,59.86 L109.22,60.33 L110.68,59.15 L112.14,59.64 L113.59,60.12 L115.05,54.74 L116.5,55.34 L117.96,54.86 L119.42,53.08 L120.87,53.72 L122.33,54.34 L123.79,53.97 L125.24,53.74 L126.7,51.72 L128.16,52.38 L129.61,51.97 L131.07,50.77 L132.52,48.92 L133.98,47.4 L135.44,48.17 L136.89,47.88 L138.35,47.69 L139.81,47.53 L141.26,47.52 L142.72,46.89 L144.17,47.67 L145.63,47.46 L147.09,47.11 L148.54,47.88 L150.0,47.44 L151.46,48.21 L152.91,47.45 L154.37,48.22 L155.83,47.77 L157.28,46.47 L158.74,45.86 L160.19,44.55 L161.65,43.85 L163.11,44.7 L164.56,45.53 L166.02,43.98 L167.48,44.83 L168.93,45.65 L170.39,46.46 L171.84,44.8 L173.3,44.01 L174.76,43.05 L176.21,41.39 L177.67,42.3 L179.13,41.96 L180.58,41.88 L182.04,42.78 L183.5,42.18 L184.95,43.07 L186.41,43.94 L187.86,43.25 L189.32,43.0 L190.78,41.23 L192.23,42.14 L193.69,43.03 L195.15,42.26 L196.6,40.7 L198.06,40.45 L199.51,40.27 L200.97,38.06 L202.43,39.05 L203.88,40.01 L205.34,38.97 L206.8,36.88 L208.25,35.86 L209.71,35.95 L211.17,33.84 L212.62,33.84 L214.08,34.93 L215.53,34.18 L216.99,32.22 L218.45,31.09 L219.9,32.24 L221.36,32.61 L222.82,32.53 L224.27,33.65 L225.73,33.74 L227.18,33.68 L228.64,32.94 L230.1,34.04 L231.55,33.09 L233.01,33.03 L234.47,34.13 L235.92,33.6 L237.38,32.74 L238.83,31.74 L240.29,31.98 L241.75,31.86 L243.2,30.85 L244.66,30.78 L246.12,29.9 L247.57,31.08 L249.03,29.81 L250.49,30.21 L251.94,28.88 L253.4,30.08 L254.85,30.09 L256.31,28.98 L257.77,27.45 L259.22,26.24 L260.68,26.5 L262.14,27.76 L263.59,27.62 L265.05,28.86 L265.05,80 L0,80 Z" fill="url(#fcGrad)"/>
-        <path d="M0.0,36.56 L1.46,42.35 L2.91,36.18 L4.37,27.05 L5.83,34.1 L7.28,40.21 L8.74,45.5 L10.19,50.1 L11.65,54.08 L13.11,57.53 L14.56,60.52 L16.02,63.11 L17.48,65.36 L18.93,67.31 L20.39,69.0 L21.84,70.46 L23.3,71.73 L24.76,72.83 L26.21,73.79 L27.67,74.61 L29.13,75.33 L30.58,75.95 L32.04,76.49 L33.5,76.96 L34.95,77.36 L36.41,77.71 L37.86,78.02 L39.32,78.28 L40.78,78.51 L42.23,74.14 L43.69,74.92 L45.15,70.08 L46.6,71.4 L48.06,72.55 L49.51,67.24 L50.97,68.94 L52.43,62.69 L53.88,52.55 L55.34,56.21 L56.8,59.37 L58.25,62.12 L59.71,58.04 L61.17,51.99 L62.62,55.72 L64.08,58.95 L65.53,61.75 L66.99,57.25 L68.45,60.28 L69.9,62.9 L71.36,65.18 L72.82,67.15 L74.27,68.86 L75.73,70.35 L77.18,71.63 L78.64,72.74 L80.1,73.71 L81.55,74.08 L83.01,74.86 L84.47,75.55 L85.92,62.59 L87.38,64.91 L88.83,66.92 L90.29,68.66 L91.75,70.17 L93.2,63.13 L94.66,61.75 L96.12,64.18 L97.57,66.29 L99.03,68.11 L100.49,69.7 L101.94,66.97 L103.4,62.56 L104.85,64.88 L106.31,60.44 L107.77,58.79 L109.22,61.61 L110.68,54.77 L112.14,58.13 L113.59,61.04 L115.05,30.48 L116.5,37.08 L117.96,36.8 L119.42,29.17 L120.87,35.93 L122.33,41.8 L123.79,41.37 L125.24,41.79 L126.7,31.91 L128.16,38.31 L129.61,37.88 L131.07,32.93 L132.52,24.86 L133.98,19.44 L135.44,27.51 L136.89,25.36 L138.35,26.65 L139.81,28.55 L141.26,30.99 L142.72,29.64 L144.17,36.34 L145.63,36.64 L147.09,36.11 L148.54,41.95 L150.0,40.25 L151.46,45.54 L152.91,41.62 L154.37,46.73 L155.83,44.39 L157.28,37.47 L158.74,34.0 L160.19,28.15 L161.65,26.39 L163.11,33.52 L164.56,39.71 L166.02,31.69 L167.48,38.12 L168.93,43.69 L170.39,48.53 L171.84,38.85 L173.3,35.2 L174.76,30.92 L176.21,23.12 L177.67,30.69 L179.13,30.33 L180.58,30.8 L182.04,37.35 L183.5,34.68 L184.95,40.71 L186.41,45.94 L187.86,41.81 L189.32,39.81 L190.78,30.19 L192.23,36.19 L193.69,42.03 L195.15,37.79 L196.6,29.55 L198.06,29.65 L199.51,30.05 L200.97,18.9 L202.43,26.25 L203.88,33.4 L205.34,28.42 L206.8,17.96 L208.25,14.72 L209.71,17.43 L211.17,7.96 L212.62,11.4 L214.08,20.54 L215.53,18.21 L216.99,9.27 L218.45,5.93 L219.9,15.79 L221.36,20.08 L222.82,21.29 L224.27,29.1 L225.73,29.73 L227.18,29.97 L228.64,26.23 L230.1,33.39 L231.55,28.1 L233.01,28.39 L234.47,35.26 L235.92,32.08 L237.38,27.43 L238.83,21.51 L240.29,23.47 L241.75,23.91 L243.2,19.25 L244.66,20.4 L246.12,16.84 L247.57,25.25 L249.03,17.1 L250.49,20.27 L251.94,14.05 L253.4,22.83 L254.85,23.82 L256.31,18.39 L257.77,11.15 L259.22,6.46 L260.68,10.58 L262.14,19.82 L263.59,18.06 L265.05,26.31" fill="none" stroke="var(--atl)" stroke-width="1" opacity="0.75" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
-        <path d="M265.05,26.31 L266.5,22.99 L267.96,12.88 L269.42,8.95 L270.87,19.1 L272.33,27.8 L273.79,35.25 L275.24,41.65 L276.7,47.13 L278.16,51.82 L279.61,55.85 L281.07,59.3 L282.52,62.26 L283.98,64.79 L285.44,60.88 L286.89,56.0 L288.35,44.22 L289.81,38.34 L291.26,37.53 L292.72,30.08 L294.17,30.45 L295.63,37.53 L297.09,33.45 L298.54,26.58 L300.0,24.07" fill="none" stroke="var(--atl)" stroke-width="1" stroke-dasharray="3,3" opacity="0.75" vector-effect="non-scaling-stroke"/>
+        <rect x="266.34" y="0" width="33.660000000000025" height="80" fill="var(--track)" opacity="0.5"/>
+        <path d="M0.0,28.14 L1.46,27.38 L2.93,25.98 L4.39,27.25 L5.85,28.49 L7.32,29.7 L8.78,30.89 L10.24,32.04 L11.71,33.17 L13.17,34.27 L14.63,35.35 L16.1,36.4 L17.56,37.42 L19.02,38.43 L20.49,39.4 L21.95,40.36 L23.41,41.29 L24.88,42.2 L26.34,43.09 L27.8,43.96 L29.27,44.81 L30.73,45.64 L32.2,46.44 L33.66,47.23 L35.12,48.0 L36.59,48.76 L38.05,49.49 L39.51,50.21 L40.98,50.1 L42.44,50.81 L43.9,50.52 L45.37,51.21 L46.83,51.89 L48.29,51.44 L49.76,52.11 L51.22,51.4 L52.68,49.88 L54.15,50.58 L55.61,51.28 L57.07,51.95 L58.54,51.47 L60.0,50.56 L61.46,51.25 L62.93,51.92 L64.39,52.59 L65.85,52.01 L67.32,52.66 L68.78,53.31 L70.24,53.94 L71.71,54.55 L73.17,55.15 L74.63,55.73 L76.1,56.3 L77.56,56.86 L79.02,57.41 L80.49,57.85 L81.95,58.37 L83.41,58.88 L84.88,56.99 L86.34,57.53 L87.8,58.06 L89.27,58.57 L90.73,59.08 L92.2,58.09 L93.66,58.61 L95.12,59.11 L96.59,59.6 L98.05,60.08 L99.51,60.55 L100.98,61.01 L102.44,60.37 L103.9,60.83 L105.37,60.14 L106.83,59.86 L108.29,60.33 L109.76,59.15 L111.22,59.64 L112.68,60.12 L114.15,54.74 L115.61,55.34 L117.07,54.86 L118.54,53.08 L120.0,53.72 L121.46,54.34 L122.93,53.97 L124.39,53.74 L125.85,51.72 L127.32,52.38 L128.78,51.97 L130.24,50.77 L131.71,48.92 L133.17,47.4 L134.63,48.17 L136.1,47.88 L137.56,47.69 L139.02,47.53 L140.49,47.52 L141.95,46.89 L143.41,47.67 L144.88,47.46 L146.34,47.11 L147.8,47.88 L149.27,47.44 L150.73,48.21 L152.2,47.45 L153.66,48.22 L155.12,47.77 L156.59,46.47 L158.05,45.86 L159.51,44.55 L160.98,43.85 L162.44,44.7 L163.9,45.53 L165.37,43.98 L166.83,44.83 L168.29,45.65 L169.76,46.46 L171.22,44.8 L172.68,44.01 L174.15,43.05 L175.61,41.39 L177.07,42.3 L178.54,41.96 L180.0,41.88 L181.46,42.78 L182.93,42.18 L184.39,43.07 L185.85,43.94 L187.32,43.25 L188.78,43.0 L190.24,41.23 L191.71,42.14 L193.17,43.03 L194.63,42.26 L196.1,40.7 L197.56,40.45 L199.02,40.27 L200.49,38.06 L201.95,39.05 L203.41,40.01 L204.88,38.97 L206.34,36.88 L207.8,35.86 L209.27,35.95 L210.73,33.84 L212.2,33.84 L213.66,34.93 L215.12,34.18 L216.59,32.22 L218.05,31.09 L219.51,32.24 L220.98,32.61 L222.44,32.53 L223.9,33.65 L225.37,33.74 L226.83,33.68 L228.29,32.94 L229.76,34.04 L231.22,33.09 L232.68,33.03 L234.15,34.13 L235.61,33.6 L237.07,32.74 L238.54,31.74 L240.0,31.98 L241.46,31.86 L242.93,30.85 L244.39,30.78 L245.85,29.9 L247.32,31.08 L248.78,29.81 L250.24,30.21 L251.71,28.88 L253.17,30.08 L254.63,30.09 L256.1,28.98 L257.56,27.45 L259.02,26.24 L260.49,26.5 L261.95,27.76 L263.41,27.62 L264.88,28.86 L266.34,28.25 L266.34,80 L0,80 Z" fill="url(#fcGrad)"/>
+        <path d="M0.0,42.35 L1.46,36.18 L2.93,27.05 L4.39,34.1 L5.85,40.21 L7.32,45.5 L8.78,50.1 L10.24,54.08 L11.71,57.53 L13.17,60.52 L14.63,63.11 L16.1,65.36 L17.56,67.31 L19.02,69.0 L20.49,70.46 L21.95,71.73 L23.41,72.83 L24.88,73.79 L26.34,74.61 L27.8,75.33 L29.27,75.95 L30.73,76.49 L32.2,76.96 L33.66,77.36 L35.12,77.71 L36.59,78.02 L38.05,78.28 L39.51,78.51 L40.98,74.14 L42.44,74.92 L43.9,70.08 L45.37,71.4 L46.83,72.55 L48.29,67.24 L49.76,68.94 L51.22,62.69 L52.68,52.55 L54.15,56.21 L55.61,59.37 L57.07,62.12 L58.54,58.04 L60.0,51.99 L61.46,55.72 L62.93,58.95 L64.39,61.75 L65.85,57.25 L67.32,60.28 L68.78,62.9 L70.24,65.18 L71.71,67.15 L73.17,68.86 L74.63,70.35 L76.1,71.63 L77.56,72.74 L79.02,73.71 L80.49,74.08 L81.95,74.86 L83.41,75.55 L84.88,62.59 L86.34,64.91 L87.8,66.92 L89.27,68.66 L90.73,70.17 L92.2,63.13 L93.66,61.75 L95.12,64.18 L96.59,66.29 L98.05,68.11 L99.51,69.7 L100.98,66.97 L102.44,62.56 L103.9,64.88 L105.37,60.44 L106.83,58.79 L108.29,61.61 L109.76,54.77 L111.22,58.13 L112.68,61.04 L114.15,30.48 L115.61,37.08 L117.07,36.8 L118.54,29.17 L120.0,35.93 L121.46,41.8 L122.93,41.37 L124.39,41.79 L125.85,31.91 L127.32,38.31 L128.78,37.88 L130.24,32.93 L131.71,24.86 L133.17,19.44 L134.63,27.51 L136.1,25.36 L137.56,26.65 L139.02,28.55 L140.49,30.99 L141.95,29.64 L143.41,36.34 L144.88,36.64 L146.34,36.11 L147.8,41.95 L149.27,40.25 L150.73,45.54 L152.2,41.62 L153.66,46.73 L155.12,44.39 L156.59,37.47 L158.05,34.0 L159.51,28.15 L160.98,26.39 L162.44,33.52 L163.9,39.71 L165.37,31.69 L166.83,38.12 L168.29,43.69 L169.76,48.53 L171.22,38.85 L172.68,35.2 L174.15,30.92 L175.61,23.12 L177.07,30.69 L178.54,30.33 L180.0,30.8 L181.46,37.35 L182.93,34.68 L184.39,40.71 L185.85,45.94 L187.32,41.81 L188.78,39.81 L190.24,30.19 L191.71,36.19 L193.17,42.03 L194.63,37.79 L196.1,29.55 L197.56,29.65 L199.02,30.05 L200.49,18.9 L201.95,26.25 L203.41,33.4 L204.88,28.42 L206.34,17.96 L207.8,14.72 L209.27,17.43 L210.73,7.96 L212.2,11.4 L213.66,20.54 L215.12,18.21 L216.59,9.27 L218.05,5.93 L219.51,15.79 L220.98,20.08 L222.44,21.29 L223.9,29.1 L225.37,29.73 L226.83,29.97 L228.29,26.23 L229.76,33.39 L231.22,28.1 L232.68,28.39 L234.15,35.26 L235.61,32.08 L237.07,27.43 L238.54,21.51 L240.0,23.47 L241.46,23.91 L242.93,19.25 L244.39,20.4 L245.85,16.84 L247.32,25.25 L248.78,17.1 L250.24,20.27 L251.71,14.05 L253.17,22.83 L254.63,23.82 L256.1,18.39 L257.56,11.15 L259.02,6.46 L260.49,10.58 L261.95,19.82 L263.41,18.06 L264.88,26.31 L266.34,23.22" fill="none" stroke="var(--atl)" stroke-width="1" opacity="0.75" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+        <path d="M266.34,23.22 L267.8,13.07 L269.27,9.11 L270.73,19.24 L272.2,27.92 L273.66,35.36 L275.12,41.74 L276.59,47.2 L278.05,51.89 L279.51,55.9 L280.98,59.35 L282.44,62.3 L283.9,64.83 L285.37,60.91 L286.83,56.03 L288.29,44.24 L289.76,38.36 L291.22,37.55 L292.68,30.09 L294.15,30.46 L295.61,37.54 L297.07,33.46 L298.54,26.59 L300.0,24.07" fill="none" stroke="var(--atl)" stroke-width="1" stroke-dasharray="3,3" opacity="0.75" vector-effect="non-scaling-stroke"/>
         
-        <path d="M0.0,26.89 L1.46,28.14 L2.91,27.38 L4.37,25.98 L5.83,27.25 L7.28,28.49 L8.74,29.7 L10.19,30.89 L11.65,32.04 L13.11,33.17 L14.56,34.27 L16.02,35.35 L17.48,36.4 L18.93,37.42 L20.39,38.43 L21.84,39.4 L23.3,40.36 L24.76,41.29 L26.21,42.2 L27.67,43.09 L29.13,43.96 L30.58,44.81 L32.04,45.64 L33.5,46.44 L34.95,47.23 L36.41,48.0 L37.86,48.76 L39.32,49.49 L40.78,50.21 L42.23,50.1 L43.69,50.81 L45.15,50.52 L46.6,51.21 L48.06,51.89 L49.51,51.44 L50.97,52.11 L52.43,51.4 L53.88,49.88 L55.34,50.58 L56.8,51.28 L58.25,51.95 L59.71,51.47 L61.17,50.56 L62.62,51.25 L64.08,51.92 L65.53,52.59 L66.99,52.01 L68.45,52.66 L69.9,53.31 L71.36,53.94 L72.82,54.55 L74.27,55.15 L75.73,55.73 L77.18,56.3 L78.64,56.86 L80.1,57.41 L81.55,57.85 L83.01,58.37 L84.47,58.88 L85.92,56.99 L87.38,57.53 L88.83,58.06 L90.29,58.57 L91.75,59.08 L93.2,58.09 L94.66,58.61 L96.12,59.11 L97.57,59.6 L99.03,60.08 L100.49,60.55 L101.94,61.01 L103.4,60.37 L104.85,60.83 L106.31,60.14 L107.77,59.86 L109.22,60.33 L110.68,59.15 L112.14,59.64 L113.59,60.12 L115.05,54.74 L116.5,55.34 L117.96,54.86 L119.42,53.08 L120.87,53.72 L122.33,54.34 L123.79,53.97 L125.24,53.74 L126.7,51.72 L128.16,52.38 L129.61,51.97 L131.07,50.77 L132.52,48.92 L133.98,47.4 L135.44,48.17 L136.89,47.88 L138.35,47.69 L139.81,47.53 L141.26,47.52 L142.72,46.89 L144.17,47.67 L145.63,47.46 L147.09,47.11 L148.54,47.88 L150.0,47.44 L151.46,48.21 L152.91,47.45 L154.37,48.22 L155.83,47.77 L157.28,46.47 L158.74,45.86 L160.19,44.55 L161.65,43.85 L163.11,44.7 L164.56,45.53 L166.02,43.98 L167.48,44.83 L168.93,45.65 L170.39,46.46 L171.84,44.8 L173.3,44.01 L174.76,43.05 L176.21,41.39 L177.67,42.3 L179.13,41.96 L180.58,41.88 L182.04,42.78 L183.5,42.18 L184.95,43.07 L186.41,43.94 L187.86,43.25 L189.32,43.0 L190.78,41.23 L192.23,42.14 L193.69,43.03 L195.15,42.26 L196.6,40.7 L198.06,40.45 L199.51,40.27 L200.97,38.06 L202.43,39.05 L203.88,40.01 L205.34,38.97 L206.8,36.88 L208.25,35.86 L209.71,35.95 L211.17,33.84 L212.62,33.84 L214.08,34.93 L215.53,34.18 L216.99,32.22 L218.45,31.09 L219.9,32.24 L221.36,32.61 L222.82,32.53 L224.27,33.65 L225.73,33.74 L227.18,33.68 L228.64,32.94 L230.1,34.04 L231.55,33.09 L233.01,33.03 L234.47,34.13 L235.92,33.6 L237.38,32.74 L238.83,31.74 L240.29,31.98 L241.75,31.86 L243.2,30.85 L244.66,30.78 L246.12,29.9 L247.57,31.08 L249.03,29.81 L250.49,30.21 L251.94,28.88 L253.4,30.08 L254.85,30.09 L256.31,28.98 L257.77,27.45 L259.22,26.24 L260.68,26.5 L262.14,27.76 L263.59,27.62 L265.05,28.86" fill="none" stroke="var(--ctl)" stroke-width="2" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
-        <path d="M265.05,28.86 L266.5,28.24 L267.96,26.43 L269.42,25.45 L270.87,26.75 L272.33,28.02 L273.79,29.26 L275.24,30.47 L276.7,31.65 L278.16,32.8 L279.61,33.92 L281.07,35.02 L282.52,36.09 L283.98,37.13 L285.44,37.14 L286.89,36.89 L288.35,35.38 L289.81,34.62 L291.26,34.57 L292.72,33.4 L294.17,33.38 L295.63,34.49 L297.09,33.88 L298.54,32.73 L300.0,32.16" fill="none" stroke="var(--ctl)" stroke-width="2" stroke-dasharray="4,3" vector-effect="non-scaling-stroke"/>
+        <path d="M0.0,28.14 L1.46,27.38 L2.93,25.98 L4.39,27.25 L5.85,28.49 L7.32,29.7 L8.78,30.89 L10.24,32.04 L11.71,33.17 L13.17,34.27 L14.63,35.35 L16.1,36.4 L17.56,37.42 L19.02,38.43 L20.49,39.4 L21.95,40.36 L23.41,41.29 L24.88,42.2 L26.34,43.09 L27.8,43.96 L29.27,44.81 L30.73,45.64 L32.2,46.44 L33.66,47.23 L35.12,48.0 L36.59,48.76 L38.05,49.49 L39.51,50.21 L40.98,50.1 L42.44,50.81 L43.9,50.52 L45.37,51.21 L46.83,51.89 L48.29,51.44 L49.76,52.11 L51.22,51.4 L52.68,49.88 L54.15,50.58 L55.61,51.28 L57.07,51.95 L58.54,51.47 L60.0,50.56 L61.46,51.25 L62.93,51.92 L64.39,52.59 L65.85,52.01 L67.32,52.66 L68.78,53.31 L70.24,53.94 L71.71,54.55 L73.17,55.15 L74.63,55.73 L76.1,56.3 L77.56,56.86 L79.02,57.41 L80.49,57.85 L81.95,58.37 L83.41,58.88 L84.88,56.99 L86.34,57.53 L87.8,58.06 L89.27,58.57 L90.73,59.08 L92.2,58.09 L93.66,58.61 L95.12,59.11 L96.59,59.6 L98.05,60.08 L99.51,60.55 L100.98,61.01 L102.44,60.37 L103.9,60.83 L105.37,60.14 L106.83,59.86 L108.29,60.33 L109.76,59.15 L111.22,59.64 L112.68,60.12 L114.15,54.74 L115.61,55.34 L117.07,54.86 L118.54,53.08 L120.0,53.72 L121.46,54.34 L122.93,53.97 L124.39,53.74 L125.85,51.72 L127.32,52.38 L128.78,51.97 L130.24,50.77 L131.71,48.92 L133.17,47.4 L134.63,48.17 L136.1,47.88 L137.56,47.69 L139.02,47.53 L140.49,47.52 L141.95,46.89 L143.41,47.67 L144.88,47.46 L146.34,47.11 L147.8,47.88 L149.27,47.44 L150.73,48.21 L152.2,47.45 L153.66,48.22 L155.12,47.77 L156.59,46.47 L158.05,45.86 L159.51,44.55 L160.98,43.85 L162.44,44.7 L163.9,45.53 L165.37,43.98 L166.83,44.83 L168.29,45.65 L169.76,46.46 L171.22,44.8 L172.68,44.01 L174.15,43.05 L175.61,41.39 L177.07,42.3 L178.54,41.96 L180.0,41.88 L181.46,42.78 L182.93,42.18 L184.39,43.07 L185.85,43.94 L187.32,43.25 L188.78,43.0 L190.24,41.23 L191.71,42.14 L193.17,43.03 L194.63,42.26 L196.1,40.7 L197.56,40.45 L199.02,40.27 L200.49,38.06 L201.95,39.05 L203.41,40.01 L204.88,38.97 L206.34,36.88 L207.8,35.86 L209.27,35.95 L210.73,33.84 L212.2,33.84 L213.66,34.93 L215.12,34.18 L216.59,32.22 L218.05,31.09 L219.51,32.24 L220.98,32.61 L222.44,32.53 L223.9,33.65 L225.37,33.74 L226.83,33.68 L228.29,32.94 L229.76,34.04 L231.22,33.09 L232.68,33.03 L234.15,34.13 L235.61,33.6 L237.07,32.74 L238.54,31.74 L240.0,31.98 L241.46,31.86 L242.93,30.85 L244.39,30.78 L245.85,29.9 L247.32,31.08 L248.78,29.81 L250.24,30.21 L251.71,28.88 L253.17,30.08 L254.63,30.09 L256.1,28.98 L257.56,27.45 L259.02,26.24 L260.49,26.5 L261.95,27.76 L263.41,27.62 L264.88,28.86 L266.34,28.25" fill="none" stroke="var(--ctl)" stroke-width="2" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+        <path d="M266.34,28.25 L267.8,26.44 L269.27,25.46 L270.73,26.76 L272.2,28.03 L273.66,29.26 L275.12,30.47 L276.59,31.65 L278.05,32.8 L279.51,33.93 L280.98,35.02 L282.44,36.09 L283.9,37.14 L285.37,37.15 L286.83,36.9 L288.29,35.39 L289.76,34.62 L291.22,34.57 L292.68,33.4 L294.15,33.38 L295.61,34.49 L297.07,33.89 L298.54,32.73 L300.0,32.17" fill="none" stroke="var(--ctl)" stroke-width="2" stroke-dasharray="4,3" vector-effect="non-scaling-stroke"/>
         
       </svg>
     </div>
@@ -1245,17 +1176,17 @@
       <svg width="100%" height="100%" viewBox="0 0 300 44" preserveAspectRatio="none">
         <rect x="0" y="0.0" width="300" height="3.14" fill="rgba(250,178,25,0.16)"/><rect x="0" y="3.14" width="300" height="12.57" fill="rgba(70,120,190,0.12)"/><rect x="0" y="15.71" width="300" height="9.43" fill="rgba(139,131,126,0.10)"/><rect x="0" y="25.14" width="300" height="12.57" fill="rgba(91,143,58,0.16)"/><rect x="0" y="37.71" width="300" height="6.29" fill="rgba(208,59,59,0.14)"/>
         <line x1="0" y1="18.86" x2="300" y2="18.86" stroke="var(--muted)" stroke-width="0.6" stroke-dasharray="2,2" vector-effect="non-scaling-stroke"/>
-        <path d="M0.0,13.72 L1.46,11.31 L2.91,14.19 L4.37,18.29 L5.83,15.22 L7.28,12.63 L8.74,10.46 L10.19,8.65 L11.65,7.15 L13.11,5.92 L14.56,4.91 L16.02,4.11 L17.48,3.47 L18.93,2.98 L20.39,2.62 L21.84,2.36 L23.3,2.19 L24.76,2.1 L26.21,2.08 L27.67,2.11 L29.13,2.19 L30.58,2.31 L32.04,2.47 L33.5,2.65 L34.95,2.85 L36.41,3.07 L37.86,3.31 L39.32,3.56 L40.78,3.82 L42.23,6.09 L43.69,6.05 L45.15,8.46 L46.6,8.13 L48.06,7.88 L49.51,10.46 L50.97,9.92 L52.43,12.86 L53.88,17.44 L55.34,15.87 L56.8,14.56 L58.25,13.46 L59.71,15.37 L61.17,18.1 L62.62,16.48 L64.08,15.13 L65.53,13.99 L66.99,16.07 L68.45,14.81 L69.9,13.76 L71.36,12.88 L72.82,12.16 L74.27,11.57 L75.73,11.09 L77.18,10.71 L78.64,10.42 L80.1,10.2 L81.55,10.24 L83.01,10.1 L84.47,10.0 L85.92,15.88 L87.38,14.93 L88.83,14.15 L90.29,13.5 L91.75,12.96 L93.2,16.18 L94.66,17.19 L96.12,16.16 L97.57,15.31 L99.03,14.59 L100.49,14.0 L101.94,15.69 L103.4,17.69 L104.85,16.7 L106.31,18.7 L107.77,19.42 L109.22,18.18 L110.68,21.19 L112.14,19.66 L113.59,18.37 L115.05,31.74 L116.5,28.56 L117.96,28.45 L119.42,31.56 L120.87,28.3 L122.33,25.52 L123.79,25.55 L125.24,25.21 L126.7,29.38 L128.16,26.33 L129.61,26.35 L131.07,28.33 L132.52,31.64 L133.98,33.71 L135.44,29.83 L136.89,30.82 L138.35,30.04 L139.81,28.94 L141.26,27.64 L142.72,28.02 L144.17,24.87 L145.63,24.6 L147.09,24.7 L148.54,22.01 L150.0,22.68 L151.46,20.27 L152.91,21.96 L154.37,19.65 L155.83,20.65 L157.28,23.64 L158.74,25.16 L160.19,27.57 L161.65,28.14 L163.11,24.8 L164.56,21.95 L166.02,25.39 L167.48,22.42 L168.93,19.9 L170.39,17.76 L171.84,22.02 L173.3,23.54 L174.76,25.3 L176.21,28.56 L177.67,25.02 L179.13,25.04 L180.58,24.74 L182.04,21.74 L183.5,22.84 L184.95,20.11 L186.41,17.79 L187.86,19.62 L189.32,20.56 L190.78,24.72 L192.23,22.02 L193.69,19.39 L195.15,21.23 L196.6,24.78 L198.06,24.6 L199.51,24.29 L200.97,29.04 L202.43,25.66 L203.88,22.37 L205.34,24.46 L206.8,28.91 L208.25,30.09 L209.71,28.7 L211.17,32.61 L212.62,30.78 L214.08,26.5 L215.53,27.34 L216.99,31.05 L218.45,32.23 L219.9,27.6 L221.36,25.51 L222.82,24.83 L224.27,21.27 L225.73,20.98 L227.18,20.83 L228.64,22.42 L230.1,19.2 L231.55,21.51 L233.01,21.32 L234.47,18.26 L235.92,19.66 L237.38,21.68 L238.83,24.29 L240.29,23.38 L241.75,23.08 L243.2,25.02 L244.66,24.37 L246.12,25.8 L247.57,21.96 L249.03,25.61 L250.49,24.14 L251.94,26.74 L253.4,22.71 L254.85,22.18 L256.31,24.48 L257.77,27.52 L259.22,29.37 L260.68,27.32 L262.14,23.08 L263.59,23.94 L265.05,20.21" fill="none" stroke="var(--text2)" stroke-width="1.5" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
-        <path d="M265.05,20.21 L266.5,21.65 L267.96,26.06 L269.42,27.63 L270.87,22.92 L272.33,18.98 L273.79,15.67 L275.24,12.92 L276.7,10.63 L278.16,8.75 L279.61,7.21 L281.07,5.96 L282.52,4.96 L283.98,4.17 L285.44,6.25 L286.89,8.71 L288.35,14.16 L289.81,16.88 L291.26,17.28 L292.72,20.62 L294.17,20.42 L295.63,17.24 L297.09,19.09 L298.54,22.12 L300.0,23.16" fill="none" stroke="var(--text2)" stroke-width="1.5" stroke-dasharray="3,3" vector-effect="non-scaling-stroke"/>
+        <path d="M0.0,11.31 L1.46,14.19 L2.93,18.29 L4.39,15.22 L5.85,12.63 L7.32,10.46 L8.78,8.65 L10.24,7.15 L11.71,5.92 L13.17,4.91 L14.63,4.11 L16.1,3.47 L17.56,2.98 L19.02,2.62 L20.49,2.36 L21.95,2.19 L23.41,2.1 L24.88,2.08 L26.34,2.11 L27.8,2.19 L29.27,2.31 L30.73,2.47 L32.2,2.65 L33.66,2.85 L35.12,3.07 L36.59,3.31 L38.05,3.56 L39.51,3.82 L40.98,6.09 L42.44,6.05 L43.9,8.46 L45.37,8.13 L46.83,7.88 L48.29,10.46 L49.76,9.92 L51.22,12.86 L52.68,17.44 L54.15,15.87 L55.61,14.56 L57.07,13.46 L58.54,15.37 L60.0,18.1 L61.46,16.48 L62.93,15.13 L64.39,13.99 L65.85,16.07 L67.32,14.81 L68.78,13.76 L70.24,12.88 L71.71,12.16 L73.17,11.57 L74.63,11.09 L76.1,10.71 L77.56,10.42 L79.02,10.2 L80.49,10.24 L81.95,10.1 L83.41,10.0 L84.88,15.88 L86.34,14.93 L87.8,14.15 L89.27,13.5 L90.73,12.96 L92.2,16.18 L93.66,17.19 L95.12,16.16 L96.59,15.31 L98.05,14.59 L99.51,14.0 L100.98,15.69 L102.44,17.69 L103.9,16.7 L105.37,18.7 L106.83,19.42 L108.29,18.18 L109.76,21.19 L111.22,19.66 L112.68,18.37 L114.15,31.74 L115.61,28.56 L117.07,28.45 L118.54,31.56 L120.0,28.3 L121.46,25.52 L122.93,25.55 L124.39,25.21 L125.85,29.38 L127.32,26.33 L128.78,26.35 L130.24,28.33 L131.71,31.64 L133.17,33.71 L134.63,29.83 L136.1,30.82 L137.56,30.04 L139.02,28.94 L140.49,27.64 L141.95,28.02 L143.41,24.87 L144.88,24.6 L146.34,24.7 L147.8,22.01 L149.27,22.68 L150.73,20.27 L152.2,21.96 L153.66,19.65 L155.12,20.65 L156.59,23.64 L158.05,25.16 L159.51,27.57 L160.98,28.14 L162.44,24.8 L163.9,21.95 L165.37,25.39 L166.83,22.42 L168.29,19.9 L169.76,17.76 L171.22,22.02 L172.68,23.54 L174.15,25.3 L175.61,28.56 L177.07,25.02 L178.54,25.04 L180.0,24.74 L181.46,21.74 L182.93,22.84 L184.39,20.11 L185.85,17.79 L187.32,19.62 L188.78,20.56 L190.24,24.72 L191.71,22.02 L193.17,19.39 L194.63,21.23 L196.1,24.78 L197.56,24.6 L199.02,24.29 L200.49,29.04 L201.95,25.66 L203.41,22.37 L204.88,24.46 L206.34,28.91 L207.8,30.09 L209.27,28.7 L210.73,32.61 L212.2,30.78 L213.66,26.5 L215.12,27.34 L216.59,31.05 L218.05,32.23 L219.51,27.6 L220.98,25.51 L222.44,24.83 L223.9,21.27 L225.37,20.98 L226.83,20.83 L228.29,22.42 L229.76,19.2 L231.22,21.51 L232.68,21.32 L234.15,18.26 L235.61,19.66 L237.07,21.68 L238.54,24.29 L240.0,23.38 L241.46,23.08 L242.93,25.02 L244.39,24.37 L245.85,25.8 L247.32,21.96 L248.78,25.61 L250.24,24.14 L251.71,26.74 L253.17,22.71 L254.63,22.18 L256.1,24.48 L257.56,27.52 L259.02,29.37 L260.49,27.32 L261.95,23.08 L263.41,23.94 L264.88,20.21 L266.34,21.53" fill="none" stroke="var(--text2)" stroke-width="1.5" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+        <path d="M266.34,21.53 L267.8,25.96 L269.27,27.54 L270.73,22.85 L272.2,18.91 L273.66,15.62 L275.12,12.87 L276.59,10.6 L278.05,8.72 L279.51,7.18 L280.98,5.94 L282.44,4.94 L283.9,4.15 L285.37,6.23 L286.83,8.69 L288.29,14.16 L289.76,16.87 L291.22,17.28 L292.68,20.62 L294.15,20.41 L295.61,17.24 L297.07,19.08 L298.54,22.12 L300.0,23.16" fill="none" stroke="var(--text2)" stroke-width="1.5" stroke-dasharray="3,3" vector-effect="non-scaling-stroke"/>
         
       </svg>
     </div>
-    <div style="position:absolute;top:0;bottom:0;left:88.35%;border-left:1px dashed var(--muted);opacity:.6;pointer-events:none"></div>
+    <div style="position:absolute;top:0;bottom:0;left:88.78%;border-left:1px dashed var(--muted);opacity:.6;pointer-events:none"></div>
     <div id="fc-ch" style="display:none;position:absolute;top:0;bottom:0;width:1px;background:rgba(22,17,15,0.3);pointer-events:none;z-index:5"></div>
     <div id="fc-tt" style="display:none;position:absolute;top:2px;background:var(--card);border:1px solid var(--border);border-radius:6px;padding:5px 8px;white-space:nowrap;pointer-events:none;z-index:20;box-shadow:0 4px 14px rgba(22,17,15,0.14);font-size:0.65rem;line-height:1.45"></div>
   </div>
   <div style="position:relative;height:14px;margin-top:4px">
-    <span style="position:absolute;left:2.9%;transform:translateX(-50%);font-size:0.55rem;color:var(--muted)">Jul</span><span style="position:absolute;left:18.0%;transform:translateX(-50%);font-size:0.55rem;color:var(--muted)">Aug</span><span style="position:absolute;left:33.0%;transform:translateX(-50%);font-size:0.55rem;color:var(--muted)">Sep</span><span style="position:absolute;left:47.6%;transform:translateX(-50%);font-size:0.55rem;color:var(--muted)">Okt</span><span style="position:absolute;left:62.6%;transform:translateX(-50%);font-size:0.55rem;color:var(--muted)">Nov</span><span style="position:absolute;left:77.2%;transform:translateX(-50%);font-size:0.55rem;color:var(--muted)">Dez</span><span style="position:absolute;left:92.2%;transform:translateX(-50%);font-size:0.55rem;color:var(--muted)">Jan</span>
+    <span style="position:absolute;left:2.4%;transform:translateX(-50%);font-size:0.55rem;color:var(--muted)">Jul</span><span style="position:absolute;left:17.6%;transform:translateX(-50%);font-size:0.55rem;color:var(--muted)">Aug</span><span style="position:absolute;left:32.7%;transform:translateX(-50%);font-size:0.55rem;color:var(--muted)">Sep</span><span style="position:absolute;left:47.3%;transform:translateX(-50%);font-size:0.55rem;color:var(--muted)">Okt</span><span style="position:absolute;left:62.4%;transform:translateX(-50%);font-size:0.55rem;color:var(--muted)">Nov</span><span style="position:absolute;left:77.1%;transform:translateX(-50%);font-size:0.55rem;color:var(--muted)">Dez</span><span style="position:absolute;left:92.2%;transform:translateX(-50%);font-size:0.55rem;color:var(--muted)">Jan</span>
   </div>
   <div class="fc-legend">
     <span><i style="border-top:2px solid var(--ctl)"></i>Fitness (CTL)</span>
@@ -1485,75 +1416,75 @@
     <div style="position:relative;width:100%;height:90px;margin-bottom:38px">
       <svg width="100%" height="100%" viewBox="0 0 300 80" preserveAspectRatio="none" overflow="visible">
         <line x1="0" y1="58.7" x2="300" y2="58.7" stroke="var(--muted)" stroke-width="0.8" stroke-dasharray="4,3" opacity="0.6" vector-effect="non-scaling-stroke"/>
-        <path d="M48.3,64.9 L73.3,67.6 L120.0,66.7 L145.0,65.8 L153.3,62.2 L165.0,57.8 L171.7,46.2 L175.0,40.9 L178.3,33.8 L195.0,37.3 L196.7,33.8 L206.7,40.9 L223.3,39.1 L225.0,41.8 L235.0,39.1 L240.0,46.2 L246.7,42.7 L251.7,42.7 L256.7,26.7 L263.3,28.4 L270.0,24.0 L273.3,26.7 L281.7,22.2 L288.3,24.0 L293.3,28.4 L298.3,32.0" fill="none" stroke="var(--brand)" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+        <path d="M46.7,64.9 L71.7,67.6 L118.3,66.7 L143.3,65.8 L151.7,62.2 L163.3,57.8 L170.0,46.2 L173.3,40.9 L176.7,33.8 L193.3,37.3 L195.0,33.8 L205.0,40.9 L221.7,39.1 L223.3,41.8 L233.3,39.1 L238.3,46.2 L245.0,42.7 L250.0,42.7 L255.0,26.7 L261.7,28.4 L268.3,24.0 L271.7,26.7 L280.0,22.2 L286.7,24.0 L291.7,28.4 L296.7,32.0" fill="none" stroke="var(--brand)" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
       </svg>
       
-      <span class="tip-host hf-dot" tabindex="0" style="left:16.1%;top:81.1%" data-tip="26.07. · 7:37/km" aria-label="26.07. · 7:37/km"></span>
+      <span class="tip-host hf-dot" tabindex="0" style="left:15.6%;top:81.1%" data-tip="26.07. · 7:37/km" aria-label="26.07. · 7:37/km"></span>
       
-      <span class="tip-host hf-dot" tabindex="0" style="left:24.4%;top:88.9%" data-tip="10.08. · 7:44/km" aria-label="10.08. · 7:44/km"></span>
+      <span class="tip-host hf-dot" tabindex="0" style="left:23.9%;top:88.9%" data-tip="10.08. · 7:44/km" aria-label="10.08. · 7:44/km"></span>
       
-      <span class="tip-host hf-dot" tabindex="0" style="left:40.0%;top:81.1%" data-tip="07.09. · 7:37/km" aria-label="07.09. · 7:37/km"></span>
+      <span class="tip-host hf-dot" tabindex="0" style="left:39.4%;top:81.1%" data-tip="07.09. · 7:37/km" aria-label="07.09. · 7:37/km"></span>
       
-      <span class="tip-host hf-dot" tabindex="0" style="left:48.3%;top:76.6%" data-tip="22.09. · 7:33/km" aria-label="22.09. · 7:33/km"></span>
+      <span class="tip-host hf-dot" tabindex="0" style="left:47.8%;top:76.6%" data-tip="22.09. · 7:33/km" aria-label="22.09. · 7:33/km"></span>
       
-      <span class="tip-host hf-dot" tabindex="0" style="left:51.1%;top:74.5%" data-tip="27.09. · 7:31/km" aria-label="27.09. · 7:31/km"></span>
+      <span class="tip-host hf-dot" tabindex="0" style="left:50.6%;top:74.5%" data-tip="27.09. · 7:31/km" aria-label="27.09. · 7:31/km"></span>
       
-      <span class="tip-host hf-dot" tabindex="0" style="left:55.0%;top:64.5%" data-tip="04.10. · 7:22/km" aria-label="04.10. · 7:22/km"></span>
+      <span class="tip-host hf-dot" tabindex="0" style="left:54.4%;top:64.5%" data-tip="04.10. · 7:22/km" aria-label="04.10. · 7:22/km"></span>
       
-      <span class="tip-host hf-dot" tabindex="0" style="left:57.2%;top:33.4%" data-tip="08.10. · 6:54/km" aria-label="08.10. · 6:54/km"></span>
+      <span class="tip-host hf-dot" tabindex="0" style="left:56.7%;top:33.4%" data-tip="08.10. · 6:54/km" aria-label="08.10. · 6:54/km"></span>
       
-      <span class="tip-host hf-dot" tabindex="0" style="left:58.3%;top:56.6%" data-tip="10.10. · 7:15/km" aria-label="10.10. · 7:15/km"></span>
+      <span class="tip-host hf-dot" tabindex="0" style="left:57.8%;top:56.6%" data-tip="10.10. · 7:15/km" aria-label="10.10. · 7:15/km"></span>
       
-      <span class="tip-host hf-dot" tabindex="0" style="left:59.4%;top:35.5%" data-tip="12.10. · 6:56/km" aria-label="12.10. · 6:56/km"></span>
+      <span class="tip-host hf-dot" tabindex="0" style="left:58.9%;top:35.5%" data-tip="12.10. · 6:56/km" aria-label="12.10. · 6:56/km"></span>
       
-      <span class="tip-host hf-dot" tabindex="0" style="left:65.0%;top:46.6%" data-tip="22.10. · 7:06/km" aria-label="22.10. · 7:06/km"></span>
+      <span class="tip-host hf-dot" tabindex="0" style="left:64.4%;top:46.6%" data-tip="22.10. · 7:06/km" aria-label="22.10. · 7:06/km"></span>
       
-      <span class="tip-host hf-dot" tabindex="0" style="left:65.6%;top:43.4%" data-tip="23.10. · 7:03/km" aria-label="23.10. · 7:03/km"></span>
+      <span class="tip-host hf-dot" tabindex="0" style="left:65.0%;top:43.4%" data-tip="23.10. · 7:03/km" aria-label="23.10. · 7:03/km"></span>
       
-      <span class="tip-host hf-dot" tabindex="0" style="left:68.9%;top:62.2%" data-tip="29.10. · 7:20/km" aria-label="29.10. · 7:20/km"></span>
+      <span class="tip-host hf-dot" tabindex="0" style="left:68.3%;top:62.2%" data-tip="29.10. · 7:20/km" aria-label="29.10. · 7:20/km"></span>
       
-      <span class="tip-host hf-dot" tabindex="0" style="left:74.4%;top:41.1%" data-tip="08.11. · 7:01/km" aria-label="08.11. · 7:01/km"></span>
+      <span class="tip-host hf-dot" tabindex="0" style="left:73.9%;top:41.1%" data-tip="08.11. · 7:01/km" aria-label="08.11. · 7:01/km"></span>
       
-      <span class="tip-host hf-dot" tabindex="0" style="left:75.0%;top:53.4%" data-tip="09.11. · 7:12/km" aria-label="09.11. · 7:12/km"></span>
+      <span class="tip-host hf-dot" tabindex="0" style="left:74.4%;top:53.4%" data-tip="09.11. · 7:12/km" aria-label="09.11. · 7:12/km"></span>
       
-      <span class="tip-host hf-dot" tabindex="0" style="left:78.3%;top:51.1%" data-tip="15.11. · 7:10/km" aria-label="15.11. · 7:10/km"></span>
+      <span class="tip-host hf-dot" tabindex="0" style="left:77.8%;top:51.1%" data-tip="15.11. · 7:10/km" aria-label="15.11. · 7:10/km"></span>
       
-      <span class="tip-host hf-dot" tabindex="0" style="left:80.0%;top:70.0%" data-tip="18.11. · 7:27/km" aria-label="18.11. · 7:27/km"></span>
+      <span class="tip-host hf-dot" tabindex="0" style="left:79.4%;top:70.0%" data-tip="18.11. · 7:27/km" aria-label="18.11. · 7:27/km"></span>
       
-      <span class="tip-host hf-dot" tabindex="0" style="left:82.2%;top:40.0%" data-tip="22.11. · 7:00/km" aria-label="22.11. · 7:00/km"></span>
+      <span class="tip-host hf-dot" tabindex="0" style="left:81.7%;top:40.0%" data-tip="22.11. · 7:00/km" aria-label="22.11. · 7:00/km"></span>
       
-      <span class="tip-host hf-dot" tabindex="0" style="left:83.9%;top:50.0%" data-tip="25.11. · 7:09/km" aria-label="25.11. · 7:09/km"></span>
+      <span class="tip-host hf-dot" tabindex="0" style="left:83.3%;top:50.0%" data-tip="25.11. · 7:09/km" aria-label="25.11. · 7:09/km"></span>
       
-      <span class="tip-host hf-dot" tabindex="0" style="left:85.6%;top:11.1%" data-tip="28.11. · 6:34/km" aria-label="28.11. · 6:34/km"></span>
+      <span class="tip-host hf-dot" tabindex="0" style="left:85.0%;top:11.1%" data-tip="28.11. · 6:34/km" aria-label="28.11. · 6:34/km"></span>
       
-      <span class="tip-host hf-dot tip-r" tabindex="0" style="left:87.8%;top:46.6%" data-tip="02.12. · 7:06/km" aria-label="02.12. · 7:06/km"></span>
+      <span class="tip-host hf-dot tip-r" tabindex="0" style="left:87.2%;top:46.6%" data-tip="02.12. · 7:06/km" aria-label="02.12. · 7:06/km"></span>
       
-      <span class="tip-host hf-dot tip-r" tabindex="0" style="left:90.0%;top:31.1%" data-tip="06.12. · 6:52/km" aria-label="06.12. · 6:52/km"></span>
+      <span class="tip-host hf-dot tip-r" tabindex="0" style="left:89.4%;top:31.1%" data-tip="06.12. · 6:52/km" aria-label="06.12. · 6:52/km"></span>
       
-      <span class="tip-host hf-dot tip-r" tabindex="0" style="left:91.1%;top:21.1%" data-tip="08.12. · 6:43/km" aria-label="08.12. · 6:43/km"></span>
+      <span class="tip-host hf-dot tip-r" tabindex="0" style="left:90.6%;top:21.1%" data-tip="08.12. · 6:43/km" aria-label="08.12. · 6:43/km"></span>
       
-      <span class="tip-host hf-dot tip-r" tabindex="0" style="left:93.9%;top:30.0%" data-tip="13.12. · 6:51/km" aria-label="13.12. · 6:51/km"></span>
+      <span class="tip-host hf-dot tip-r" tabindex="0" style="left:93.3%;top:30.0%" data-tip="13.12. · 6:51/km" aria-label="13.12. · 6:51/km"></span>
       
-      <span class="tip-host hf-dot tip-r" tabindex="0" style="left:96.1%;top:40.0%" data-tip="17.12. · 7:00/km" aria-label="17.12. · 7:00/km"></span>
+      <span class="tip-host hf-dot tip-r" tabindex="0" style="left:95.6%;top:40.0%" data-tip="17.12. · 7:00/km" aria-label="17.12. · 7:00/km"></span>
       
-      <span class="tip-host hf-dot tip-r" tabindex="0" style="left:97.8%;top:36.6%" data-tip="20.12. · 6:57/km" aria-label="20.12. · 6:57/km"></span>
+      <span class="tip-host hf-dot tip-r" tabindex="0" style="left:97.2%;top:36.6%" data-tip="20.12. · 6:57/km" aria-label="20.12. · 6:57/km"></span>
       
-      <span class="tip-host hf-dot tip-r" tabindex="0" style="left:99.4%;top:44.5%" data-tip="23.12. · 7:04/km" aria-label="23.12. · 7:04/km"></span>
+      <span class="tip-host hf-dot tip-r" tabindex="0" style="left:98.9%;top:44.5%" data-tip="23.12. · 7:04/km" aria-label="23.12. · 7:04/km"></span>
       
       <span style="position:absolute;right:0;top:calc(73.4% - 13px);font-size:0.5rem;color:var(--muted)">7:30 Ref.</span>
       <div style="position:absolute;bottom:-20px;left:0;right:0">
         
-        <span style="position:absolute;left:2.2%;transform:translateX(-50%);font-size:0.55rem;color:var(--muted)">Jul</span>
+        <span style="position:absolute;left:1.7%;transform:translateX(-50%);font-size:0.55rem;color:var(--muted)">Jul</span>
         
-        <span style="position:absolute;left:19.4%;transform:translateX(-50%);font-size:0.55rem;color:var(--muted)">Aug</span>
+        <span style="position:absolute;left:18.9%;transform:translateX(-50%);font-size:0.55rem;color:var(--muted)">Aug</span>
         
-        <span style="position:absolute;left:36.7%;transform:translateX(-50%);font-size:0.55rem;color:var(--muted)">Sep</span>
+        <span style="position:absolute;left:36.1%;transform:translateX(-50%);font-size:0.55rem;color:var(--muted)">Sep</span>
         
-        <span style="position:absolute;left:53.3%;transform:translateX(-50%);font-size:0.55rem;color:var(--muted)">Okt</span>
+        <span style="position:absolute;left:52.8%;transform:translateX(-50%);font-size:0.55rem;color:var(--muted)">Okt</span>
         
-        <span style="position:absolute;left:70.6%;transform:translateX(-50%);font-size:0.55rem;color:var(--muted)">Nov</span>
+        <span style="position:absolute;left:70.0%;transform:translateX(-50%);font-size:0.55rem;color:var(--muted)">Nov</span>
         
-        <span style="position:absolute;left:87.2%;transform:translateX(-50%);font-size:0.55rem;color:var(--muted)">Dez</span>
+        <span style="position:absolute;left:86.7%;transform:translateX(-50%);font-size:0.55rem;color:var(--muted)">Dez</span>
         
       </div>
     </div>
@@ -1598,8 +1529,8 @@
         </defs>
         <!-- 8h Ziel-Linie: fixed axis 0–10h → y = 80-(8/10)*80 = 16 -->
         <line x1="0" y1="16" x2="300" y2="16" stroke="#8b837e" stroke-width="0.8" stroke-dasharray="4,3" opacity="0.6"/>
-        <path d="M0.0,23.7 L10.0,14.9 L20.0,28.4 L30.0,25.6 L40.0,8.7 L50.0,9.7 L60.0,10.9 L70.0,18.7 L80.0,18.5 L90.0,18.3 L100.0,17.5 L110.0,25.1 L120.0,22.7 L130.0,5.6 L140.0,15.2 L150.0,12.8 L160.0,18.7 L170.0,17.5 L180.0,29.3 L190.0,10.9 L200.0,13.3 L210.0,11.9 L220.0,19.2 L230.0,13.3 L240.0,19.7 L250.0,34.8 L260.0,18.8 L270.0,15.6 L280.0,18.7 L290.0,18.9 L300.0,0.0 L300,80 L0,80 Z" fill="url(#sleepGradFill)"/>
-        <path d="M0.0,23.7 L10.0,14.9 L20.0,28.4 L30.0,25.6 L40.0,8.7 L50.0,9.7 L60.0,10.9 L70.0,18.7 L80.0,18.5 L90.0,18.3 L100.0,17.5 L110.0,25.1 L120.0,22.7 L130.0,5.6 L140.0,15.2 L150.0,12.8 L160.0,18.7 L170.0,17.5 L180.0,29.3 L190.0,10.9 L200.0,13.3 L210.0,11.9 L220.0,19.2 L230.0,13.3 L240.0,19.7 L250.0,34.8 L260.0,18.8 L270.0,15.6 L280.0,18.7 L290.0,18.9 L300.0,0.0" fill="none" stroke="#57504c" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M0.0,14.9 L10.0,28.4 L20.0,25.6 L30.0,8.7 L40.0,9.7 L50.0,10.9 L60.0,18.7 L70.0,18.5 L80.0,18.3 L90.0,17.5 L100.0,25.1 L110.0,22.7 L120.0,5.6 L130.0,15.2 L140.0,12.8 L150.0,18.7 L160.0,17.5 L170.0,29.3 L180.0,10.9 L190.0,13.3 L200.0,11.9 L210.0,19.2 L220.0,13.3 L230.0,19.7 L240.0,34.8 L250.0,18.8 L260.0,15.6 L270.0,18.7 L280.0,18.9 L290.0,0.0 L300,80 L0,80 Z" fill="url(#sleepGradFill)"/>
+        <path d="M0.0,14.9 L10.0,28.4 L20.0,25.6 L30.0,8.7 L40.0,9.7 L50.0,10.9 L60.0,18.7 L70.0,18.5 L80.0,18.3 L90.0,17.5 L100.0,25.1 L110.0,22.7 L120.0,5.6 L130.0,15.2 L140.0,12.8 L150.0,18.7 L160.0,17.5 L170.0,29.3 L180.0,10.9 L190.0,13.3 L200.0,11.9 L210.0,19.2 L220.0,13.3 L230.0,19.7 L240.0,34.8 L250.0,18.8 L260.0,15.6 L270.0,18.7 L280.0,18.9 L290.0,0.0" fill="none" stroke="#57504c" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
         <circle cx="300" cy="0.0" r="3" fill="#57504c"/>
         <circle cx="300" cy="0.0" r="5" fill="#57504c" opacity="0.2"/>
         <!-- 8h label nach den Pfaden → immer sichtbar -->
@@ -1613,17 +1544,14 @@
         <div style="font-size:1.1rem;font-weight:900;color:var(--text);line-height:1">
           10.0h
         </div>
-        <div style="font-size:0.6rem;color:var(--muted)">Heute · Schlaf (COROS, 10.7h im Bett)</div>
+        <div style="font-size:0.6rem;color:var(--muted)">Heute · Schlaf</div>
       </div>
       <div style="flex:1;height:1px;background:var(--border)"></div>
       <div style="text-align:right">
-        <div style="font-size:0.85rem;font-weight:700;color:var(--green)">Ø 7.8h</div>
+        <div style="font-size:0.85rem;font-weight:700;color:var(--green)">Ø 7.9h</div>
         <div style="font-size:0.6rem;color:var(--muted)">30-Tage Schnitt</div>
       </div>
     </div>
-    
-    <div style="font-size:0.65rem;color:var(--muted);margin-top:8px">Score 85 · Tief 15 % · REM 27 % · 40 min wach</div>
-    <div style="font-size:0.65rem;color:var(--orange);margin-top:4px">HRV erste 2h 32 ms, danach 51 ms – Vorabend-Muster (spät, Essen, Alkohol?)</div>
     
     
   </div>
@@ -1777,94 +1705,91 @@
     <div id="st-wrap" class="chart-touch" style="position:relative;width:100%;height:80px;margin-bottom:4px;cursor:crosshair">
       <svg width="100%" height="80" viewBox="0 0 300 80" preserveAspectRatio="none">
         
-        <rect x="1.5" y="44.6" width="7.0" height="35.4" rx="1"
+        <rect x="1.5" y="62.7" width="7.0" height="17.3" rx="1"
               fill="#8b837e" opacity="0.45"/>
         
-        <rect x="11.5" y="62.7" width="7.0" height="17.3" rx="1"
+        <rect x="11.5" y="69.9" width="7.0" height="10.1" rx="1"
               fill="#8b837e" opacity="0.45"/>
         
-        <rect x="21.5" y="69.9" width="7.0" height="10.1" rx="1"
-              fill="#8b837e" opacity="0.45"/>
-        
-        <rect x="31.5" y="28.6" width="7.0" height="51.4" rx="1"
+        <rect x="21.5" y="28.6" width="7.0" height="51.4" rx="1"
               fill="var(--brand)" opacity="0.75"/>
         
-        <rect x="41.5" y="65.8" width="7.0" height="14.2" rx="1"
+        <rect x="31.5" y="65.8" width="7.0" height="14.2" rx="1"
               fill="#8b837e" opacity="0.45"/>
         
-        <rect x="51.5" y="70.7" width="7.0" height="9.3" rx="1"
+        <rect x="41.5" y="70.7" width="7.0" height="9.3" rx="1"
               fill="#8b837e" opacity="0.45"/>
         
-        <rect x="61.5" y="58.1" width="7.0" height="21.9" rx="1"
+        <rect x="51.5" y="58.1" width="7.0" height="21.9" rx="1"
               fill="#8b837e" opacity="0.45"/>
         
-        <rect x="71.5" y="45.1" width="7.0" height="34.9" rx="1"
+        <rect x="61.5" y="45.1" width="7.0" height="34.9" rx="1"
               fill="#8b837e" opacity="0.45"/>
         
-        <rect x="81.5" y="67.7" width="7.0" height="12.3" rx="1"
+        <rect x="71.5" y="67.7" width="7.0" height="12.3" rx="1"
               fill="#8b837e" opacity="0.45"/>
         
-        <rect x="91.5" y="38.3" width="7.0" height="41.7" rx="1"
+        <rect x="81.5" y="38.3" width="7.0" height="41.7" rx="1"
               fill="var(--brand)" opacity="0.75"/>
         
-        <rect x="101.5" y="64.1" width="7.0" height="15.9" rx="1"
+        <rect x="91.5" y="64.1" width="7.0" height="15.9" rx="1"
               fill="#8b837e" opacity="0.45"/>
         
-        <rect x="111.5" y="24.5" width="7.0" height="55.5" rx="1"
+        <rect x="101.5" y="24.5" width="7.0" height="55.5" rx="1"
               fill="var(--brand)" opacity="0.75"/>
         
-        <rect x="121.5" y="66.5" width="7.0" height="13.5" rx="1"
+        <rect x="111.5" y="66.5" width="7.0" height="13.5" rx="1"
               fill="#8b837e" opacity="0.45"/>
         
-        <rect x="131.5" y="47.2" width="7.0" height="32.8" rx="1"
+        <rect x="121.5" y="47.2" width="7.0" height="32.8" rx="1"
               fill="#8b837e" opacity="0.45"/>
         
-        <rect x="141.5" y="74.6" width="7.0" height="5.4" rx="1"
+        <rect x="131.5" y="74.6" width="7.0" height="5.4" rx="1"
               fill="#8b837e" opacity="0.45"/>
         
-        <rect x="151.5" y="56.9" width="7.0" height="23.1" rx="1"
+        <rect x="141.5" y="56.9" width="7.0" height="23.1" rx="1"
               fill="#8b837e" opacity="0.45"/>
         
-        <rect x="161.5" y="10.3" width="7.0" height="69.7" rx="1"
+        <rect x="151.5" y="10.3" width="7.0" height="69.7" rx="1"
               fill="var(--brand)" opacity="0.75"/>
         
-        <rect x="171.5" y="70.1" width="7.0" height="9.9" rx="1"
+        <rect x="161.5" y="70.1" width="7.0" height="9.9" rx="1"
               fill="#8b837e" opacity="0.45"/>
         
-        <rect x="181.5" y="23.5" width="7.0" height="56.5" rx="1"
+        <rect x="171.5" y="23.5" width="7.0" height="56.5" rx="1"
               fill="var(--brand)" opacity="0.75"/>
         
-        <rect x="191.5" y="65.0" width="7.0" height="15.0" rx="1"
+        <rect x="181.5" y="65.0" width="7.0" height="15.0" rx="1"
               fill="#8b837e" opacity="0.45"/>
         
-        <rect x="201.5" y="70.7" width="7.0" height="9.3" rx="1"
+        <rect x="191.5" y="70.7" width="7.0" height="9.3" rx="1"
               fill="#8b837e" opacity="0.45"/>
         
-        <rect x="211.5" y="66.5" width="7.0" height="13.5" rx="1"
+        <rect x="201.5" y="66.5" width="7.0" height="13.5" rx="1"
               fill="#8b837e" opacity="0.45"/>
         
-        <rect x="221.5" y="50.6" width="7.0" height="29.4" rx="1"
+        <rect x="211.5" y="50.6" width="7.0" height="29.4" rx="1"
               fill="#8b837e" opacity="0.45"/>
         
-        <rect x="231.5" y="35.7" width="7.0" height="44.3" rx="1"
+        <rect x="221.5" y="35.7" width="7.0" height="44.3" rx="1"
               fill="var(--brand)" opacity="0.75"/>
         
-        <rect x="241.5" y="70.8" width="7.0" height="9.2" rx="1"
+        <rect x="231.5" y="70.8" width="7.0" height="9.2" rx="1"
               fill="#8b837e" opacity="0.45"/>
         
-        <rect x="251.5" y="31.0" width="7.0" height="49.0" rx="1"
+        <rect x="241.5" y="31.0" width="7.0" height="49.0" rx="1"
               fill="var(--brand)" opacity="0.75"/>
         
-        <rect x="261.5" y="66.1" width="7.0" height="13.9" rx="1"
+        <rect x="251.5" y="66.1" width="7.0" height="13.9" rx="1"
               fill="#8b837e" opacity="0.45"/>
         
-        <rect x="271.5" y="65.8" width="7.0" height="14.2" rx="1"
+        <rect x="261.5" y="65.8" width="7.0" height="14.2" rx="1"
               fill="#8b837e" opacity="0.45"/>
         
-        <rect x="281.5" y="44.2" width="7.0" height="35.8" rx="1"
+        <rect x="271.5" y="44.2" width="7.0" height="35.8" rx="1"
               fill="#8b837e" opacity="0.45"/>
         
-        <rect x="291.5" y="80.0" width="7.0" height="0.0" rx="1"
+        <rect x="281.5" y="80.0" width="7.0" height="0.0" rx="1"
               fill="#8b837e" opacity="0.45"/>
         
         <line x1="0" y1="40.0" x2="300" y2="40.0" stroke="#8b837e" stroke-width="0.8" stroke-dasharray="4,3" opacity="0.6"/>
@@ -1875,27 +1800,27 @@
     </div>
     <div style="position:relative;height:14px;margin-bottom:6px">
       
-      <span style="position:absolute;left:0.0%;font-size:0.55rem;color:var(--muted);white-space:nowrap">25. Nov</span>
+      <span style="position:absolute;left:0.0%;font-size:0.55rem;color:var(--muted);white-space:nowrap">26. Nov</span>
       
-      <span style="position:absolute;left:23.3%;font-size:0.55rem;color:var(--muted);white-space:nowrap">2. Dez</span>
+      <span style="position:absolute;left:23.3%;font-size:0.55rem;color:var(--muted);white-space:nowrap">3. Dez</span>
       
-      <span style="position:absolute;left:46.7%;font-size:0.55rem;color:var(--muted);white-space:nowrap">9. Dez</span>
+      <span style="position:absolute;left:46.7%;font-size:0.55rem;color:var(--muted);white-space:nowrap">10. Dez</span>
       
-      <span style="position:absolute;left:70.0%;font-size:0.55rem;color:var(--muted);white-space:nowrap">16. Dez</span>
+      <span style="position:absolute;left:70.0%;font-size:0.55rem;color:var(--muted);white-space:nowrap">17. Dez</span>
       
     </div>
     <div style="display:flex;align-items:center;gap:8px">
       <div>
         <div style="font-size:1.1rem;font-weight:900;color:var(--text);line-height:1">9</div>
-        <div style="font-size:0.6rem;color:var(--muted)">Heute · Schritte</div>
+        <div style="font-size:0.6rem;color:var(--muted)">Gestern · Schritte</div>
       </div>
       <div style="flex:1;height:1px;background:var(--border)"></div>
       <div style="text-align:right">
-        <div style="font-size:0.85rem;font-weight:700;color:var(--text)">Ø 5.940</div>
+        <div style="font-size:0.85rem;font-weight:700;color:var(--text)">Ø 5.086</div>
         <div style="font-size:0.6rem;color:var(--muted)">7 Tage</div>
       </div>
       <div style="text-align:right">
-        <div style="font-size:0.85rem;font-weight:700;color:var(--muted)">Ø 6.371</div>
+        <div style="font-size:0.85rem;font-weight:700;color:var(--muted)">Ø 6.285</div>
         <div style="font-size:0.6rem;color:var(--muted)">30 Tage</div>
       </div>
     </div>
@@ -2312,7 +2237,7 @@
   });
 
   
-  var fcPts = [{"a": 36.7, "c": 44.9, "d": "25.06.", "f": 8.2, "g": 0, "p": 0, "x": 0.0, "z": "Frisch"}, {"a": 31.8, "c": 43.8, "d": "26.06.", "f": 12.0, "g": 0, "p": 0, "x": 0.49, "z": "Frisch"}, {"a": 37.0, "c": 44.5, "d": "27.06.", "f": 7.4, "g": 0, "p": 0, "x": 0.97, "z": "Frisch"}, {"a": 44.8, "c": 45.7, "d": "28.06.", "f": 0.9, "g": 0, "p": 0, "x": 1.46, "z": "Grauzone"}, {"a": 38.8, "c": 44.6, "d": "29.06.", "f": 5.8, "g": 0, "p": 0, "x": 1.94, "z": "Frisch"}, {"a": 33.6, "c": 43.5, "d": "30.06.", "f": 9.9, "g": 0, "p": 0, "x": 2.43, "z": "Frisch"}, {"a": 29.2, "c": 42.5, "d": "01.07.", "f": 13.4, "g": 0, "p": 0, "x": 2.91, "z": "Frisch"}, {"a": 25.3, "c": 41.5, "d": "02.07.", "f": 16.2, "g": 0, "p": 0, "x": 3.4, "z": "Frisch"}, {"a": 21.9, "c": 40.5, "d": "03.07.", "f": 18.6, "g": 0, "p": 0, "x": 3.88, "z": "Frisch"}, {"a": 19.0, "c": 39.6, "d": "04.07.", "f": 20.6, "g": 0, "p": 0, "x": 4.37, "z": "Frisch"}, {"a": 16.5, "c": 38.6, "d": "05.07.", "f": 22.2, "g": 0, "p": 0, "x": 4.85, "z": "Frisch"}, {"a": 14.3, "c": 37.7, "d": "06.07.", "f": 23.5, "g": 0, "p": 0, "x": 5.34, "z": "Frisch"}, {"a": 12.4, "c": 36.8, "d": "07.07.", "f": 24.5, "g": 0, "p": 0, "x": 5.83, "z": "Frisch"}, {"a": 10.7, "c": 36.0, "d": "08.07.", "f": 25.3, "g": 0, "p": 0, "x": 6.31, "z": "\u00dcbergang"}, {"a": 9.3, "c": 35.1, "d": "09.07.", "f": 25.8, "g": 0, "p": 0, "x": 6.8, "z": "\u00dcbergang"}, {"a": 8.1, "c": 34.3, "d": "10.07.", "f": 26.2, "g": 0, "p": 0, "x": 7.28, "z": "\u00dcbergang"}, {"a": 7.0, "c": 33.5, "d": "11.07.", "f": 26.5, "g": 0, "p": 0, "x": 7.77, "z": "\u00dcbergang"}, {"a": 6.1, "c": 32.7, "d": "12.07.", "f": 26.7, "g": 0, "p": 0, "x": 8.25, "z": "\u00dcbergang"}, {"a": 5.3, "c": 31.9, "d": "13.07.", "f": 26.7, "g": 0, "p": 0, "x": 8.74, "z": "\u00dcbergang"}, {"a": 4.6, "c": 31.2, "d": "14.07.", "f": 26.6, "g": 0, "p": 0, "x": 9.22, "z": "\u00dcbergang"}, {"a": 3.9, "c": 30.5, "d": "15.07.", "f": 26.5, "g": 0, "p": 0, "x": 9.71, "z": "\u00dcbergang"}, {"a": 3.4, "c": 29.7, "d": "16.07.", "f": 26.3, "g": 0, "p": 0, "x": 10.19, "z": "\u00dcbergang"}, {"a": 3.0, "c": 29.0, "d": "17.07.", "f": 26.1, "g": 0, "p": 0, "x": 10.68, "z": "\u00dcbergang"}, {"a": 2.6, "c": 28.4, "d": "18.07.", "f": 25.8, "g": 0, "p": 0, "x": 11.17, "z": "\u00dcbergang"}, {"a": 2.2, "c": 27.7, "d": "19.07.", "f": 25.5, "g": 0, "p": 0, "x": 11.65, "z": "\u00dcbergang"}, {"a": 1.9, "c": 27.0, "d": "20.07.", "f": 25.1, "g": 0, "p": 0, "x": 12.14, "z": "\u00dcbergang"}, {"a": 1.7, "c": 26.4, "d": "21.07.", "f": 24.7, "g": 0, "p": 0, "x": 12.62, "z": "Frisch"}, {"a": 1.5, "c": 25.8, "d": "22.07.", "f": 24.3, "g": 0, "p": 0, "x": 13.11, "z": "Frisch"}, {"a": 1.3, "c": 25.2, "d": "23.07.", "f": 23.9, "g": 0, "p": 0, "x": 13.59, "z": "Frisch"}, {"a": 5.0, "c": 25.3, "d": "24.07.", "f": 20.3, "g": 0, "p": 0, "x": 14.08, "z": "Frisch"}, {"a": 4.3, "c": 24.7, "d": "25.07.", "f": 20.4, "g": 0, "p": 0, "x": 14.56, "z": "Frisch"}, {"a": 8.4, "c": 24.9, "d": "26.07.", "f": 16.5, "g": 0, "p": 0, "x": 15.05, "z": "Frisch"}, {"a": 7.3, "c": 24.3, "d": "27.07.", "f": 17.1, "g": 0, "p": 0, "x": 15.53, "z": "Frisch"}, {"a": 6.3, "c": 23.8, "d": "28.07.", "f": 17.5, "g": 0, "p": 0, "x": 16.02, "z": "Frisch"}, {"a": 10.8, "c": 24.1, "d": "29.07.", "f": 13.4, "g": 0, "p": 0, "x": 16.5, "z": "Frisch"}, {"a": 9.3, "c": 23.6, "d": "30.07.", "f": 14.2, "g": 0, "p": 0, "x": 16.99, "z": "Frisch"}, {"a": 14.6, "c": 24.2, "d": "31.07.", "f": 9.5, "g": 0, "p": 0, "x": 17.48, "z": "Frisch"}, {"a": 23.2, "c": 25.5, "d": "01.08.", "f": 2.3, "g": 0, "p": 0, "x": 17.96, "z": "Grauzone"}, {"a": 20.1, "c": 24.9, "d": "02.08.", "f": 4.8, "g": 0, "p": 0, "x": 18.45, "z": "Grauzone"}, {"a": 17.4, "c": 24.3, "d": "03.08.", "f": 6.8, "g": 0, "p": 0, "x": 18.93, "z": "Frisch"}, {"a": 15.1, "c": 23.7, "d": "04.08.", "f": 8.6, "g": 0, "p": 0, "x": 19.42, "z": "Frisch"}, {"a": 18.6, "c": 24.1, "d": "05.08.", "f": 5.6, "g": 0, "p": 0, "x": 19.9, "z": "Frisch"}, {"a": 23.7, "c": 24.9, "d": "06.08.", "f": 1.2, "g": 0, "p": 0, "x": 20.39, "z": "Grauzone"}, {"a": 20.5, "c": 24.3, "d": "07.08.", "f": 3.8, "g": 0, "p": 0, "x": 20.87, "z": "Grauzone"}, {"a": 17.8, "c": 23.7, "d": "08.08.", "f": 5.9, "g": 0, "p": 0, "x": 21.36, "z": "Frisch"}, {"a": 15.4, "c": 23.2, "d": "09.08.", "f": 7.7, "g": 0, "p": 0, "x": 21.84, "z": "Frisch"}, {"a": 19.2, "c": 23.7, "d": "10.08.", "f": 4.4, "g": 0, "p": 0, "x": 22.33, "z": "Grauzone"}, {"a": 16.7, "c": 23.1, "d": "11.08.", "f": 6.4, "g": 0, "p": 0, "x": 22.82, "z": "Frisch"}, {"a": 14.4, "c": 22.6, "d": "12.08.", "f": 8.1, "g": 0, "p": 0, "x": 23.3, "z": "Frisch"}, {"a": 12.5, "c": 22.0, "d": "13.08.", "f": 9.5, "g": 0, "p": 0, "x": 23.79, "z": "Frisch"}, {"a": 10.9, "c": 21.5, "d": "14.08.", "f": 10.7, "g": 0, "p": 0, "x": 24.27, "z": "Frisch"}, {"a": 9.4, "c": 21.0, "d": "15.08.", "f": 11.6, "g": 0, "p": 0, "x": 24.76, "z": "Frisch"}, {"a": 8.2, "c": 20.5, "d": "16.08.", "f": 12.4, "g": 0, "p": 0, "x": 25.24, "z": "Frisch"}, {"a": 7.1, "c": 20.0, "d": "17.08.", "f": 13.0, "g": 0, "p": 0, "x": 25.73, "z": "Frisch"}, {"a": 6.1, "c": 19.6, "d": "18.08.", "f": 13.4, "g": 0, "p": 0, "x": 26.21, "z": "Frisch"}, {"a": 5.3, "c": 19.1, "d": "19.08.", "f": 13.8, "g": 0, "p": 0, "x": 26.7, "z": "Frisch"}, {"a": 5.0, "c": 18.7, "d": "20.08.", "f": 13.7, "g": 0, "p": 0, "x": 27.18, "z": "Frisch"}, {"a": 4.3, "c": 18.3, "d": "21.08.", "f": 13.9, "g": 0, "p": 0, "x": 27.67, "z": "Frisch"}, {"a": 3.8, "c": 17.8, "d": "22.08.", "f": 14.1, "g": 0, "p": 0, "x": 28.16, "z": "Frisch"}, {"a": 14.7, "c": 19.5, "d": "23.08.", "f": 4.7, "g": 0, "p": 0, "x": 28.64, "z": "Grauzone"}, {"a": 12.8, "c": 19.0, "d": "24.08.", "f": 6.2, "g": 0, "p": 0, "x": 29.13, "z": "Frisch"}, {"a": 11.1, "c": 18.5, "d": "25.08.", "f": 7.5, "g": 0, "p": 0, "x": 29.61, "z": "Frisch"}, {"a": 9.6, "c": 18.1, "d": "26.08.", "f": 8.5, "g": 0, "p": 0, "x": 30.1, "z": "Frisch"}, {"a": 8.3, "c": 17.7, "d": "27.08.", "f": 9.4, "g": 0, "p": 0, "x": 30.58, "z": "Frisch"}, {"a": 14.3, "c": 18.5, "d": "28.08.", "f": 4.3, "g": 0, "p": 0, "x": 31.07, "z": "Grauzone"}, {"a": 15.4, "c": 18.1, "d": "29.08.", "f": 2.7, "g": 0, "p": 0, "x": 31.55, "z": "Grauzone"}, {"a": 13.4, "c": 17.7, "d": "30.08.", "f": 4.3, "g": 0, "p": 0, "x": 32.04, "z": "Grauzone"}, {"a": 11.6, "c": 17.2, "d": "31.08.", "f": 5.6, "g": 0, "p": 0, "x": 32.52, "z": "Frisch"}, {"a": 10.0, "c": 16.8, "d": "01.09.", "f": 6.8, "g": 0, "p": 0, "x": 33.01, "z": "Frisch"}, {"a": 8.7, "c": 16.4, "d": "02.09.", "f": 7.7, "g": 0, "p": 0, "x": 33.5, "z": "Frisch"}, {"a": 11.0, "c": 16.0, "d": "03.09.", "f": 5.0, "g": 0, "p": 0, "x": 33.98, "z": "Frisch"}, {"a": 14.7, "c": 16.6, "d": "04.09.", "f": 1.9, "g": 0, "p": 0, "x": 34.47, "z": "Grauzone"}, {"a": 12.8, "c": 16.2, "d": "05.09.", "f": 3.4, "g": 0, "p": 0, "x": 34.95, "z": "Grauzone"}, {"a": 16.5, "c": 16.8, "d": "06.09.", "f": 0.3, "g": 0, "p": 0, "x": 35.44, "z": "Grauzone"}, {"a": 17.9, "c": 17.0, "d": "07.09.", "f": -0.9, "g": 0, "p": 0, "x": 35.92, "z": "Grauzone"}, {"a": 15.5, "c": 16.6, "d": "08.09.", "f": 1.1, "g": 0, "p": 0, "x": 36.41, "z": "Grauzone"}, {"a": 21.3, "c": 17.6, "d": "09.09.", "f": -3.7, "g": 0, "p": 0, "x": 36.89, "z": "Grauzone"}, {"a": 18.5, "c": 17.2, "d": "10.09.", "f": -1.3, "g": 0, "p": 0, "x": 37.38, "z": "Grauzone"}, {"a": 16.0, "c": 16.8, "d": "11.09.", "f": 0.8, "g": 0, "p": 0, "x": 37.86, "z": "Grauzone"}, {"a": 41.8, "c": 21.3, "d": "12.09.", "f": -20.5, "g": 0, "p": 0, "x": 38.35, "z": "Optimal"}, {"a": 36.3, "c": 20.8, "d": "13.09.", "f": -15.4, "g": 0, "p": 0, "x": 38.83, "z": "Optimal"}, {"a": 36.5, "c": 21.2, "d": "14.09.", "f": -15.3, "g": 0, "p": 0, "x": 39.32, "z": "Optimal"}, {"a": 43.0, "c": 22.7, "d": "15.09.", "f": -20.2, "g": 0, "p": 0, "x": 39.81, "z": "Optimal"}, {"a": 37.2, "c": 22.2, "d": "16.09.", "f": -15.0, "g": 0, "p": 0, "x": 40.29, "z": "Optimal"}, {"a": 32.3, "c": 21.7, "d": "17.09.", "f": -10.6, "g": 0, "p": 0, "x": 40.78, "z": "Optimal"}, {"a": 32.6, "c": 22.0, "d": "18.09.", "f": -10.6, "g": 0, "p": 0, "x": 41.26, "z": "Optimal"}, {"a": 32.3, "c": 22.2, "d": "19.09.", "f": -10.1, "g": 0, "p": 0, "x": 41.75, "z": "Optimal"}, {"a": 40.6, "c": 23.9, "d": "20.09.", "f": -16.7, "g": 0, "p": 0, "x": 42.23, "z": "Optimal"}, {"a": 35.2, "c": 23.3, "d": "21.09.", "f": -11.9, "g": 0, "p": 0, "x": 42.72, "z": "Optimal"}, {"a": 35.6, "c": 23.7, "d": "22.09.", "f": -11.9, "g": 0, "p": 0, "x": 43.2, "z": "Optimal"}, {"a": 39.8, "c": 24.7, "d": "23.09.", "f": -15.1, "g": 0, "p": 0, "x": 43.69, "z": "Optimal"}, {"a": 46.6, "c": 26.3, "d": "24.09.", "f": -20.3, "g": 0, "p": 0, "x": 44.17, "z": "Optimal"}, {"a": 51.2, "c": 27.6, "d": "25.09.", "f": -23.6, "g": 0, "p": 0, "x": 44.66, "z": "Optimal"}, {"a": 44.4, "c": 26.9, "d": "26.09.", "f": -17.5, "g": 0, "p": 0, "x": 45.15, "z": "Optimal"}, {"a": 46.2, "c": 27.1, "d": "27.09.", "f": -19.0, "g": 0, "p": 0, "x": 45.63, "z": "Optimal"}, {"a": 45.1, "c": 27.3, "d": "28.09.", "f": -17.8, "g": 0, "p": 0, "x": 46.12, "z": "Optimal"}, {"a": 43.5, "c": 27.4, "d": "29.09.", "f": -16.0, "g": 0, "p": 0, "x": 46.6, "z": "Optimal"}, {"a": 41.4, "c": 27.5, "d": "30.09.", "f": -14.0, "g": 0, "p": 0, "x": 47.09, "z": "Optimal"}, {"a": 42.6, "c": 28.0, "d": "01.10.", "f": -14.6, "g": 0, "p": 0, "x": 47.57, "z": "Optimal"}, {"a": 36.9, "c": 27.3, "d": "02.10.", "f": -9.6, "g": 0, "p": 0, "x": 48.06, "z": "Grauzone"}, {"a": 36.6, "c": 27.5, "d": "03.10.", "f": -9.1, "g": 0, "p": 0, "x": 48.54, "z": "Grauzone"}, {"a": 37.1, "c": 27.8, "d": "04.10.", "f": -9.3, "g": 0, "p": 0, "x": 49.03, "z": "Grauzone"}, {"a": 32.2, "c": 27.1, "d": "05.10.", "f": -5.0, "g": 0, "p": 0, "x": 49.51, "z": "Grauzone"}, {"a": 33.6, "c": 27.5, "d": "06.10.", "f": -6.1, "g": 0, "p": 0, "x": 50.0, "z": "Grauzone"}, {"a": 29.1, "c": 26.9, "d": "07.10.", "f": -2.3, "g": 0, "p": 0, "x": 50.49, "z": "Grauzone"}, {"a": 32.4, "c": 27.5, "d": "08.10.", "f": -4.9, "g": 0, "p": 0, "x": 50.97, "z": "Grauzone"}, {"a": 28.1, "c": 26.9, "d": "09.10.", "f": -1.3, "g": 0, "p": 0, "x": 51.46, "z": "Grauzone"}, {"a": 30.1, "c": 27.2, "d": "10.10.", "f": -2.9, "g": 0, "p": 0, "x": 51.94, "z": "Grauzone"}, {"a": 35.9, "c": 28.3, "d": "11.10.", "f": -7.6, "g": 0, "p": 0, "x": 52.43, "z": "Grauzone"}, {"a": 38.9, "c": 28.9, "d": "12.10.", "f": -10.0, "g": 0, "p": 0, "x": 52.91, "z": "Optimal"}, {"a": 43.8, "c": 30.0, "d": "13.10.", "f": -13.9, "g": 0, "p": 0, "x": 53.4, "z": "Optimal"}, {"a": 45.3, "c": 30.5, "d": "14.10.", "f": -14.8, "g": 0, "p": 0, "x": 53.88, "z": "Optimal"}, {"a": 39.3, "c": 29.8, "d": "15.10.", "f": -9.4, "g": 0, "p": 0, "x": 54.37, "z": "Grauzone"}, {"a": 34.0, "c": 29.1, "d": "16.10.", "f": -4.9, "g": 0, "p": 0, "x": 54.85, "z": "Grauzone"}, {"a": 40.8, "c": 30.4, "d": "17.10.", "f": -10.4, "g": 0, "p": 0, "x": 55.34, "z": "Optimal"}, {"a": 35.4, "c": 29.7, "d": "18.10.", "f": -5.7, "g": 0, "p": 0, "x": 55.83, "z": "Grauzone"}, {"a": 30.7, "c": 29.0, "d": "19.10.", "f": -1.7, "g": 0, "p": 0, "x": 56.31, "z": "Grauzone"}, {"a": 26.6, "c": 28.3, "d": "20.10.", "f": 1.7, "g": 0, "p": 0, "x": 56.8, "z": "Grauzone"}, {"a": 34.8, "c": 29.7, "d": "21.10.", "f": -5.0, "g": 0, "p": 0, "x": 57.28, "z": "Grauzone"}, {"a": 37.9, "c": 30.4, "d": "22.10.", "f": -7.5, "g": 0, "p": 0, "x": 57.77, "z": "Grauzone"}, {"a": 41.5, "c": 31.2, "d": "23.10.", "f": -10.3, "g": 0, "p": 0, "x": 58.25, "z": "Optimal"}, {"a": 48.1, "c": 32.6, "d": "24.10.", "f": -15.4, "g": 0, "p": 0, "x": 58.74, "z": "Optimal"}, {"a": 41.7, "c": 31.9, "d": "25.10.", "f": -9.8, "g": 0, "p": 0, "x": 59.22, "z": "Grauzone"}, {"a": 42.0, "c": 32.2, "d": "26.10.", "f": -9.8, "g": 0, "p": 0, "x": 59.71, "z": "Grauzone"}, {"a": 41.6, "c": 32.2, "d": "27.10.", "f": -9.4, "g": 0, "p": 0, "x": 60.19, "z": "Grauzone"}, {"a": 36.0, "c": 31.5, "d": "28.10.", "f": -4.6, "g": 0, "p": 0, "x": 60.68, "z": "Grauzone"}, {"a": 38.3, "c": 32.0, "d": "29.10.", "f": -6.3, "g": 0, "p": 0, "x": 61.17, "z": "Grauzone"}, {"a": 33.2, "c": 31.2, "d": "30.10.", "f": -2.0, "g": 0, "p": 0, "x": 61.65, "z": "Grauzone"}, {"a": 28.8, "c": 30.5, "d": "31.10.", "f": 1.7, "g": 0, "p": 0, "x": 62.14, "z": "Grauzone"}, {"a": 32.3, "c": 31.1, "d": "01.11.", "f": -1.2, "g": 0, "p": 0, "x": 62.62, "z": "Grauzone"}, {"a": 34.0, "c": 31.3, "d": "02.11.", "f": -2.7, "g": 0, "p": 0, "x": 63.11, "z": "Grauzone"}, {"a": 42.1, "c": 32.8, "d": "03.11.", "f": -9.3, "g": 0, "p": 0, "x": 63.59, "z": "Grauzone"}, {"a": 37.0, "c": 32.0, "d": "04.11.", "f": -5.0, "g": 0, "p": 0, "x": 64.08, "z": "Grauzone"}, {"a": 32.1, "c": 31.2, "d": "05.11.", "f": -0.9, "g": 0, "p": 0, "x": 64.56, "z": "Grauzone"}, {"a": 35.7, "c": 31.9, "d": "06.11.", "f": -3.8, "g": 0, "p": 0, "x": 65.05, "z": "Grauzone"}, {"a": 42.6, "c": 33.2, "d": "07.11.", "f": -9.4, "g": 0, "p": 0, "x": 65.53, "z": "Grauzone"}, {"a": 42.6, "c": 33.4, "d": "08.11.", "f": -9.1, "g": 0, "p": 0, "x": 66.02, "z": "Grauzone"}, {"a": 42.2, "c": 33.6, "d": "09.11.", "f": -8.6, "g": 0, "p": 0, "x": 66.5, "z": "Grauzone"}, {"a": 51.6, "c": 35.4, "d": "10.11.", "f": -16.2, "g": 0, "p": 0, "x": 66.99, "z": "Optimal"}, {"a": 45.4, "c": 34.6, "d": "11.11.", "f": -10.8, "g": 0, "p": 0, "x": 67.48, "z": "Optimal"}, {"a": 39.4, "c": 33.8, "d": "12.11.", "f": -5.6, "g": 0, "p": 0, "x": 67.96, "z": "Grauzone"}, {"a": 43.6, "c": 34.7, "d": "13.11.", "f": -8.9, "g": 0, "p": 0, "x": 68.45, "z": "Grauzone"}, {"a": 52.4, "c": 36.4, "d": "14.11.", "f": -16.0, "g": 0, "p": 0, "x": 68.93, "z": "Optimal"}, {"a": 55.2, "c": 37.3, "d": "15.11.", "f": -17.9, "g": 0, "p": 0, "x": 69.42, "z": "Optimal"}, {"a": 52.9, "c": 37.2, "d": "16.11.", "f": -15.7, "g": 0, "p": 0, "x": 69.9, "z": "Optimal"}, {"a": 60.9, "c": 39.0, "d": "17.11.", "f": -21.9, "g": 0, "p": 0, "x": 70.39, "z": "Optimal"}, {"a": 58.0, "c": 39.0, "d": "18.11.", "f": -19.0, "g": 0, "p": 0, "x": 70.87, "z": "Optimal"}, {"a": 50.3, "c": 38.1, "d": "19.11.", "f": -12.2, "g": 0, "p": 0, "x": 71.36, "z": "Optimal"}, {"a": 52.2, "c": 38.7, "d": "20.11.", "f": -13.5, "g": 0, "p": 0, "x": 71.84, "z": "Optimal"}, {"a": 59.8, "c": 40.4, "d": "21.11.", "f": -19.4, "g": 0, "p": 0, "x": 72.33, "z": "Optimal"}, {"a": 62.6, "c": 41.3, "d": "22.11.", "f": -21.3, "g": 0, "p": 0, "x": 72.82, "z": "Optimal"}, {"a": 54.3, "c": 40.4, "d": "23.11.", "f": -13.9, "g": 0, "p": 0, "x": 73.3, "z": "Optimal"}, {"a": 50.6, "c": 40.0, "d": "24.11.", "f": -10.6, "g": 0, "p": 0, "x": 73.79, "z": "Optimal"}, {"a": 49.6, "c": 40.1, "d": "25.11.", "f": -9.5, "g": 0, "p": 0, "x": 74.27, "z": "Grauzone"}, {"a": 43.0, "c": 39.2, "d": "26.11.", "f": -3.8, "g": 0, "p": 0, "x": 74.76, "z": "Grauzone"}, {"a": 42.5, "c": 39.1, "d": "27.11.", "f": -3.4, "g": 0, "p": 0, "x": 75.24, "z": "Grauzone"}, {"a": 42.3, "c": 39.1, "d": "28.11.", "f": -3.1, "g": 0, "p": 0, "x": 75.73, "z": "Grauzone"}, {"a": 45.4, "c": 39.8, "d": "29.11.", "f": -5.7, "g": 0, "p": 0, "x": 76.21, "z": "Grauzone"}, {"a": 39.4, "c": 38.8, "d": "30.11.", "f": -0.6, "g": 0, "p": 0, "x": 76.7, "z": "Grauzone"}, {"a": 43.9, "c": 39.6, "d": "01.12.", "f": -4.2, "g": 0, "p": 0, "x": 77.18, "z": "Grauzone"}, {"a": 43.6, "c": 39.7, "d": "02.12.", "f": -3.9, "g": 0, "p": 0, "x": 77.67, "z": "Grauzone"}, {"a": 37.8, "c": 38.8, "d": "03.12.", "f": 1.0, "g": 0, "p": 0, "x": 78.16, "z": "Grauzone"}, {"a": 40.5, "c": 39.2, "d": "04.12.", "f": -1.3, "g": 0, "p": 0, "x": 78.64, "z": "Grauzone"}, {"a": 44.4, "c": 39.9, "d": "05.12.", "f": -4.5, "g": 0, "p": 0, "x": 79.13, "z": "Grauzone"}, {"a": 49.4, "c": 40.8, "d": "06.12.", "f": -8.6, "g": 0, "p": 0, "x": 79.61, "z": "Grauzone"}, {"a": 47.8, "c": 40.6, "d": "07.12.", "f": -7.2, "g": 0, "p": 0, "x": 80.1, "z": "Grauzone"}, {"a": 47.4, "c": 40.7, "d": "08.12.", "f": -6.7, "g": 0, "p": 0, "x": 80.58, "z": "Grauzone"}, {"a": 51.3, "c": 41.5, "d": "09.12.", "f": -9.8, "g": 0, "p": 0, "x": 81.07, "z": "Grauzone"}, {"a": 50.4, "c": 41.6, "d": "10.12.", "f": -8.8, "g": 0, "p": 0, "x": 81.55, "z": "Grauzone"}, {"a": 53.4, "c": 42.3, "d": "11.12.", "f": -11.0, "g": 0, "p": 0, "x": 82.04, "z": "Optimal"}, {"a": 46.3, "c": 41.3, "d": "12.12.", "f": -4.9, "g": 0, "p": 0, "x": 82.52, "z": "Grauzone"}, {"a": 53.2, "c": 42.4, "d": "13.12.", "f": -10.7, "g": 0, "p": 0, "x": 83.01, "z": "Optimal"}, {"a": 50.5, "c": 42.1, "d": "14.12.", "f": -8.4, "g": 0, "p": 0, "x": 83.5, "z": "Grauzone"}, {"a": 55.7, "c": 43.2, "d": "15.12.", "f": -12.5, "g": 0, "p": 0, "x": 83.98, "z": "Optimal"}, {"a": 48.3, "c": 42.2, "d": "16.12.", "f": -6.1, "g": 0, "p": 0, "x": 84.47, "z": "Grauzone"}, {"a": 47.5, "c": 42.2, "d": "17.12.", "f": -5.3, "g": 0, "p": 0, "x": 84.95, "z": "Grauzone"}, {"a": 52.1, "c": 43.1, "d": "18.12.", "f": -9.0, "g": 0, "p": 0, "x": 85.44, "z": "Grauzone"}, {"a": 58.2, "c": 44.4, "d": "19.12.", "f": -13.8, "g": 0, "p": 0, "x": 85.92, "z": "Optimal"}, {"a": 62.2, "c": 45.4, "d": "20.12.", "f": -16.7, "g": 0, "p": 0, "x": 86.41, "z": "Optimal"}, {"a": 58.7, "c": 45.2, "d": "21.12.", "f": -13.5, "g": 0, "p": 0, "x": 86.89, "z": "Optimal"}, {"a": 50.9, "c": 44.2, "d": "22.12.", "f": -6.7, "g": 0, "p": 0, "x": 87.38, "z": "Grauzone"}, {"a": 52.3, "c": 44.3, "d": "23.12.", "f": -8.1, "g": 0, "p": 0, "x": 87.86, "z": "Grauzone"}, {"a": 45.4, "c": 43.2, "d": "24.12.", "f": -2.2, "g": 0, "p": 0, "x": 88.35, "z": "Grauzone"}, {"a": 48.2, "c": 43.7, "d": "25.12.", "f": -4.4, "g": 0, "p": 1, "x": 88.83, "z": "Grauzone"}, {"a": 56.7, "c": 45.3, "d": "26.12.", "f": -11.5, "g": 0, "p": 1, "x": 89.32, "z": "Optimal"}, {"a": 60.1, "c": 46.1, "d": "27.12.", "f": -14.0, "g": 0, "p": 1, "x": 89.81, "z": "Optimal"}, {"a": 51.5, "c": 45.0, "d": "28.12.", "f": -6.5, "g": 0, "p": 1, "x": 90.29, "z": "Grauzone"}, {"a": 44.1, "c": 43.9, "d": "29.12.", "f": -0.2, "g": 0, "p": 1, "x": 90.78, "z": "Grauzone"}, {"a": 37.8, "c": 42.9, "d": "30.12.", "f": 5.1, "g": 0, "p": 1, "x": 91.26, "z": "Frisch"}, {"a": 32.4, "c": 41.9, "d": "31.12.", "f": 9.4, "g": 0, "p": 1, "x": 91.75, "z": "Frisch"}, {"a": 27.8, "c": 40.9, "d": "01.01.", "f": 13.1, "g": 0, "p": 1, "x": 92.23, "z": "Frisch"}, {"a": 23.8, "c": 39.9, "d": "02.01.", "f": 16.1, "g": 0, "p": 1, "x": 92.72, "z": "Frisch"}, {"a": 20.4, "c": 38.9, "d": "03.01.", "f": 18.5, "g": 0, "p": 1, "x": 93.2, "z": "Frisch"}, {"a": 17.5, "c": 38.0, "d": "04.01.", "f": 20.5, "g": 0, "p": 1, "x": 93.69, "z": "Frisch"}, {"a": 15.0, "c": 37.1, "d": "05.01.", "f": 22.1, "g": 0, "p": 1, "x": 94.17, "z": "Frisch"}, {"a": 12.9, "c": 36.2, "d": "06.01.", "f": 23.4, "g": 0, "p": 1, "x": 94.66, "z": "Frisch"}, {"a": 16.2, "c": 36.2, "d": "07.01.", "f": 20.1, "g": 0, "p": 1, "x": 95.15, "z": "Frisch"}, {"a": 20.3, "c": 36.4, "d": "08.01.", "f": 16.2, "g": 0, "p": 1, "x": 95.63, "z": "Frisch"}, {"a": 30.2, "c": 37.7, "d": "09.01.", "f": 7.5, "g": 0, "p": 1, "x": 96.12, "z": "Frisch"}, {"a": 35.2, "c": 38.4, "d": "10.01.", "f": 3.2, "g": 0, "p": 1, "x": 96.6, "z": "Grauzone"}, {"a": 35.9, "c": 38.4, "d": "11.01.", "f": 2.5, "g": 0, "p": 1, "x": 97.09, "z": "Grauzone"}, {"a": 42.2, "c": 39.4, "d": "12.01.", "f": -2.8, "g": 0, "p": 1, "x": 97.57, "z": "Grauzone"}, {"a": 41.9, "c": 39.4, "d": "13.01.", "f": -2.5, "g": 0, "p": 1, "x": 98.06, "z": "Grauzone"}, {"a": 35.9, "c": 38.5, "d": "14.01.", "f": 2.6, "g": 0, "p": 1, "x": 98.54, "z": "Grauzone"}, {"a": 39.3, "c": 39.0, "d": "15.01.", "f": -0.4, "g": 0, "p": 1, "x": 99.03, "z": "Grauzone"}, {"a": 45.1, "c": 40.0, "d": "16.01.", "f": -5.2, "g": 0, "p": 1, "x": 99.51, "z": "Grauzone"}, {"a": 47.3, "c": 40.4, "d": "17.01.", "f": -6.8, "g": 0, "p": 1, "x": 100.0, "z": "Grauzone"}];
+  var fcPts = [{"a": 31.8, "c": 43.8, "d": "26.06.", "f": 12.0, "g": 0, "p": 0, "x": 0.0, "z": "Frisch"}, {"a": 37.0, "c": 44.5, "d": "27.06.", "f": 7.4, "g": 0, "p": 0, "x": 0.49, "z": "Frisch"}, {"a": 44.8, "c": 45.7, "d": "28.06.", "f": 0.9, "g": 0, "p": 0, "x": 0.98, "z": "Grauzone"}, {"a": 38.8, "c": 44.6, "d": "29.06.", "f": 5.8, "g": 0, "p": 0, "x": 1.46, "z": "Frisch"}, {"a": 33.6, "c": 43.5, "d": "30.06.", "f": 9.9, "g": 0, "p": 0, "x": 1.95, "z": "Frisch"}, {"a": 29.2, "c": 42.5, "d": "01.07.", "f": 13.4, "g": 0, "p": 0, "x": 2.44, "z": "Frisch"}, {"a": 25.3, "c": 41.5, "d": "02.07.", "f": 16.2, "g": 0, "p": 0, "x": 2.93, "z": "Frisch"}, {"a": 21.9, "c": 40.5, "d": "03.07.", "f": 18.6, "g": 0, "p": 0, "x": 3.41, "z": "Frisch"}, {"a": 19.0, "c": 39.6, "d": "04.07.", "f": 20.6, "g": 0, "p": 0, "x": 3.9, "z": "Frisch"}, {"a": 16.5, "c": 38.6, "d": "05.07.", "f": 22.2, "g": 0, "p": 0, "x": 4.39, "z": "Frisch"}, {"a": 14.3, "c": 37.7, "d": "06.07.", "f": 23.5, "g": 0, "p": 0, "x": 4.88, "z": "Frisch"}, {"a": 12.4, "c": 36.8, "d": "07.07.", "f": 24.5, "g": 0, "p": 0, "x": 5.37, "z": "Frisch"}, {"a": 10.7, "c": 36.0, "d": "08.07.", "f": 25.3, "g": 0, "p": 0, "x": 5.85, "z": "\u00dcbergang"}, {"a": 9.3, "c": 35.1, "d": "09.07.", "f": 25.8, "g": 0, "p": 0, "x": 6.34, "z": "\u00dcbergang"}, {"a": 8.1, "c": 34.3, "d": "10.07.", "f": 26.2, "g": 0, "p": 0, "x": 6.83, "z": "\u00dcbergang"}, {"a": 7.0, "c": 33.5, "d": "11.07.", "f": 26.5, "g": 0, "p": 0, "x": 7.32, "z": "\u00dcbergang"}, {"a": 6.1, "c": 32.7, "d": "12.07.", "f": 26.7, "g": 0, "p": 0, "x": 7.8, "z": "\u00dcbergang"}, {"a": 5.3, "c": 31.9, "d": "13.07.", "f": 26.7, "g": 0, "p": 0, "x": 8.29, "z": "\u00dcbergang"}, {"a": 4.6, "c": 31.2, "d": "14.07.", "f": 26.6, "g": 0, "p": 0, "x": 8.78, "z": "\u00dcbergang"}, {"a": 3.9, "c": 30.5, "d": "15.07.", "f": 26.5, "g": 0, "p": 0, "x": 9.27, "z": "\u00dcbergang"}, {"a": 3.4, "c": 29.7, "d": "16.07.", "f": 26.3, "g": 0, "p": 0, "x": 9.76, "z": "\u00dcbergang"}, {"a": 3.0, "c": 29.0, "d": "17.07.", "f": 26.1, "g": 0, "p": 0, "x": 10.24, "z": "\u00dcbergang"}, {"a": 2.6, "c": 28.4, "d": "18.07.", "f": 25.8, "g": 0, "p": 0, "x": 10.73, "z": "\u00dcbergang"}, {"a": 2.2, "c": 27.7, "d": "19.07.", "f": 25.5, "g": 0, "p": 0, "x": 11.22, "z": "\u00dcbergang"}, {"a": 1.9, "c": 27.0, "d": "20.07.", "f": 25.1, "g": 0, "p": 0, "x": 11.71, "z": "\u00dcbergang"}, {"a": 1.7, "c": 26.4, "d": "21.07.", "f": 24.7, "g": 0, "p": 0, "x": 12.2, "z": "Frisch"}, {"a": 1.5, "c": 25.8, "d": "22.07.", "f": 24.3, "g": 0, "p": 0, "x": 12.68, "z": "Frisch"}, {"a": 1.3, "c": 25.2, "d": "23.07.", "f": 23.9, "g": 0, "p": 0, "x": 13.17, "z": "Frisch"}, {"a": 5.0, "c": 25.3, "d": "24.07.", "f": 20.3, "g": 0, "p": 0, "x": 13.66, "z": "Frisch"}, {"a": 4.3, "c": 24.7, "d": "25.07.", "f": 20.4, "g": 0, "p": 0, "x": 14.15, "z": "Frisch"}, {"a": 8.4, "c": 24.9, "d": "26.07.", "f": 16.5, "g": 0, "p": 0, "x": 14.63, "z": "Frisch"}, {"a": 7.3, "c": 24.3, "d": "27.07.", "f": 17.1, "g": 0, "p": 0, "x": 15.12, "z": "Frisch"}, {"a": 6.3, "c": 23.8, "d": "28.07.", "f": 17.5, "g": 0, "p": 0, "x": 15.61, "z": "Frisch"}, {"a": 10.8, "c": 24.1, "d": "29.07.", "f": 13.4, "g": 0, "p": 0, "x": 16.1, "z": "Frisch"}, {"a": 9.3, "c": 23.6, "d": "30.07.", "f": 14.2, "g": 0, "p": 0, "x": 16.59, "z": "Frisch"}, {"a": 14.6, "c": 24.2, "d": "31.07.", "f": 9.5, "g": 0, "p": 0, "x": 17.07, "z": "Frisch"}, {"a": 23.2, "c": 25.5, "d": "01.08.", "f": 2.3, "g": 0, "p": 0, "x": 17.56, "z": "Grauzone"}, {"a": 20.1, "c": 24.9, "d": "02.08.", "f": 4.8, "g": 0, "p": 0, "x": 18.05, "z": "Grauzone"}, {"a": 17.4, "c": 24.3, "d": "03.08.", "f": 6.8, "g": 0, "p": 0, "x": 18.54, "z": "Frisch"}, {"a": 15.1, "c": 23.7, "d": "04.08.", "f": 8.6, "g": 0, "p": 0, "x": 19.02, "z": "Frisch"}, {"a": 18.6, "c": 24.1, "d": "05.08.", "f": 5.6, "g": 0, "p": 0, "x": 19.51, "z": "Frisch"}, {"a": 23.7, "c": 24.9, "d": "06.08.", "f": 1.2, "g": 0, "p": 0, "x": 20.0, "z": "Grauzone"}, {"a": 20.5, "c": 24.3, "d": "07.08.", "f": 3.8, "g": 0, "p": 0, "x": 20.49, "z": "Grauzone"}, {"a": 17.8, "c": 23.7, "d": "08.08.", "f": 5.9, "g": 0, "p": 0, "x": 20.98, "z": "Frisch"}, {"a": 15.4, "c": 23.2, "d": "09.08.", "f": 7.7, "g": 0, "p": 0, "x": 21.46, "z": "Frisch"}, {"a": 19.2, "c": 23.7, "d": "10.08.", "f": 4.4, "g": 0, "p": 0, "x": 21.95, "z": "Grauzone"}, {"a": 16.7, "c": 23.1, "d": "11.08.", "f": 6.4, "g": 0, "p": 0, "x": 22.44, "z": "Frisch"}, {"a": 14.4, "c": 22.6, "d": "12.08.", "f": 8.1, "g": 0, "p": 0, "x": 22.93, "z": "Frisch"}, {"a": 12.5, "c": 22.0, "d": "13.08.", "f": 9.5, "g": 0, "p": 0, "x": 23.41, "z": "Frisch"}, {"a": 10.9, "c": 21.5, "d": "14.08.", "f": 10.7, "g": 0, "p": 0, "x": 23.9, "z": "Frisch"}, {"a": 9.4, "c": 21.0, "d": "15.08.", "f": 11.6, "g": 0, "p": 0, "x": 24.39, "z": "Frisch"}, {"a": 8.2, "c": 20.5, "d": "16.08.", "f": 12.4, "g": 0, "p": 0, "x": 24.88, "z": "Frisch"}, {"a": 7.1, "c": 20.0, "d": "17.08.", "f": 13.0, "g": 0, "p": 0, "x": 25.37, "z": "Frisch"}, {"a": 6.1, "c": 19.6, "d": "18.08.", "f": 13.4, "g": 0, "p": 0, "x": 25.85, "z": "Frisch"}, {"a": 5.3, "c": 19.1, "d": "19.08.", "f": 13.8, "g": 0, "p": 0, "x": 26.34, "z": "Frisch"}, {"a": 5.0, "c": 18.7, "d": "20.08.", "f": 13.7, "g": 0, "p": 0, "x": 26.83, "z": "Frisch"}, {"a": 4.3, "c": 18.3, "d": "21.08.", "f": 13.9, "g": 0, "p": 0, "x": 27.32, "z": "Frisch"}, {"a": 3.8, "c": 17.8, "d": "22.08.", "f": 14.1, "g": 0, "p": 0, "x": 27.8, "z": "Frisch"}, {"a": 14.7, "c": 19.5, "d": "23.08.", "f": 4.7, "g": 0, "p": 0, "x": 28.29, "z": "Grauzone"}, {"a": 12.8, "c": 19.0, "d": "24.08.", "f": 6.2, "g": 0, "p": 0, "x": 28.78, "z": "Frisch"}, {"a": 11.1, "c": 18.5, "d": "25.08.", "f": 7.5, "g": 0, "p": 0, "x": 29.27, "z": "Frisch"}, {"a": 9.6, "c": 18.1, "d": "26.08.", "f": 8.5, "g": 0, "p": 0, "x": 29.76, "z": "Frisch"}, {"a": 8.3, "c": 17.7, "d": "27.08.", "f": 9.4, "g": 0, "p": 0, "x": 30.24, "z": "Frisch"}, {"a": 14.3, "c": 18.5, "d": "28.08.", "f": 4.3, "g": 0, "p": 0, "x": 30.73, "z": "Grauzone"}, {"a": 15.4, "c": 18.1, "d": "29.08.", "f": 2.7, "g": 0, "p": 0, "x": 31.22, "z": "Grauzone"}, {"a": 13.4, "c": 17.7, "d": "30.08.", "f": 4.3, "g": 0, "p": 0, "x": 31.71, "z": "Grauzone"}, {"a": 11.6, "c": 17.2, "d": "31.08.", "f": 5.6, "g": 0, "p": 0, "x": 32.2, "z": "Frisch"}, {"a": 10.0, "c": 16.8, "d": "01.09.", "f": 6.8, "g": 0, "p": 0, "x": 32.68, "z": "Frisch"}, {"a": 8.7, "c": 16.4, "d": "02.09.", "f": 7.7, "g": 0, "p": 0, "x": 33.17, "z": "Frisch"}, {"a": 11.0, "c": 16.0, "d": "03.09.", "f": 5.0, "g": 0, "p": 0, "x": 33.66, "z": "Frisch"}, {"a": 14.7, "c": 16.6, "d": "04.09.", "f": 1.9, "g": 0, "p": 0, "x": 34.15, "z": "Grauzone"}, {"a": 12.8, "c": 16.2, "d": "05.09.", "f": 3.4, "g": 0, "p": 0, "x": 34.63, "z": "Grauzone"}, {"a": 16.5, "c": 16.8, "d": "06.09.", "f": 0.3, "g": 0, "p": 0, "x": 35.12, "z": "Grauzone"}, {"a": 17.9, "c": 17.0, "d": "07.09.", "f": -0.9, "g": 0, "p": 0, "x": 35.61, "z": "Grauzone"}, {"a": 15.5, "c": 16.6, "d": "08.09.", "f": 1.1, "g": 0, "p": 0, "x": 36.1, "z": "Grauzone"}, {"a": 21.3, "c": 17.6, "d": "09.09.", "f": -3.7, "g": 0, "p": 0, "x": 36.59, "z": "Grauzone"}, {"a": 18.5, "c": 17.2, "d": "10.09.", "f": -1.3, "g": 0, "p": 0, "x": 37.07, "z": "Grauzone"}, {"a": 16.0, "c": 16.8, "d": "11.09.", "f": 0.8, "g": 0, "p": 0, "x": 37.56, "z": "Grauzone"}, {"a": 41.8, "c": 21.3, "d": "12.09.", "f": -20.5, "g": 0, "p": 0, "x": 38.05, "z": "Optimal"}, {"a": 36.3, "c": 20.8, "d": "13.09.", "f": -15.4, "g": 0, "p": 0, "x": 38.54, "z": "Optimal"}, {"a": 36.5, "c": 21.2, "d": "14.09.", "f": -15.3, "g": 0, "p": 0, "x": 39.02, "z": "Optimal"}, {"a": 43.0, "c": 22.7, "d": "15.09.", "f": -20.2, "g": 0, "p": 0, "x": 39.51, "z": "Optimal"}, {"a": 37.2, "c": 22.2, "d": "16.09.", "f": -15.0, "g": 0, "p": 0, "x": 40.0, "z": "Optimal"}, {"a": 32.3, "c": 21.7, "d": "17.09.", "f": -10.6, "g": 0, "p": 0, "x": 40.49, "z": "Optimal"}, {"a": 32.6, "c": 22.0, "d": "18.09.", "f": -10.6, "g": 0, "p": 0, "x": 40.98, "z": "Optimal"}, {"a": 32.3, "c": 22.2, "d": "19.09.", "f": -10.1, "g": 0, "p": 0, "x": 41.46, "z": "Optimal"}, {"a": 40.6, "c": 23.9, "d": "20.09.", "f": -16.7, "g": 0, "p": 0, "x": 41.95, "z": "Optimal"}, {"a": 35.2, "c": 23.3, "d": "21.09.", "f": -11.9, "g": 0, "p": 0, "x": 42.44, "z": "Optimal"}, {"a": 35.6, "c": 23.7, "d": "22.09.", "f": -11.9, "g": 0, "p": 0, "x": 42.93, "z": "Optimal"}, {"a": 39.8, "c": 24.7, "d": "23.09.", "f": -15.1, "g": 0, "p": 0, "x": 43.41, "z": "Optimal"}, {"a": 46.6, "c": 26.3, "d": "24.09.", "f": -20.3, "g": 0, "p": 0, "x": 43.9, "z": "Optimal"}, {"a": 51.2, "c": 27.6, "d": "25.09.", "f": -23.6, "g": 0, "p": 0, "x": 44.39, "z": "Optimal"}, {"a": 44.4, "c": 26.9, "d": "26.09.", "f": -17.5, "g": 0, "p": 0, "x": 44.88, "z": "Optimal"}, {"a": 46.2, "c": 27.1, "d": "27.09.", "f": -19.0, "g": 0, "p": 0, "x": 45.37, "z": "Optimal"}, {"a": 45.1, "c": 27.3, "d": "28.09.", "f": -17.8, "g": 0, "p": 0, "x": 45.85, "z": "Optimal"}, {"a": 43.5, "c": 27.4, "d": "29.09.", "f": -16.0, "g": 0, "p": 0, "x": 46.34, "z": "Optimal"}, {"a": 41.4, "c": 27.5, "d": "30.09.", "f": -14.0, "g": 0, "p": 0, "x": 46.83, "z": "Optimal"}, {"a": 42.6, "c": 28.0, "d": "01.10.", "f": -14.6, "g": 0, "p": 0, "x": 47.32, "z": "Optimal"}, {"a": 36.9, "c": 27.3, "d": "02.10.", "f": -9.6, "g": 0, "p": 0, "x": 47.8, "z": "Grauzone"}, {"a": 36.6, "c": 27.5, "d": "03.10.", "f": -9.1, "g": 0, "p": 0, "x": 48.29, "z": "Grauzone"}, {"a": 37.1, "c": 27.8, "d": "04.10.", "f": -9.3, "g": 0, "p": 0, "x": 48.78, "z": "Grauzone"}, {"a": 32.2, "c": 27.1, "d": "05.10.", "f": -5.0, "g": 0, "p": 0, "x": 49.27, "z": "Grauzone"}, {"a": 33.6, "c": 27.5, "d": "06.10.", "f": -6.1, "g": 0, "p": 0, "x": 49.76, "z": "Grauzone"}, {"a": 29.1, "c": 26.9, "d": "07.10.", "f": -2.3, "g": 0, "p": 0, "x": 50.24, "z": "Grauzone"}, {"a": 32.4, "c": 27.5, "d": "08.10.", "f": -4.9, "g": 0, "p": 0, "x": 50.73, "z": "Grauzone"}, {"a": 28.1, "c": 26.9, "d": "09.10.", "f": -1.3, "g": 0, "p": 0, "x": 51.22, "z": "Grauzone"}, {"a": 30.1, "c": 27.2, "d": "10.10.", "f": -2.9, "g": 0, "p": 0, "x": 51.71, "z": "Grauzone"}, {"a": 35.9, "c": 28.3, "d": "11.10.", "f": -7.6, "g": 0, "p": 0, "x": 52.2, "z": "Grauzone"}, {"a": 38.9, "c": 28.9, "d": "12.10.", "f": -10.0, "g": 0, "p": 0, "x": 52.68, "z": "Optimal"}, {"a": 43.8, "c": 30.0, "d": "13.10.", "f": -13.9, "g": 0, "p": 0, "x": 53.17, "z": "Optimal"}, {"a": 45.3, "c": 30.5, "d": "14.10.", "f": -14.8, "g": 0, "p": 0, "x": 53.66, "z": "Optimal"}, {"a": 39.3, "c": 29.8, "d": "15.10.", "f": -9.4, "g": 0, "p": 0, "x": 54.15, "z": "Grauzone"}, {"a": 34.0, "c": 29.1, "d": "16.10.", "f": -4.9, "g": 0, "p": 0, "x": 54.63, "z": "Grauzone"}, {"a": 40.8, "c": 30.4, "d": "17.10.", "f": -10.4, "g": 0, "p": 0, "x": 55.12, "z": "Optimal"}, {"a": 35.4, "c": 29.7, "d": "18.10.", "f": -5.7, "g": 0, "p": 0, "x": 55.61, "z": "Grauzone"}, {"a": 30.7, "c": 29.0, "d": "19.10.", "f": -1.7, "g": 0, "p": 0, "x": 56.1, "z": "Grauzone"}, {"a": 26.6, "c": 28.3, "d": "20.10.", "f": 1.7, "g": 0, "p": 0, "x": 56.59, "z": "Grauzone"}, {"a": 34.8, "c": 29.7, "d": "21.10.", "f": -5.0, "g": 0, "p": 0, "x": 57.07, "z": "Grauzone"}, {"a": 37.9, "c": 30.4, "d": "22.10.", "f": -7.5, "g": 0, "p": 0, "x": 57.56, "z": "Grauzone"}, {"a": 41.5, "c": 31.2, "d": "23.10.", "f": -10.3, "g": 0, "p": 0, "x": 58.05, "z": "Optimal"}, {"a": 48.1, "c": 32.6, "d": "24.10.", "f": -15.4, "g": 0, "p": 0, "x": 58.54, "z": "Optimal"}, {"a": 41.7, "c": 31.9, "d": "25.10.", "f": -9.8, "g": 0, "p": 0, "x": 59.02, "z": "Grauzone"}, {"a": 42.0, "c": 32.2, "d": "26.10.", "f": -9.8, "g": 0, "p": 0, "x": 59.51, "z": "Grauzone"}, {"a": 41.6, "c": 32.2, "d": "27.10.", "f": -9.4, "g": 0, "p": 0, "x": 60.0, "z": "Grauzone"}, {"a": 36.0, "c": 31.5, "d": "28.10.", "f": -4.6, "g": 0, "p": 0, "x": 60.49, "z": "Grauzone"}, {"a": 38.3, "c": 32.0, "d": "29.10.", "f": -6.3, "g": 0, "p": 0, "x": 60.98, "z": "Grauzone"}, {"a": 33.2, "c": 31.2, "d": "30.10.", "f": -2.0, "g": 0, "p": 0, "x": 61.46, "z": "Grauzone"}, {"a": 28.8, "c": 30.5, "d": "31.10.", "f": 1.7, "g": 0, "p": 0, "x": 61.95, "z": "Grauzone"}, {"a": 32.3, "c": 31.1, "d": "01.11.", "f": -1.2, "g": 0, "p": 0, "x": 62.44, "z": "Grauzone"}, {"a": 34.0, "c": 31.3, "d": "02.11.", "f": -2.7, "g": 0, "p": 0, "x": 62.93, "z": "Grauzone"}, {"a": 42.1, "c": 32.8, "d": "03.11.", "f": -9.3, "g": 0, "p": 0, "x": 63.41, "z": "Grauzone"}, {"a": 37.0, "c": 32.0, "d": "04.11.", "f": -5.0, "g": 0, "p": 0, "x": 63.9, "z": "Grauzone"}, {"a": 32.1, "c": 31.2, "d": "05.11.", "f": -0.9, "g": 0, "p": 0, "x": 64.39, "z": "Grauzone"}, {"a": 35.7, "c": 31.9, "d": "06.11.", "f": -3.8, "g": 0, "p": 0, "x": 64.88, "z": "Grauzone"}, {"a": 42.6, "c": 33.2, "d": "07.11.", "f": -9.4, "g": 0, "p": 0, "x": 65.37, "z": "Grauzone"}, {"a": 42.6, "c": 33.4, "d": "08.11.", "f": -9.1, "g": 0, "p": 0, "x": 65.85, "z": "Grauzone"}, {"a": 42.2, "c": 33.6, "d": "09.11.", "f": -8.6, "g": 0, "p": 0, "x": 66.34, "z": "Grauzone"}, {"a": 51.6, "c": 35.4, "d": "10.11.", "f": -16.2, "g": 0, "p": 0, "x": 66.83, "z": "Optimal"}, {"a": 45.4, "c": 34.6, "d": "11.11.", "f": -10.8, "g": 0, "p": 0, "x": 67.32, "z": "Optimal"}, {"a": 39.4, "c": 33.8, "d": "12.11.", "f": -5.6, "g": 0, "p": 0, "x": 67.8, "z": "Grauzone"}, {"a": 43.6, "c": 34.7, "d": "13.11.", "f": -8.9, "g": 0, "p": 0, "x": 68.29, "z": "Grauzone"}, {"a": 52.4, "c": 36.4, "d": "14.11.", "f": -16.0, "g": 0, "p": 0, "x": 68.78, "z": "Optimal"}, {"a": 55.2, "c": 37.3, "d": "15.11.", "f": -17.9, "g": 0, "p": 0, "x": 69.27, "z": "Optimal"}, {"a": 52.9, "c": 37.2, "d": "16.11.", "f": -15.7, "g": 0, "p": 0, "x": 69.76, "z": "Optimal"}, {"a": 60.9, "c": 39.0, "d": "17.11.", "f": -21.9, "g": 0, "p": 0, "x": 70.24, "z": "Optimal"}, {"a": 58.0, "c": 39.0, "d": "18.11.", "f": -19.0, "g": 0, "p": 0, "x": 70.73, "z": "Optimal"}, {"a": 50.3, "c": 38.1, "d": "19.11.", "f": -12.2, "g": 0, "p": 0, "x": 71.22, "z": "Optimal"}, {"a": 52.2, "c": 38.7, "d": "20.11.", "f": -13.5, "g": 0, "p": 0, "x": 71.71, "z": "Optimal"}, {"a": 59.8, "c": 40.4, "d": "21.11.", "f": -19.4, "g": 0, "p": 0, "x": 72.2, "z": "Optimal"}, {"a": 62.6, "c": 41.3, "d": "22.11.", "f": -21.3, "g": 0, "p": 0, "x": 72.68, "z": "Optimal"}, {"a": 54.3, "c": 40.4, "d": "23.11.", "f": -13.9, "g": 0, "p": 0, "x": 73.17, "z": "Optimal"}, {"a": 50.6, "c": 40.0, "d": "24.11.", "f": -10.6, "g": 0, "p": 0, "x": 73.66, "z": "Optimal"}, {"a": 49.6, "c": 40.1, "d": "25.11.", "f": -9.5, "g": 0, "p": 0, "x": 74.15, "z": "Grauzone"}, {"a": 43.0, "c": 39.2, "d": "26.11.", "f": -3.8, "g": 0, "p": 0, "x": 74.63, "z": "Grauzone"}, {"a": 42.5, "c": 39.1, "d": "27.11.", "f": -3.4, "g": 0, "p": 0, "x": 75.12, "z": "Grauzone"}, {"a": 42.3, "c": 39.1, "d": "28.11.", "f": -3.1, "g": 0, "p": 0, "x": 75.61, "z": "Grauzone"}, {"a": 45.4, "c": 39.8, "d": "29.11.", "f": -5.7, "g": 0, "p": 0, "x": 76.1, "z": "Grauzone"}, {"a": 39.4, "c": 38.8, "d": "30.11.", "f": -0.6, "g": 0, "p": 0, "x": 76.59, "z": "Grauzone"}, {"a": 43.9, "c": 39.6, "d": "01.12.", "f": -4.2, "g": 0, "p": 0, "x": 77.07, "z": "Grauzone"}, {"a": 43.6, "c": 39.7, "d": "02.12.", "f": -3.9, "g": 0, "p": 0, "x": 77.56, "z": "Grauzone"}, {"a": 37.8, "c": 38.8, "d": "03.12.", "f": 1.0, "g": 0, "p": 0, "x": 78.05, "z": "Grauzone"}, {"a": 40.5, "c": 39.2, "d": "04.12.", "f": -1.3, "g": 0, "p": 0, "x": 78.54, "z": "Grauzone"}, {"a": 44.4, "c": 39.9, "d": "05.12.", "f": -4.5, "g": 0, "p": 0, "x": 79.02, "z": "Grauzone"}, {"a": 49.4, "c": 40.8, "d": "06.12.", "f": -8.6, "g": 0, "p": 0, "x": 79.51, "z": "Grauzone"}, {"a": 47.8, "c": 40.6, "d": "07.12.", "f": -7.2, "g": 0, "p": 0, "x": 80.0, "z": "Grauzone"}, {"a": 47.4, "c": 40.7, "d": "08.12.", "f": -6.7, "g": 0, "p": 0, "x": 80.49, "z": "Grauzone"}, {"a": 51.3, "c": 41.5, "d": "09.12.", "f": -9.8, "g": 0, "p": 0, "x": 80.98, "z": "Grauzone"}, {"a": 50.4, "c": 41.6, "d": "10.12.", "f": -8.8, "g": 0, "p": 0, "x": 81.46, "z": "Grauzone"}, {"a": 53.4, "c": 42.3, "d": "11.12.", "f": -11.0, "g": 0, "p": 0, "x": 81.95, "z": "Optimal"}, {"a": 46.3, "c": 41.3, "d": "12.12.", "f": -4.9, "g": 0, "p": 0, "x": 82.44, "z": "Grauzone"}, {"a": 53.2, "c": 42.4, "d": "13.12.", "f": -10.7, "g": 0, "p": 0, "x": 82.93, "z": "Optimal"}, {"a": 50.5, "c": 42.1, "d": "14.12.", "f": -8.4, "g": 0, "p": 0, "x": 83.41, "z": "Grauzone"}, {"a": 55.7, "c": 43.2, "d": "15.12.", "f": -12.5, "g": 0, "p": 0, "x": 83.9, "z": "Optimal"}, {"a": 48.3, "c": 42.2, "d": "16.12.", "f": -6.1, "g": 0, "p": 0, "x": 84.39, "z": "Grauzone"}, {"a": 47.5, "c": 42.2, "d": "17.12.", "f": -5.3, "g": 0, "p": 0, "x": 84.88, "z": "Grauzone"}, {"a": 52.1, "c": 43.1, "d": "18.12.", "f": -9.0, "g": 0, "p": 0, "x": 85.37, "z": "Grauzone"}, {"a": 58.2, "c": 44.4, "d": "19.12.", "f": -13.8, "g": 0, "p": 0, "x": 85.85, "z": "Optimal"}, {"a": 62.2, "c": 45.4, "d": "20.12.", "f": -16.7, "g": 0, "p": 0, "x": 86.34, "z": "Optimal"}, {"a": 58.7, "c": 45.2, "d": "21.12.", "f": -13.5, "g": 0, "p": 0, "x": 86.83, "z": "Optimal"}, {"a": 50.9, "c": 44.2, "d": "22.12.", "f": -6.7, "g": 0, "p": 0, "x": 87.32, "z": "Grauzone"}, {"a": 52.3, "c": 44.3, "d": "23.12.", "f": -8.1, "g": 0, "p": 0, "x": 87.8, "z": "Grauzone"}, {"a": 45.4, "c": 43.2, "d": "24.12.", "f": -2.2, "g": 0, "p": 0, "x": 88.29, "z": "Grauzone"}, {"a": 48.0, "c": 43.7, "d": "25.12.", "f": -4.3, "g": 0, "p": 0, "x": 88.78, "z": "Grauzone"}, {"a": 56.6, "c": 45.3, "d": "26.12.", "f": -11.3, "g": 0, "p": 1, "x": 89.27, "z": "Optimal"}, {"a": 59.9, "c": 46.1, "d": "27.12.", "f": -13.8, "g": 0, "p": 1, "x": 89.76, "z": "Optimal"}, {"a": 51.4, "c": 45.0, "d": "28.12.", "f": -6.4, "g": 0, "p": 1, "x": 90.24, "z": "Grauzone"}, {"a": 44.0, "c": 43.9, "d": "29.12.", "f": -0.1, "g": 0, "p": 1, "x": 90.73, "z": "Grauzone"}, {"a": 37.7, "c": 42.9, "d": "30.12.", "f": 5.2, "g": 0, "p": 1, "x": 91.22, "z": "Frisch"}, {"a": 32.3, "c": 41.9, "d": "31.12.", "f": 9.5, "g": 0, "p": 1, "x": 91.71, "z": "Frisch"}, {"a": 27.7, "c": 40.9, "d": "01.01.", "f": 13.1, "g": 0, "p": 1, "x": 92.2, "z": "Frisch"}, {"a": 23.8, "c": 39.9, "d": "02.01.", "f": 16.1, "g": 0, "p": 1, "x": 92.68, "z": "Frisch"}, {"a": 20.4, "c": 38.9, "d": "03.01.", "f": 18.6, "g": 0, "p": 1, "x": 93.17, "z": "Frisch"}, {"a": 17.5, "c": 38.0, "d": "04.01.", "f": 20.6, "g": 0, "p": 1, "x": 93.66, "z": "Frisch"}, {"a": 15.0, "c": 37.1, "d": "05.01.", "f": 22.1, "g": 0, "p": 1, "x": 94.15, "z": "Frisch"}, {"a": 12.8, "c": 36.2, "d": "06.01.", "f": 23.4, "g": 0, "p": 1, "x": 94.63, "z": "Frisch"}, {"a": 16.1, "c": 36.2, "d": "07.01.", "f": 20.1, "g": 0, "p": 1, "x": 95.12, "z": "Frisch"}, {"a": 20.3, "c": 36.4, "d": "08.01.", "f": 16.2, "g": 0, "p": 1, "x": 95.61, "z": "Frisch"}, {"a": 30.2, "c": 37.7, "d": "09.01.", "f": 7.5, "g": 0, "p": 1, "x": 96.1, "z": "Frisch"}, {"a": 35.2, "c": 38.4, "d": "10.01.", "f": 3.2, "g": 0, "p": 1, "x": 96.59, "z": "Grauzone"}, {"a": 35.9, "c": 38.4, "d": "11.01.", "f": 2.5, "g": 0, "p": 1, "x": 97.07, "z": "Grauzone"}, {"a": 42.2, "c": 39.4, "d": "12.01.", "f": -2.8, "g": 0, "p": 1, "x": 97.56, "z": "Grauzone"}, {"a": 41.9, "c": 39.4, "d": "13.01.", "f": -2.5, "g": 0, "p": 1, "x": 98.05, "z": "Grauzone"}, {"a": 35.9, "c": 38.5, "d": "14.01.", "f": 2.6, "g": 0, "p": 1, "x": 98.54, "z": "Grauzone"}, {"a": 39.3, "c": 39.0, "d": "15.01.", "f": -0.4, "g": 0, "p": 1, "x": 99.02, "z": "Grauzone"}, {"a": 45.1, "c": 39.9, "d": "16.01.", "f": -5.2, "g": 0, "p": 1, "x": 99.51, "z": "Grauzone"}, {"a": 47.3, "c": 40.4, "d": "17.01.", "f": -6.8, "g": 0, "p": 1, "x": 100.0, "z": "Grauzone"}];
   bindChartHover('fc-wrap','fc-ch','fc-tt', fcPts, 'var(--text)', function(p){
     return (p.g ? 'Prognose (grob) · ' : (p.p ? 'Prognose · ' : '')) + '<span style="color:var(--ctl)">Fitness ' + p.c + '</span> · <span style="color:var(--atl)">Ermüdung ' + p.a + '</span>'
          + '<br><span style="font-weight:600">Form ' + (p.f > 0 ? '+' : '') + p.f + ' · ' + p.z + '</span>';
@@ -2320,14 +2245,14 @@
   
 
   
-  var stPts = [{"x":1.7,"d":"25.11.26","v":8849},{"x":5.0,"d":"26.11.26","v":4319},{"x":8.3,"d":"27.11.26","v":2527},{"x":11.7,"d":"28.11.26","v":12855},{"x":15.0,"d":"29.11.26","v":3540},{"x":18.3,"d":"30.11.26","v":2326},{"x":21.7,"d":"01.12.26","v":5487},{"x":25.0,"d":"02.12.26","v":8737},{"x":28.3,"d":"03.12.26","v":3084},{"x":31.7,"d":"04.12.26","v":10414},{"x":35.0,"d":"05.12.26","v":3980},{"x":38.3,"d":"06.12.26","v":13887},{"x":41.7,"d":"07.12.26","v":3385},{"x":45.0,"d":"08.12.26","v":8201},{"x":48.3,"d":"09.12.26","v":1362},{"x":51.7,"d":"10.12.26","v":5769},{"x":55.0,"d":"11.12.26","v":17426},{"x":58.3,"d":"12.12.26","v":2475},{"x":61.7,"d":"13.12.26","v":14136},{"x":65.0,"d":"14.12.26","v":3750},{"x":68.3,"d":"15.12.26","v":2319},{"x":71.7,"d":"16.12.26","v":3372},{"x":75.0,"d":"17.12.26","v":7338},{"x":78.3,"d":"18.12.26","v":11067},{"x":81.7,"d":"19.12.26","v":2289},{"x":85.0,"d":"20.12.26","v":12247},{"x":88.3,"d":"21.12.26","v":3481},{"x":91.7,"d":"22.12.26","v":3542},{"x":95.0,"d":"23.12.26","v":8947},{"x":98.3,"d":"24.12.26","v":9}];
+  var stPts = [{"x":1.7,"d":"26.11.26","v":4319},{"x":5.0,"d":"27.11.26","v":2527},{"x":8.3,"d":"28.11.26","v":12855},{"x":11.7,"d":"29.11.26","v":3540},{"x":15.0,"d":"30.11.26","v":2326},{"x":18.3,"d":"01.12.26","v":5487},{"x":21.7,"d":"02.12.26","v":8737},{"x":25.0,"d":"03.12.26","v":3084},{"x":28.3,"d":"04.12.26","v":10414},{"x":31.7,"d":"05.12.26","v":3980},{"x":35.0,"d":"06.12.26","v":13887},{"x":38.3,"d":"07.12.26","v":3385},{"x":41.7,"d":"08.12.26","v":8201},{"x":45.0,"d":"09.12.26","v":1362},{"x":48.3,"d":"10.12.26","v":5769},{"x":51.7,"d":"11.12.26","v":17426},{"x":55.0,"d":"12.12.26","v":2475},{"x":58.3,"d":"13.12.26","v":14136},{"x":61.7,"d":"14.12.26","v":3750},{"x":65.0,"d":"15.12.26","v":2319},{"x":68.3,"d":"16.12.26","v":3372},{"x":71.7,"d":"17.12.26","v":7338},{"x":75.0,"d":"18.12.26","v":11067},{"x":78.3,"d":"19.12.26","v":2289},{"x":81.7,"d":"20.12.26","v":12247},{"x":85.0,"d":"21.12.26","v":3481},{"x":88.3,"d":"22.12.26","v":3542},{"x":91.7,"d":"23.12.26","v":8947},{"x":95.0,"d":"24.12.26","v":9}];
   bindChartHover('st-wrap','st-ch','st-tt', stPts, '#d1450f', function(p){
     return p.v.toLocaleString('de-DE') + ' Schritte';
   });
   
 
   
-  var slPts = [{"x":0.0,"d":"24.11.26","v":7.0},{"x":3.3,"d":"25.11.26","v":8.1},{"x":6.7,"d":"26.11.26","v":6.5},{"x":10.0,"d":"27.11.26","v":6.8},{"x":13.3,"d":"28.11.26","v":8.9},{"x":16.7,"d":"29.11.26","v":8.8},{"x":20.0,"d":"30.11.26","v":8.6},{"x":23.3,"d":"01.12.26","v":7.7},{"x":26.7,"d":"02.12.26","v":7.7},{"x":30.0,"d":"03.12.26","v":7.7},{"x":33.3,"d":"04.12.26","v":7.8},{"x":36.7,"d":"05.12.26","v":6.9},{"x":40.0,"d":"06.12.26","v":7.2},{"x":43.3,"d":"07.12.26","v":9.3},{"x":46.7,"d":"08.12.26","v":8.1},{"x":50.0,"d":"09.12.26","v":8.4},{"x":53.3,"d":"10.12.26","v":7.7},{"x":56.7,"d":"11.12.26","v":7.8},{"x":60.0,"d":"12.12.26","v":6.3},{"x":63.3,"d":"13.12.26","v":8.6},{"x":66.7,"d":"14.12.26","v":8.3},{"x":70.0,"d":"15.12.26","v":8.5},{"x":73.3,"d":"16.12.26","v":7.6},{"x":76.7,"d":"17.12.26","v":8.3},{"x":80.0,"d":"18.12.26","v":7.5},{"x":83.3,"d":"19.12.26","v":5.7},{"x":86.7,"d":"20.12.26","v":7.7},{"x":90.0,"d":"21.12.26","v":8.1},{"x":93.3,"d":"22.12.26","v":7.7},{"x":96.7,"d":"23.12.26","v":7.6},{"x":100.0,"d":"24.12.26","v":10.0}];
+  var slPts = [{"x":0.0,"d":"25.11.26","v":8.1},{"x":3.3,"d":"26.11.26","v":6.5},{"x":6.7,"d":"27.11.26","v":6.8},{"x":10.0,"d":"28.11.26","v":8.9},{"x":13.3,"d":"29.11.26","v":8.8},{"x":16.7,"d":"30.11.26","v":8.6},{"x":20.0,"d":"01.12.26","v":7.7},{"x":23.3,"d":"02.12.26","v":7.7},{"x":26.7,"d":"03.12.26","v":7.7},{"x":30.0,"d":"04.12.26","v":7.8},{"x":33.3,"d":"05.12.26","v":6.9},{"x":36.7,"d":"06.12.26","v":7.2},{"x":40.0,"d":"07.12.26","v":9.3},{"x":43.3,"d":"08.12.26","v":8.1},{"x":46.7,"d":"09.12.26","v":8.4},{"x":50.0,"d":"10.12.26","v":7.7},{"x":53.3,"d":"11.12.26","v":7.8},{"x":56.7,"d":"12.12.26","v":6.3},{"x":60.0,"d":"13.12.26","v":8.6},{"x":63.3,"d":"14.12.26","v":8.3},{"x":66.7,"d":"15.12.26","v":8.5},{"x":70.0,"d":"16.12.26","v":7.6},{"x":73.3,"d":"17.12.26","v":8.3},{"x":76.7,"d":"18.12.26","v":7.5},{"x":80.0,"d":"19.12.26","v":5.7},{"x":83.3,"d":"20.12.26","v":7.7},{"x":86.7,"d":"21.12.26","v":8.1},{"x":90.0,"d":"22.12.26","v":7.7},{"x":93.3,"d":"23.12.26","v":7.6},{"x":96.7,"d":"24.12.26","v":10.0}];
   bindChartHover('sl-wrap','sl-ch','sl-tt', slPts, '#57504c', function(p){
     return p.v + 'h ' + (p.v < 7 ? '\u{1F62C}' : p.v >= 8 ? '\u{1F634}' : '');
   });
