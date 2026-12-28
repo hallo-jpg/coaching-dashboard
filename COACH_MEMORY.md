@@ -445,6 +445,8 @@ sind vollständig.
 Wachzeit vor 6:00 und abgesenkter HRV ist zuerst ein Verdacht auf eine unfertige Messung, nicht auf schlechte
 Erholung – nachfragen oder später erneut abrufen. Die Routine prüft das selbst: `--has-today` gibt Exit 0 erst, wenn
 zwei Abrufe identische Werte liefern (`confirmed` in `data/coros_wellness.json`), vorher wird weiter geholt.
+Endet die Nacht früh und steht im selben Datensatz ein Nickerchen (`nap_min`), ist das wahrscheinlich das Weiterschlafen
+am Morgen: zur Schlafzeit addieren und so nennen, nicht danach fragen (Stefan, 28.12.2026).
 **Warum:** Schläft Stefan nach dem ersten Aufwachen noch einmal ein, korrigiert COROS die Nacht nachträglich.
 → H-5.9
 
